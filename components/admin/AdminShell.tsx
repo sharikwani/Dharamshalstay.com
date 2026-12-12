@@ -1,5 +1,5 @@
 'use client';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { Home, Inbox, Building, PlusCircle, ShoppingBag, MessageSquare, Car, Mountain, Wind, Users, LogOut, ExternalLink, BadgeCheck, MessageCircle, BadgePercent, Star, Flag, Send, Mail, Instagram, BookHeart, Luggage, Pill } from 'lucide-react';
@@ -67,7 +67,12 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
   const [counts, setCounts] = useState<{ review: number; inquiries: number; whatsapp: number; reviews: number; listings: number; stories: number }>({ review: 0, inquiries: 0, whatsapp: 0, reviews: 0, listings: 0, stories: 0 });
   const isLogin = pathname.startsWith('/admin/login');
 
-  const loadCounts = useCallback(() => {
+  // Six count reads per call (Supabase Disk IO budget): page changes and tab focus reuse counts under a minute old;
+  // an admin action (refreshAdminCounts) always reloads.
+  const countsAt = useRef(0);
+  const loadCounts = useCallback((force: boolean | Event = false) => {
+    if (force !== true && Date.now() - countsAt.current < 60_000) return;
+    countsAt.current = Date.now();
     Promise.all([
       supabase.from('properties').select('id', { count: 'exact', head: true }).eq('status', 'pending_review'),
       supabase.from('inquiries').select('id', { count: 'exact', head: true }).eq('status', 'new'),
@@ -84,9 +89,11 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
   useEffect(() => { if (!isLogin) loadCounts(); }, [pathname, isLogin, loadCounts]);
   useEffect(() => {
     if (isLogin) return;
-    window.addEventListener(COUNTS_EVENT, loadCounts);
-    window.addEventListener('focus', loadCounts);
-    return () => { window.removeEventListener(COUNTS_EVENT, loadCounts); window.removeEventListener('focus', loadCounts); };
+    const forced = () => loadCounts(true);
+    const onFocus = () => loadCounts();
+    window.addEventListener(COUNTS_EVENT, forced);
+    window.addEventListener('focus', onFocus);
+    return () => { window.removeEventListener(COUNTS_EVENT, forced); window.removeEventListener('focus', onFocus); };
   }, [isLogin, loadCounts]);
 
   if (isLogin) return <>{children}</>;
