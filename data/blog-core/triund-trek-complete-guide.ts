@@ -7,7 +7,7 @@ export const override: Partial<BlogPost> = {
   meta_title: 'Triund Trek 2026: Distance, Fees, Winter Rules & Route',
   meta_description:
     'Triund trek: about 6-7 km (3-5 h) from Gallu Devi or 9 km from McLeod Ganj to 2,850 m. ₹100 entry, camping rules, winter snow and how to book.',
-  updated_at: '2026-11-09',
+  updated_at: '2026-12-12',
   read_time: 14,
   image_alt: 'Triund ridge meadow at about 2,850 m with the snow-streaked Dhauladhar wall behind it, above McLeod Ganj',
   tags: ['triund', 'triund trek', 'triund trek 2026', 'triund in winter', 'trekking', 'dharamshala', 'mcleod ganj treks', 'hiking', 'camping'],
@@ -16,7 +16,7 @@ export const override: Partial<BlogPost> = {
 
 Want it organised for you? Our [guided Triund trek](/treks/triund-trek) starts from **₹1,500 per person** with a local guide and forest permits. Prefer a private guide for your group? Choose one of our approved [local guides in McLeod Ganj](/local-guides). For the night on the ridge itself, read the [Triund camping guide](/blog/triund-camping-guide).
 
-> **Triund status (checked 29 October 2026):** **Open; we found no closure order.** **Entry:** a permit slip from the Forest Department checkpost at Gallu, ₹100 per person for a day hike or ₹275 per person to camp, with your ID details recorded; entry is now capped at **1,000 people a day** (DFO Dharamshala, reported 5-6 October 2026). **Registration:** compulsory at the Gallu Temple checkpost under the District Magistrate's order of November 2025. **Camping:** allowed with the camping slip and within the caps; we found no 2026 order banning it, and no specific rule for winter camping. **Winter order:** on 6 January 2026 the Kangra District Disaster Management Authority banned all trekking above 3,000 m and made prior SP Kangra permission mandatory for Triund, Kareri and Adi Himani Chamunda, with permissions cancelled whenever the Shimla Met office issues a warning or alert (The Week / PTI). **Now (2 November 2026):** our local team confirms that no permission is needed for treks that stay below 3,000 m, which includes Triund at about 2,850 m; the Gallu registration and entry fee still apply. No new order for winter 2026-27 has been issued yet; the previous one came on 27 November 2024, so expect one from late November. **Not confirmed:** the ₹500 waste deposit reported in August 2026. **Snow:** the ridge usually holds snow and ice from December to March; carry microspikes, start by 8 am and be heading down by about 1 pm. Unsure? [Book a guided trek](/treks) or [ask us](/contact) for that week's position.
+> **Triund status (checked 12 December 2026):** **Open until 19 December; from 20 December 2026 Triund needs prior permission from the SP Kangra office.** The [DM Kangra order of 10 December 2026](https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf) (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above in Kangra district for the winter, until further orders, and allows Triund, Kareri and Adi Himani Chamunda only with prior permission from the office of the SP Kangra at Dharamshala, granted on the IMD Shimla forecast; any IMD Shimla warning or alert cancels all permissions, and violations can be prosecuted. See [Triund weather and winter rules](/blog/triund-weather-temperature). **Entry:** a permit slip from the Forest Department checkpost at Gallu, ₹100 per person for a day hike or ₹275 per person to camp, with your ID details recorded; entry is now capped at **1,000 people a day** (DFO Dharamshala, reported 5-6 October 2026). **Registration:** compulsory at the Gallu Temple checkpost under the District Magistrate's order of November 2025. **Camping:** allowed with the camping slip and within the caps; we found no 2026 order banning it, and no specific rule for winter camping. **Last winter:** the 6 January 2026 order used a 3,000 m line; the new order lowers it to **2,500 m**, which now covers the Triund ridge (about 2,850 m). The Gallu registration and entry fee still apply. **Not confirmed:** the ₹500 waste deposit reported in August 2026. **Snow:** the ridge usually holds snow and ice from December to March; carry microspikes, start by 8 am and be heading down by about 1 pm. Unsure? [Book a guided trek](/treks) or [ask us](/contact) for that week's position.
 
 ## Triund Trek: Quick Facts (checked 29 October 2026)
 
@@ -33,13 +33,13 @@ Want it organised for you? Our [guided Triund trek](/treks/triund-trek) starts f
 | Camping fee | ₹275 per person (DFO, October 2026), which matches the ₹550 per two-person tent of the January 2024 revision |
 | Daily cap | 1,000 visitors a day, slips issued at the checkpost (DFO Dharamshala, October 2026) |
 | Waste deposit | ₹500 refundable deposit reported in August 2026; we could not find an official notice, so carry ₹500 extra in cash (see below) |
-| Permit / registration | Register and pay at the Gallu checkpost; carry photo ID and keep the receipt. As of 2 November 2026 no extra permission is needed below 3,000 m; past winter orders required SP Kangra permission |
+| Permit / registration | Register and pay at the Gallu checkpost; carry photo ID and keep the receipt. From 20 December 2026: prior permission from the SP Kangra office at Dharamshala (DM order of 10 December 2026), cancelled on any IMD Shimla alert |
 | Best months | October-November (clearest), April-June; avoid July-August |
 | Nearest ATM | McLeod Ganj and Kotwali Bazaar; treat Dharamkot as having none. Carry cash |
 | Parking | Limited roadside space near the Gallu Devi road head; a taxi drop is simpler |
 | Mobile signal | Patchy on the trail, often back near the top; none beyond Triund |
 | Water and toilets | No piped water on the ridge; shacks sell bottled water in season. Toilets very limited |
-| Status on 29 Oct 2026 | No closure order for Triund found. The January 2026 winter order had no published end date; past winter orders came on 27 Nov 2024 and 6 Jan 2026, so expect a fresh one from late November |
+| Status on 12 Dec 2026 | Open until 19 Dec; from 20 Dec 2026 trekking at 2,500 m and above is banned in Kangra and Triund needs SP Kangra permission (DM order No. 967, 10 Dec 2026) |
 | Book a guided trek | From ₹1,500 per person: [book a guided Triund trek](/treks/triund-trek) |
 
 ## Where does the Triund trek start?
@@ -128,7 +128,8 @@ If you book our [guided Triund trek](/treks/triund-trek), forest permits are inc
 As of **29 October 2026** we found **no order closing Triund**. What applies:
 
 - **Register at Gallu.** Since November 2025, registration at the Gallu Temple checkpost is mandatory under District Magistrate orders, and trekking without it can lead to action under the Disaster Management Act.
-- **The 3,000 m rule.** On **6 January 2026** the Kangra District Disaster Management Authority banned all trekking above 3,000 m and required prior permission from the **SP Kangra** office for Triund, Kareri and Adi Himani Chamunda, with all permissions cancelled automatically when the Shimla Met office issues a warning or alert. No end date was published. Triund ridge itself is just under 3,000 m; Snowline and Laka Got are above it.
+- **The 2,500 m rule (winter 2026-27).** The [DM Kangra order of 10 December 2026](https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf) prohibits all trekking at **2,500 m and above** from **20 December 2026** until further orders. Triund, Kareri and Adi Himani Chamunda are allowed only with **prior permission from the office of the SP Kangra at Dharamshala**, granted on the IMD Shimla forecast, and all permissions are **deemed cancelled** when IMD Shimla issues a warning or alert. Violations can be prosecuted under section 188 IPC and sections 51 to 60 of the Disaster Management Act. Hotels, camps and trek operators must tell guests about these rules.
+- **Last winter (3,000 m rule).** On **6 January 2026** the Kangra District Disaster Management Authority banned all trekking above 3,000 m and required prior permission from the **SP Kangra** office for Triund, Kareri and Adi Himani Chamunda, with all permissions cancelled automatically when the Shimla Met office issues a warning or alert. No end date was published. Triund ridge itself is just under 3,000 m; Snowline and Laka Got are above it.
 - **Monsoon order.** A July 2026 order required in-person registration (5 am to 5 pm checkposts) for high Dhauladhar routes such as Indrahar, valid until 15 October 2026. It has lapsed, but a similar order is likely each monsoon.
 - **Camping.** Allowed within the caps, through permitted operators. Some 2026 videos and blogs claim camping has been banned; we found no official order that bans it, only the caps and weather-linked cancellations. Do not carry your own tent up and assume you can pitch it.
 - **Night trekking.** We found no Triund-specific night-trekking notice, but checkposts work in daylight, permissions are tied to weather, and people get lost on the descent in the dark. Do not start up in the afternoon, and never descend after dark without a guide.
@@ -147,6 +148,7 @@ As of **29 October 2026** we found **no order closing Triund**. What applies:
 | 27 Nov 2024 | Ban above 3,000 m "until further notice"; SP Kangra permission for Triund, Kareri and Adi Himani Chamunda, cancelled automatically on weather alerts; paragliding near the Dhauladhar barred | The Hans India, 28 Nov 2024 |
 | Jan 2025 | The DC said there was no ban on Triund areas below 3,000 m; nine tour operators were booked for taking tourists to Triund despite the ban | The Tribune, 3 Jan 2025 |
 | 6 Jan 2026 | Ban above 3,000 m; SP Kangra permission for Triund, permissions cancelled on any weather alert; no end date | The Tribune / PTI, 6 Jan 2026 |
+| 10 Dec 2026 | Order No. 967/DM-Winter 26: from 20 Dec 2026 all trekking at 2,500 m and above banned; Triund, Kareri and Adi Himani Chamunda only with SP Kangra permission, cancelled on IMD Shimla alerts | DM Kangra order (district website) |
 | 29 Oct 2026 | No new order for winter 2026-27 seen yet | Our check of news reports |
 
 **Snow by month (Triund ridge):**
@@ -228,7 +230,7 @@ Our [weather and packing guide](/blog/dharamshala-weather-what-to-pack) and [ATM
 
 - **Confirmed:** ₹100 day-hike and ₹275 camping slips and the 1,000-a-day cap (DFO Dharamshala, October 2026); registration at Gallu (Nov 2025); the January 2026 SP-permission rule for Triund; the March 2026 tender for private management.
 - **Not confirmed by us:** the ₹500 waste deposit from 11 August 2026 (reported, no official notice found); who now runs the trek under the tender; whether the 2023 caps of 20 tents and 40 overnight visitors still apply alongside the new daily cap; any checkpost cut-off time; any winter-specific camping rule.
-- **Likely but not yet issued:** a new winter order for 2026-27 restricting trekking above 3,000 m (previous ones: 27 November 2024 and 6 January 2026).
+- **Confirmed (12 Dec 2026):** the winter 2026-27 order of 10 December 2026, in force from 20 December 2026 (2,500 m line; SP Kangra permission for Triund). **Not yet published:** how to apply to the SP office (in person or otherwise) and whether overnight camping is permitted under it; ask us or the SP office before you plan a night on the ridge.
 
 Rules here change at short notice. If you are unsure, ask at the Gallu checkpost or [message us](/contact) and we will tell you what we hear locally that week.`,
   faqs: [
@@ -255,7 +257,7 @@ Rules here change at short notice. If you are unsure, ask at the Gallu checkpost
     {
       question: 'Is Triund open in December and January?',
       answer:
-        'Often, but check first. As of 29 October 2026 no closure order was in force, but in recent winters (30 December 2022, 27 November 2024 and 6 January 2026) the Kangra administration banned trekking above 3,000 m and required SP Kangra permission for Triund, with permissions cancelled on any weather alert. A new order for winter 2026-27 is likely. Go on a clear day, with microspikes and preferably a local guide.',
+        'Only with permission from 20 December 2026. A Kangra DM order of 10 December 2026 bans all trekking at 2,500 m and above for the winter and allows Triund only with prior permission from the SP Kangra office at Dharamshala, granted on the IMD Shimla forecast; any IMD Shimla warning or alert cancels it. Until 19 December no extra permission is needed. Go on a clear day, with microspikes and preferably a local guide.',
     },
     {
       question: 'Is there snow at Triund in winter?',

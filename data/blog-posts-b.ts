@@ -259,7 +259,7 @@ Snow in town is unlikely and melts fast; we found no March snowfall in McLeod Ga
 4. **Dal Lake and Talnu side**: snowy pines and quiet roads beyond Naddi in a good winter.
 5. **The Dhauladhar from town**: even with zero snow underfoot, the snow-capped range filling the skyline is the winter highlight.
 
-Do not go beyond Triund to the Snowline or Indrahar Pass in winter. The Kangra district administration has banned trekking above 3,000 m in past winters (for example from 30 December 2022) because of avalanche and fall risk, and similar orders are likely again.
+Do not go beyond Triund to the Snowline or Indrahar Pass in winter. The Kangra district administration banned trekking above 3,000 m in past winters (for example from 30 December 2022) because of avalanche and fall risk, and from 20 December 2026 a new order (No. 967/DM-Winter 26, 10 December 2026) bans all trekking at 2,500 m and above, which covers Snowline and Indrahar Pass.
 
 ## Dharamshala or Manali for Snow?
 
@@ -313,7 +313,7 @@ Yes, if you like clear mountain views, quiet streets and cosy cafe afternoons. J
     tags: ['dharamshala snowfall', 'mcleod ganj snow', 'when does it snow in dharamshala', 'dharamshala me barf kab girti hai', 'winter travel', 'triund in winter', 'naddi', 'dharamkot snow'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-10',
-    updated_at: '2026-11-26',
+    updated_at: '2026-12-12',
     image: placeImage('dharamshala-snow'),
     image_alt: 'Fresh snow on the Dhauladhar range and rooftops above McLeod Ganj, Dharamshala, in winter',
     read_time: 10,
@@ -322,6 +322,7 @@ Yes, if you like clear mountain views, quiet streets and cosy cafe afternoons. J
     meta_description: 'McLeod Ganj, Naddi and Dharamkot get snow on a few days from late Dec to Feb, most often January; lower Dharamshala almost never. Dated snow log inside.',
     related_slugs: ['best-time-to-visit-dharamshala', 'triund-trek-complete-guide', 'dharamshala-weather-what-to-pack', 'mcleod-ganj-in-december', 'naddi-dal-lake-guide', 'himachal-snowfall-tracker', 'best-places-to-visit-in-himachal-in-winter'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Snowfall grips McLeodganj, cold wave tightens hold on Kangra (The Tribune, 25 January 2026)', url: 'https://www.tribuneindia.com/news/himachal/snowfall-grips-mcleodganj-cold-wave-tightens-hold-on-kangra/' },
       { title: '58 bus routes suspended in Kangra as snowfall blankets McLeodganj (The Tribune, 24 January 2026)', url: 'https://www.tribuneindia.com/news/himachal/58-bus-routes-suspended-in-kangra-as-snowfall-blankets-mcleodganj/' },
       { title: 'Fresh snowfall brightens Dharamshala tourism prospects (The North News, 15 October 2026)', url: 'https://www.thenorthnews.in/fresh-snowfall-brightens-dharamshala-tourism-prospects/' },

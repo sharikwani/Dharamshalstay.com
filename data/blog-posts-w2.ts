@@ -8,11 +8,11 @@ export const blogPostsW2: BlogPost[] = [
     slug: 'indrahar-pass-trek-guide',
     title: 'Indrahar Pass Trek Guide: Route, Difficulty, Permits & Safety (2026)',
     excerpt: 'A stage-by-stage guide to the Indrahar Pass trek (approx. 4,342 m) from McLeod Ganj via Triund, Laka Got and Lahesh caves, with the crossing to the Chamba side, current 2026 restrictions, and an honest look at who should not attempt it.',
-    content: `**Short answer:** Indrahar Pass (approx. **4,342 m**) is a **difficult, high-altitude trek** above McLeod Ganj via Triund, Snowline, Laka Got and the Lahesh caves; out and back takes 3 to 4 days and the full crossing to the Chamba side 4 to 5 days. In January 2026 the Kangra District Disaster Management Authority banned trekking above 3,000 m. We could not confirm whether it has been relaxed, so check with the Superintendent of Police, Kangra, or a registered operator before planning.
+    content: `**Short answer:** Indrahar Pass (approx. **4,342 m**) is a **difficult, high-altitude trek** above McLeod Ganj via Triund, Snowline, Laka Got and the Lahesh caves; out and back takes 3 to 4 days and the full crossing to the Chamba side 4 to 5 days. From 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26, 10 December 2026) bans all trekking at 2,500 m and above for the winter, which includes Indrahar Pass; only Triund, Kareri and Adi Himani Chamunda are allowed, with SP Kangra permission.
 
 **Indrahar Pass (approx. 4,342 m / 14,245 ft)** is the high crossing of the Dhauladhar range directly above McLeod Ganj. The classic route climbs from McLeod Ganj via **Triund, Snowline, Laka Got and the Lahesh caves** to the pass, then either returns the same way or drops into the **Chamba side** via Chhata and Kuarsi. Out and back takes **3 to 4 days**; the full crossing takes **4 to 5 days**. It is a **difficult, high-altitude trek** with a steep boulder-and-scree summit day, and it is not a "Triund plus a bit".
 
-**The most important thing to know in 2026:** in January 2026 the Kangra District Disaster Management Authority banned trekking above 3,000 m in the district, and routes such as Triund and Kareri were placed under a police-clearance requirement. Indrahar is well above that line. We have not been able to confirm whether this order has since been relaxed for the autumn season, so before you plan anything, confirm the current position with the office of the Superintendent of Police, Kangra, or with a registered local operator. If the ban is in force, you cannot legally go above Laka Got.
+**The most important thing to know in 2026:** the DM Kangra order of 10 December 2026 (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above in Kangra district from 20 December 2026 until further orders. Indrahar is far above that line, so it is closed to trekkers this winter; only Triund, Kareri and Adi Himani Chamunda are allowed, with prior permission from the office of the Superintendent of Police, Kangra at Dharamshala, which any IMD Shimla warning or alert cancels. Confirm the current position with the SP Kangra office or a registered local operator before you plan anything.
 
 ## Indrahar Pass: Quick Facts
 
@@ -105,7 +105,7 @@ Read our [best time to visit Dharamshala](/blog/best-time-to-visit-dharamshala) 
 
 ## Permits, Fees and Rules (Verify Before You Go)
 
-- **Kangra DDMA order (January 2026):** a ban on trekking above 3,000 m in Kangra district, issued for safety and unpredictable weather, with permission for routes such as Triund and Kareri routed through the Superintendent of Police, Kangra. Permissions are automatically cancelled when weather warnings are issued. Disaster response teams and the Mountaineering Centre in McLeod Ganj are exempt. We could not confirm whether the order has been lifted or modified since; **check locally before you plan**.
+- **DM Kangra winter order (No. 967/DM-Winter 26, 10 December 2026):** from 20 December 2026 all trekking at 2,500 m and above is prohibited in Kangra district until further orders. Triund, Kareri and Adi Himani Chamunda are allowed only with prior permission from the SP Kangra office, which any IMD Shimla warning or alert cancels. Violators are prosecuted under section 188 IPC and sections 51-60 of the Disaster Management Act 2005. An earlier order of January 2026 also banned trekking above 3,000 m. **Check locally before you plan**.
 - **Forest entry fee at the Triund checkpoint:** a per-person forest and eco-tourism fee is collected; the amount has changed several times, so check at the checkpost.
 - **Carry-back waste deposit (reported, not confirmed):** a refundable ₹500 deposit for Triund trekkers was reported in August 2026 but we could not find an official notice; carry ₹500 extra in cash in case it is collected, and bring your non-biodegradable waste back down either way.
 - **Chamba-side permits:** no separate permit is generally needed to descend into Chamba district, but ask your operator, as rules for camping in forest areas can differ.
@@ -163,7 +163,7 @@ Stay in [Dharamkot](/destinations/dharamkot) or upper McLeod Ganj the night befo
     tags: ['indrahar pass', 'indrahar pass trek', 'dhauladhar', 'mcleod ganj treks', 'lahesh caves', 'high altitude trek', 'chamba'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-18',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-12',
     image: placeImage('indrahar-pass'),
     image_alt: 'High Dhauladhar trail leading to Indrahar Pass above McLeod Ganj',
     read_time: 12,
@@ -174,7 +174,7 @@ Stay in [Dharamkot](/destinations/dharamkot) or upper McLeod Ganj the night befo
     faqs: [
       {
         question: 'Is the Indrahar Pass trek open in 2026?',
-        answer: 'In January 2026 the Kangra District Disaster Management Authority banned trekking above 3,000 m in the district, which covers Indrahar Pass. We could not confirm whether that order has been lifted for the autumn season, so check with the Superintendent of Police office in Kangra or a registered local operator before planning.',
+        answer: 'From 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26, 10 December 2026) bans all trekking at 2,500 m and above in the district until further orders, which covers Indrahar Pass. Check with the Superintendent of Police office in Kangra or a registered local operator before planning.',
       },
       {
         question: 'How difficult is Indrahar Pass?',
@@ -201,7 +201,7 @@ Stay in [Dharamkot](/destinations/dharamkot) or upper McLeod Ganj the night befo
     slug: 'snowline-laka-glacier-trek',
     title: 'Snowline & Laka Glacier Trek from Triund: Day or Overnight Guide (2026)',
     excerpt: 'How to extend Triund to Snowline and Laka Got below the Laka glacier: distances, altitudes, timings, day versus overnight plans, the 2026 rules above 3,000 m, and safety tips.',
-    content: `**Short answer:** Snowline (approx. 3,100 to 3,200 m) is about **2 to 3 km above Triund**, and Laka Got (approx. 3,350 m) is roughly 1 km further, at the foot of the Laka glacier. From Triund it takes about 1.5 to 2.5 hours up. Both sit above 3,000 m, and in January 2026 the Kangra district authorities banned trekking above that height; we could not confirm whether it has been relaxed, so check at the Triund forest checkpost or with your operator before you set out.
+    content: `**Short answer:** Snowline (approx. 3,100 to 3,200 m) is about **2 to 3 km above Triund**, and Laka Got (approx. 3,350 m) is roughly 1 km further, at the foot of the Laka glacier. From Triund it takes about 1.5 to 2.5 hours up. Both sit above 3,000 m, so from 20 December 2026 they fall under the DM Kangra order (No. 967/DM-Winter 26) that bans all trekking at 2,500 m and above for the winter; check at the Triund forest checkpost or with your operator before you set out.
 
 **Snowline and Laka Got** are the next step up from Triund. From the Triund ridge (approx. 2,850 m), a rocky path climbs about **2 to 3 km to Snowline** (approx. 3,100 to 3,200 m), and roughly **1 km further to Laka Got** (approx. 3,350 m) at the foot of the **Laka glacier**. From Triund it takes about **1.5 to 2.5 hours up** and **1 to 1.5 hours down**. Fit hikers can do McLeod Ganj to Snowline and back in one long day; most people do it as an overnight from Triund.
 
@@ -279,7 +279,7 @@ From Triund upwards the trail is **moderate**: steeper, rockier and more exposed
 
 ## Permits, Fees and Rules
 
-- **District order (January 2026):** Kangra DDMA banned trekking above 3,000 m, and the Triund route needs clearance from the Superintendent of Police, Kangra; permissions are cancelled automatically when weather warnings are issued. Status since then is unconfirmed: **check locally**.
+- **District order (10 December 2026):** from 20 December 2026 Kangra bans all trekking at 2,500 m and above (No. 967/DM-Winter 26), which includes Snowline and Laka Got; Triund needs prior permission from the SP Kangra office, cancelled on any IMD Shimla warning or alert. **Check locally**.
 - **Forest entry fee:** collected at the forest checkpost on the Triund trail. The amount has changed several times; carry cash and check on the day.
 - **Waste deposit (reported, not confirmed):** a ₹500 refundable deposit was reported in August 2026 but we could not find an official notice; carry ₹500 extra in cash in case it is collected.
 - **Camping:** tents at Triund are regulated; camping above Triund depends on current permission. Do not pitch at Snowline or Laka Got unless your operator confirms it is allowed.
@@ -327,7 +327,7 @@ Stay in [Dharamkot](/destinations/dharamkot) or [Bhagsu](/destinations/bhagsu) f
     tags: ['snowline', 'laka glacier', 'laka got', 'triund', 'mcleod ganj treks', 'dhauladhar'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-20',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-12',
     image: placeImage('laka-glacier'),
     image_alt: 'Laka glacier and the Dhauladhar wall above Snowline near Triund, McLeod Ganj',
     read_time: 9,
@@ -596,7 +596,7 @@ The trek is **easy to moderate**. The climb from Billing is gradual and the tota
 
 ## Permits and Fees
 
-No special trekking permit has generally been required for the Billing to Rajgundha route, which stays below 3,000 m. Some local forest or panchayat fees may apply to camping, and rules can change, so **check locally** with your operator or your homestay host. Carry photo ID. The higher Thamsar Pass route goes above 3,000 m and may fall under Kangra district restrictions on high-altitude trekking announced in January 2026.
+Outside winter, no special trekking permit has generally been required for the Billing to Rajgundha route. **Winter 2026-27:** the ridge section climbs to about 2,700 m, and a Kangra DM order (No. 967/DM-Winter 26, 10 December 2026) bans all trekking at 2,500 m and above in Kangra district from 20 December 2026 until further orders, so treat this route as closed in winter unless the district says otherwise. Some local forest or panchayat fees may apply to camping, and rules can change, so **check locally** with your operator or your homestay host. Carry photo ID. The higher Thamsar Pass route goes above 3,000 m and may fall under the DM Kangra winter order of 10 December 2026, which bans all trekking at 2,500 m and above from 20 December 2026; check whether any part of your route is above that line.
 
 ## Where to Stay in Rajgundha
 
@@ -711,7 +711,7 @@ Here is what we could confirm as of October 2026, and what you need to check loc
 
 - **Entry fees and registration (verified):** the Forest Department charges ₹100 per person per day for a hike and ₹550 per two-person tent (₹275 per person) for camping, entry included. The Tribune reported the January 2024 cut from ₹200 to ₹100 and from ₹1,100 to ₹550; Ground Report (30 March 2026) still quotes ₹100 entry and ₹275 camping, and on 6 October 2026 Aaj Tak quoted the Dharamshala DFO giving the same ₹100 and ₹275 figures and a new cap of 1,000 visitors a day, with permit slips issued at the checkpost. Registration is mandatory at the Gallu checkpost, one of 10 Kangra checkposts set up under a district order reported by The Tribune on 15 November 2025.
 - **Carry-back waste deposit (reported, not confirmed by us):** the Hindi news site Khabargaon (17 August 2026, citing unnamed media reports) says that from 11 August 2026 the Dharamshala Forest Circle collects a **refundable ₹500 deposit** at the trek entry point, returned when trekkers bring their waste down. Some travel blogs add a garbage bag and a receipt. We could not find an official notice or the original report, and the Aaj Tak report of 6 October 2026 did not mention it. Carry ₹500 extra in cash in case it is collected, and bring all your waste down either way. The Forest Department recorded about 77,000 trekkers on Triund in 2025–26.
-- **Police clearance (January 2026 order):** the Kangra District Disaster Management Authority banned trekking above 3,000 m and said routes including Triund need clearance from the office of the Superintendent of Police, Kangra; permissions are automatically cancelled when weather warnings are issued. Triund itself is just under 3,000 m. In practice, registered operators handle this for their groups. We could not confirm how strictly it applies to independent day hikers in autumn 2026, so **check at the checkpost or with an operator**.
+- **Police permission (DM Kangra order of 10 December 2026):** from 20 December 2026 all trekking at 2,500 m and above is prohibited in Kangra district until further orders. Triund, Kareri and Adi Himani Chamunda are allowed only with prior permission from the office of the Superintendent of Police, Kangra at Dharamshala, granted on the IMD Shimla forecast and cancelled on any IMD Shimla warning or alert. Until 19 December no extra permission applies. Whether overnight camping is allowed under the new order has not been published, so **check with the SP office or an operator**.
 - **Management changes:** in March 2026 there were media reports that the Triund trek had been leased to a private operator, and local tourism stakeholders protested. We have not been able to confirm the operator, the fee structure or booking channel under the new arrangement. **Ask your hotel or operator how tents are being allotted this season.**
 - **Tent cap:** in recent seasons overnight stays have been limited (historically around 20 tents or 40 people), with an overnight fee per tent on top of entry. These figures were last revised in 2024 and may have changed; treat them as indicative.
 - **Bans in bad weather:** in monsoon and after heavy snow, the district administration has repeatedly banned overnight stays and sometimes all trekking to Triund. In early 2025 there was a public dispute between hoteliers and the administration over a Triund ban. Expect closures during red or orange weather alerts.
@@ -810,7 +810,7 @@ For the full trek details, see our [Triund trek complete guide](/blog/triund-tre
     tags: ['triund camping', 'triund', 'camping', 'mcleod ganj treks', 'overnight trek', 'dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-29',
-    updated_at: '2026-10-26',
+    updated_at: '2026-12-12',
     image: placeImage('triund'),
     image_alt: 'Tents on the Triund ridge with the Dhauladhar range above McLeod Ganj',
     read_time: 9,
@@ -818,6 +818,7 @@ For the full trek details, see our [Triund trek complete guide](/blog/triund-tre
     meta_title: 'Triund Camping 2026: Rules, Fees, Tents & Tips',
     meta_description: 'Triund camping guide for 2026: verified fees, reported ₹500 waste deposit, tents vs rest house, cold, toilets, water, snow, booking.',
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Himachal Pradesh Forest Dept slashes Triund trekking fee by half (The Tribune, 15 January 2024)', url: 'https://www.tribuneindia.com/news/himachal/himachal-pradesh-forest-dept-slashes-triund-trekking-fee-by-half-581249' },
       { title: 'Triund trek: entry limited to 1,000 tourists a day, hiking permit Rs 100 and camping Rs 275 (Aaj Tak, 6 October 2026)', url: 'https://www.aajtak.in/india/himachal-pradesh/story/himachal-pradesh-triund-trek-entry-limited-to-1000-tourists-daily-lclar-strc-2663021-2026-10-06' },
       { title: 'Famous Triund trek in Dharamshala is now privatised (Ground Report, 30 March 2026)', url: 'https://www.groundreport.in/viral/famous-triund-trek-in-dharamshala-is-now-privatised-check-new-rules/' },
@@ -828,7 +829,7 @@ For the full trek details, see our [Triund trek complete guide](/blog/triund-tre
     faqs: [
       {
         question: 'Is camping allowed at Triund in 2026?',
-        answer: 'Overnight stays have been allowed in limited numbers through permitted operators, but they are regulated and are often suspended in monsoon, during weather alerts and in winter. The Triund route also falls under a January 2026 district order requiring police clearance. Confirm current status with an operator or at the checkpost before going.',
+        answer: 'Overnight stays have been allowed in limited numbers through permitted operators, but they are regulated and are often suspended in monsoon, during weather alerts and in winter. From 20 December 2026 the Triund route also needs prior SP Kangra permission under DM Kangra order No. 967/DM-Winter 26. Confirm current status with an operator or at the checkpost before going.',
       },
       {
         question: 'What is the Triund 500 rupee rule?',

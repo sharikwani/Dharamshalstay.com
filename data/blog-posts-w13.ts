@@ -96,7 +96,7 @@ Check out and keep your bags in a sightseeing taxi for the day (our full-day 10-
 
 For anyone reasonably fit who wants one mountain night. **Triund** is a grassy ridge at approx. 2,850 m above McLeod Ganj. From Gallu Devi temple above Dharamkot, the trail is about 6–7 km one way (about 9 km if you walk from McLeod Ganj), taking most people 3–5 hours up and 2–3 hours down. The first half is gentle forest; the last 3 km after Magic View cafe are steep and rocky. Read the [Triund trek complete guide](/blog/triund-trek-complete-guide) before you go.
 
-**Important:** overnight camping at Triund is regulated. Tents are capped in number and booked through permitted operators, so you cannot simply walk up with your own tent and pitch it. A January 2026 district order also requires police clearance for Triund, and overnight stays are often suspended in monsoon, during weather alerts and in winter. The simplest way to handle this is a guided trek: our [guided Triund trek](/treks/triund-trek) is listed from ₹1,500 per person (indicative; confirm the price and date on the page) and includes a guide, tent, sleeping bag, dinner, breakfast and forest permits. The [Triund camping guide](/blog/triund-camping-guide) covers the night itself.
+**Important:** overnight camping at Triund is regulated. Tents are capped in number and booked through permitted operators, so you cannot simply walk up with your own tent and pitch it. From 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) also requires prior SP Kangra permission for Triund, and overnight stays are often suspended in monsoon, during weather alerts and in winter. The simplest way to handle this is a guided trek: our [guided Triund trek](/treks/triund-trek) is listed from ₹1,500 per person (indicative; confirm the price and date on the page) and includes a guide, tent, sleeping bag, dinner, breakfast and forest permits. The [Triund camping guide](/blog/triund-camping-guide) covers the night itself.
 
 ### Day 1: McLeod Ganj, then up to Dharamkot
 
@@ -118,7 +118,7 @@ For anyone reasonably fit who wants one mountain night. **Triund** is a grassy r
 
 ### Day 3: Sunrise and down
 
-**Dawn (5:30–7 am).** Sunrise on the Dhauladhar wall, then breakfast at camp. Snowline (approx. 3,100–3,200 m) is 2–3 km higher, but the January 2026 order bans trekking above 3,000 m, so check with your operator whether it is allowed before you think of going further.
+**Dawn (5:30–7 am).** Sunrise on the Dhauladhar wall, then breakfast at camp. Snowline (approx. 3,100–3,200 m) is 2–3 km higher, but from 20 December 2026 the DM Kangra winter order bans all trekking at 2,500 m and above, so Snowline is off limits this winter; check with your operator before you think of going further.
 
 **Morning (8–11 am).** Descend to Gallu Devi, 2–3 hours down. Show your waste at the checkpost and collect your deposit.
 
@@ -187,7 +187,7 @@ For rooms by area, see the [hotels page](/hotels).`,
     tags: ['itinerary', '3 days in dharamshala', 'mcleod ganj itinerary', 'triund', 'naddi', 'travel planning', 'dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-16',
-    updated_at: '2026-10-16',
+    updated_at: '2026-12-12',
     image: placeImage('triund'),
     image_alt: 'The Triund ridge above McLeod Ganj with the Dhauladhar range behind',
     read_time: 12,

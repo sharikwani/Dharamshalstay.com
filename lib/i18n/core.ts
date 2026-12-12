@@ -25,6 +25,7 @@ export function stripLang(pathname: string): string {
 
 /** Guides not yet translated: their /hi URL redirects to English. Kept in sync with data/hi by tests/seo/hindi-links.test.ts. */
 export const EN_ONLY_POSTS = [
+  'ludhiana-to-dharamshala', 'jammu-to-dharamshala', 'dalhousie-snowfall-guide', 'tosh-village-guide', 'amb-andaura-to-dharamshala', 'dharamshala-cricket-stadium-match-tickets', 'triund-weather-temperature', 'mcleod-ganj-weather-temperature', 'dharamshala-to-mcleod-ganj', 'kangra-to-dharamshala',
   'dharamshala-distance-chart', 'dharamshala-to-dalhousie', 'bhagsunag-waterfall-guide', 'first-kenya-safari-planning-mistakes',
   'budget-hotels-in-dharamshala', 'eating-out-dharamshala-what-it-costs', 'accessibility-dharamshala-limited-mobility',
   'groceries-daily-essentials-dharamshala', 'laundry-luggage-storage-water-dharamshala', 'where-to-stay-in-dharamshala', 'dharamshala-3-day-itinerary','tushita-meditation-centre-guide', 'vipassana-dharamkot-dhamma-sikhara', 'dharamshala-skyway-ropeway-guide', 'tibet-museum-dharamshala-guide',

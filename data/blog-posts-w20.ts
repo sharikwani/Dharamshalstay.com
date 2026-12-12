@@ -141,7 +141,7 @@ Compare stays in the [Dharamshala hotels finder](/hotels) or browse [mountain-vi
 ## Staying safe at New Year
 
 - **Do not drink and drive.** Hill roads are narrow, steep and can be icy after dark. Book a taxi back, or stay where the party is.
-- **Do not plan a Triund trek for New Year Eve.** A Kangra district order of 6 January 2026 restricted trekking above 3,000 m and made SP Kangra permission mandatory for Triund, Kareri and Adi Himani Chamunda, with permissions cancelled on weather alerts. Check our [travel updates](/travel-updates) and ask a permitted operator before any [winter trek](/treks).
+- **Do not plan a Triund trek for New Year Eve.** From 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above and allows Triund, Kareri and Adi Himani Chamunda only with prior SP Kangra permission, cancelled on any IMD Shimla alert. Check our [travel updates](/travel-updates) and ask a permitted operator before any [winter trek](/treks).
 - **Keep valuables close** in the midnight crowd, and agree a meeting point with your group.
 - **Heaters and ventilation:** never burn coal or wood braziers in a closed room.
 - **Power cuts** happen in winter storms. Carry a power bank and a torch.
@@ -162,7 +162,7 @@ More checked facts are on our [Dharamshala facts page](/facts).`,
     tags: ['new year in mcleod ganj 2026', 'new year party dharamshala', 'new year party mcleod ganj', 'nye 2026', 'new year', 'mcleod ganj', 'dharamshala', 'winter', 'himachal', 'travel planning'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-16',
-    updated_at: '2026-10-29',
+    updated_at: '2026-12-12',
     image: placeImage('mcleod-ganj'),
     image_alt: 'McLeod Ganj town on the hillside below the Dhauladhar range, busy at New Year',
     read_time: 9,
@@ -171,6 +171,7 @@ More checked facts are on our [Dharamshala facts page](/facts).`,
     meta_description: 'New Year in McLeod Ganj 2026: NYE Gala Night at Panchvati, Dharamshala, 31 Dec from ₹3,999 a couple, plus traffic plan, snow odds and where to stay.',
     related_slugs: ['dharamshala-christmas-new-year', 'kangra-valley-carnival-2026', 'mcleod-ganj-in-december', 'dharamshala-in-winter-snowfall', 'where-to-stay-in-dharamshala', 'how-to-reach-dharamshala'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'NYE Gala Night 2026 at Panchvati Cottages: date, timings, inclusions and ticket prices (Dharamshala Stay, our own event; checked 29 October 2026)', url: 'https://www.dharamshalastay.com/new-year-parties' },
       { title: 'Kangra Valley Carnival to be held in Dharamsala from December 24 to 31 (UNI, 30 September 2026; checked 29 October 2026)', url: 'https://www.uniindia.com/north-india/culture-himachal-kangra-valley-carnival/198184' },
       { title: 'Hotel bookings in McLeodganj down 20 per cent over Punjab bandh call, with the Kangra police New Year traffic plan (The Tribune, 1 January 2025; checked 29 October 2026)', url: 'https://www.tribuneindia.com/news/himachal/hotel-bookings-in-mcleodganj-down-20-over-farmers-punjab-bandh-call' },
@@ -207,7 +208,7 @@ More checked facts are on our [Dharamshala facts page](/facts).`,
       },
       {
         question: 'Can I trek to Triund on New Year?',
-        answer: 'Do not count on it. In winter the trail can be icy, and a Kangra district order of 6 January 2026 made SP Kangra permission mandatory for Triund, with permissions cancelled on weather alerts. Check current rules and go only with a permitted local operator.',
+        answer: 'Do not count on it. In winter the trail can be icy, and from 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) allows Triund only with prior SP Kangra permission, cancelled on any IMD Shimla alert, and bans all trekking at 2,500 m and above. Check current rules and go only with a permitted local operator.',
       },
     ],
   },

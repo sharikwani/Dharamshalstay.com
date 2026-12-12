@@ -625,7 +625,7 @@ If you can shift your trip to **mid-December** or **the first half of January**,
 
 If seeing snow underfoot is the main goal, plan a flexible day for a snow trip (Triund with a guide when conditions allow, or a drive towards higher points after a snowfall). Read our [Dharamshala winter snowfall guide](/blog/dharamshala-in-winter-snowfall) and [Triund trek guide](/blog/triund-trek-complete-guide) before you go, and check the dated [Himachal snowfall tracker](/blog/himachal-snowfall-tracker) in the week of your trip. As of late October 2026, snow this season had fallen only on the high passes and the Dhauladhar peaks, not in town.
 
-Winter treks need care: a Kangra district order of 6 January 2026 made SP Kangra permission mandatory for Triund, Kareri and Adi Himani Chamunda, with permissions cancelled on weather alerts. Check the current rules and book [guided treks](/treks) only with a permitted operator.
+Winter treks need care: from 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above and allows Triund, Kareri and Adi Himani Chamunda only with prior SP Kangra permission, cancelled on any IMD Shimla alert. Check the current rules and book [guided treks](/treks) only with a permitted operator.
 
 ## Weather and What to Pack
 
@@ -756,7 +756,7 @@ Booking questions are answered in our [FAQ](/faq).`,
     tags: ['christmas in dharamshala', 'christmas in mcleod ganj 2026', 'christmas dharamshala 2026', 'St John in the Wilderness', 'New Year', 'Winter', 'McLeod Ganj', 'Festivals', 'Snow'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-28',
-    updated_at: '2026-10-29',
+    updated_at: '2026-12-12',
     image: placeImage('dharamshala-snow'),
     image_alt: 'Snow on the Dhauladhar above Dharamshala and McLeod Ganj in winter around Christmas and New Year',
     read_time: 9,
@@ -765,6 +765,7 @@ Booking questions are answered in our [FAQ](/faq).`,
     meta_description: 'Christmas 2026 in Dharamshala is Fri 25 Dec, in the week of the Kangra Valley Carnival (24-31 Dec). St John church, crowds, snow odds and tips.',
     related_slugs: ['new-year-in-mcleod-ganj', 'kangra-valley-carnival-2026', 'dharamshala-in-winter-snowfall', 'himachal-snowfall-tracker', 'nightlife-bars-mcleod-ganj', 'naddi-dal-lake-guide'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Christmas in Dharamshala: St John church unites faiths in celebration (Asianet Newsable / ANI, 25 December 2025; checked 29 October 2026)', url: 'https://newsable.asianetnews.com/india/christmas-in-dharamshala-st-john-church-unites-faiths-in-celebration-articleshow-020aei3' },
       { title: 'St. John in the Wilderness Church, Dharamshala: built 1852, Diocese of Amritsar, Lord Elgin grave (Wikipedia; checked 29 October 2026)', url: 'https://en.wikipedia.org/wiki/St._John_in_the_Wilderness_Church_(Dharamshala)' },
       { title: 'Kangra Valley Carnival to be held in Dharamsala from December 24 to 31 (UNI, 30 September 2026; checked 29 October 2026)', url: 'https://www.uniindia.com/north-india/culture-himachal-kangra-valley-carnival/198184' },

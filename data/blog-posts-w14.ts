@@ -62,7 +62,7 @@ McLeod Ganj does not shut down in winter. Most of what you came for runs through
 | Kareri Lake | Not a December trek |
 | Kangra valley sights | Open, and noticeably warmer |
 
-**Triund in December.** Early December can be one of the nicest times on the trail: dry, sharp views and cold air. Later in the month, ice can form on the steep section above Magic View, and nights at the campsite are well below freezing. In January 2026 the Kangra district administration banned trekking above 3,000 m and made prior permission from the SP Kangra office mandatory for Triund and Kareri, with permissions cancelled automatically when a weather warning is issued. Similar orders have been issued in past winters, so expect something like it again. Ask at the forest checkpost, your stay or a permitted operator before you go, and carry ID and cash for the entry fee, plus an extra ₹500 in case the reported (unconfirmed) refundable waste deposit is collected. Details are in our [Triund trek guide](/blog/triund-trek-complete-guide).
+**Triund in December.** Early December can be one of the nicest times on the trail: dry, sharp views and cold air. Later in the month, ice can form on the steep section above Magic View, and nights at the campsite are well below freezing. The DM Kangra order of 10 December 2026 (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above in Kangra district from 20 December 2026 until further orders. Triund, Kareri and Adi Himani Chamunda are allowed only with prior permission from the SP Kangra office, and any IMD Shimla warning or alert cancels it. Ask at the forest checkpost, your stay or a permitted operator before you go, and carry ID and cash for the entry fee, plus an extra ₹500 in case the reported (unconfirmed) refundable waste deposit is collected. Details are in our [Triund trek guide](/blog/triund-trek-complete-guide).
 
 **The ropeway.** The Dharamshala Skyway between lower Dharamshala and McLeod Ganj was suspended after a landslide near one of its towers in August 2025. Listed hours are 9:30 am to 6 pm, but it was closed for maintenance from 21 to 30 October 2026, its reopening was not confirmed when we checked on 2 November, and winter weather can stop it, so check the current status before you go. Our [Skyway guide](/blog/dharamshala-skyway-ropeway-guide) has the details. Taxis and local buses run every day.
 
@@ -154,7 +154,7 @@ Full options and timings are in our [how to reach Dharamshala guide](/blog/how-t
     tags: ['december', 'mcleod ganj', 'dharamshala', 'winter', 'snow', 'christmas', 'new year', 'weather'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-16',
-    updated_at: '2026-10-24',
+    updated_at: '2026-12-12',
     image: placeImage('dharamshala-snow'),
     image_alt: 'Snow on the Dhauladhar range above McLeod Ganj in winter',
     read_time: 10,
@@ -163,6 +163,7 @@ Full options and timings are in our [how to reach Dharamshala guide](/blog/how-t
     meta_description: 'McLeod Ganj in December: sunny days 9-15°C, nights 0-5°C, snow on the peaks; snow in town is occasional, likelier late in the month. Weekly weather, tips.',
     related_slugs: ['dharamshala-in-winter-snowfall', 'dharamshala-in-december-january', 'best-time-to-visit-dharamshala', 'triund-trek-complete-guide', 'himachal-snowfall-tracker', 'kangra-valley-carnival-2026'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Kangra district bans trekking above 3,000 m (The Tribune, December 2022)', url: 'https://www.tribuneindia.com/news/himachal/trekking-beyond-3-000-m-banned-in-kangra-district-466046' },
       { title: 'Himachal: Kangra administration bans trekking above 3,000 metres (The Week / PTI, 6 January 2026)', url: 'https://www.theweek.in/wire-updates/national/2026/01/06/himachal-kangra-administration-bans-trekking-above-3-000-metres.amp.html' },
       { title: 'Dharamshala Skyway operations suspended after landslide (The Tribune, August 2025)', url: 'https://www.tribuneindia.com/news/himachal/dharamshala-skyway-ropeway-operations-temporarily-suspended-due-to-massive-landslide' },

@@ -319,7 +319,7 @@ Snow closes roads quickly, sometimes within hours, and they reopen only after cl
 - **High passes close first.** On 15 October 2026, Rohtang-Sarchu, Darcha-Shinku La and Gramphu-Batal were declared inaccessible, Sach Pass was closed, and the Manali-Kaza road shut.
 - **The Atal Tunnel road gets slippery.** Vehicles were skidding near the north portal on 15 October 2026. The tunnel itself is not a promise that the road beyond is open on any given day.
 - **Town roads can block too.** On 23 January 2026 the Shimla-Kufri road closed and vehicles were stuck near Dhalli Tunnel. In Dharamshala, the McLeod Ganj, Naddi and Dharamkot roads can be icy or blocked for a day after a fall.
-- **High treks may be restricted.** In January 2026 a Kangra district order made SP Kangra permission mandatory for treks such as Triund and Kareri, with permissions cancelled on weather alerts. Ask before booking a [winter trek](/treks).
+- **High treks may be restricted.** From 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above; Triund, Kareri and Adi Himani Chamunda need prior SP Kangra permission, cancelled on any IMD Shimla alert. Ask before booking a [winter trek](/treks).
 
 **Simple rules:** travel in daylight, leave a spare day, do not try to cross a road or pass the police have closed, and use a driver used to hill roads rather than driving yourself in fresh snow.
 
@@ -346,7 +346,7 @@ This page is updated through the 2026-27 season. Last checked: 2 November 2026 (
     tags: ['snowfall in himachal', 'himachal snowfall 2026', 'snowfall update', 'where is it snowing', 'snow report himachal', 'atal tunnel snow', 'rohtang snow', 'manali snowfall', 'shimla snowfall', 'dharamshala snowfall', 'mcleod ganj snow', 'winter'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-26',
-    updated_at: '2026-10-26',
+    updated_at: '2026-12-12',
     image: placeImage('dharamshala-snow'),
     image_alt: 'Snow-covered Dhauladhar peaks above Naddi village near McLeod Ganj, Dharamshala',
     read_time: 9,
@@ -355,6 +355,7 @@ This page is updated through the 2026-27 season. Last checked: 2 November 2026 (
     meta_description: 'As of 26 Oct 2026, snow is only on Himachal’s high passes, the Atal Tunnel north portal and Dhauladhar peaks, not in town. Dated log and road checks.',
     related_slugs: ['dharamshala-in-winter-snowfall', 'mcleod-ganj-in-december', 'dharamshala-in-december-january', 'dharamshala-to-manali'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Meteorological Centre Shimla, India Meteorological Department (official forecasts and district warnings)', url: 'https://mausam.imd.gov.in/shimla/' },
       { title: 'Snowfall near Atal Tunnel north portal, IANS photos (Social News XYZ, 25 October 2026; checked 26 October 2026)', url: 'https://www.socialnews.xyz/2026/10/25/manali-fresh-snowfall-near-atal-tunnel-gallery-2/' },
       { title: 'Snow near Rohtang and Atal Tunnel, Keylong at -2.2 C; forecast for coming days (Himachal Dastak, 25 October 2026; checked 26 October 2026)', url: 'https://himachaldastak.com/himachal-snowfall-weather-update-keylong-temperature-minus-2-2/' },

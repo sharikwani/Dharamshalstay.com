@@ -25,7 +25,7 @@ This chart puts every distance we publish in one place, so you do not have to op
 | Khajjiar | About 147 to 150 km (Dalhousie plus 22 to 24 km) | 5 to 6 hours | Via Dalhousie; a taxi is far easier | [Dalhousie and Khajjiar from Dharamshala](/blog/dalhousie-khajjiar-from-dharamshala) |
 | Chamba | About 165 to 185 km via Banikhet (HPTDC lists 185 km) | 5.5 to 6.5 hours | Bus via Banikhet; check HRTC | [Dalhousie, Khajjiar and Chamba trip](/blog/dalhousie-khajjiar-from-dharamshala) |
 | Amritsar | About 200 to 210 km | 5 to 6 hours | HRTC direct bus, 6 to 7 hours | [Dharamshala to Amritsar distance](/blog/amritsar-to-dharamshala) |
-| Jammu | About 190 to 210 km via Pathankot | 5 to 6 hours | Train from Jammu to Pathankot, then bus or taxi | No separate guide yet |
+| Jammu | About 190 to 210 km via Pathankot | 5 to 6 hours | Train from Jammu to Pathankot, then bus or taxi | [Jammu to Dharamshala](/blog/jammu-to-dharamshala) |
 | Shimla | About 230 to 240 km via Hamirpur | 6 to 7 hours | HRTC bus, 8 to 9 hours | [Shimla to Dharamshala distance](/blog/shimla-to-dharamshala) |
 | Manali | About 230 to 250 km via Mandi | 7 to 9 hours | HRTC direct bus, 8 to 11 hours | [Dharamshala to Manali distance](/blog/dharamshala-to-manali) |
 | Chandigarh | About 235 to 250 km via Una | 5.5 to 7 hours | HRTC bus from ISBT Sector 43, 7 to 9 hours | [Chandigarh to Dharamshala distance](/blog/chandigarh-to-dharamshala) |

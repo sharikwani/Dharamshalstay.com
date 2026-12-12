@@ -116,7 +116,7 @@ Local temple calendars can differ by a day. For reference, Sharad Navratri 2026 
 | Devi temple circuit | Chamunda, Brajeshwari, Kangra Fort, Jwalamukhi | Pilgrims; see our [Kangra devi temples guide](/blog/kangra-devi-temples-guide) |
 | Heritage day | Chamunda, then [Kangra Fort](/blog/kangra-fort-guide) | History lovers |
 
-**Adi Himani Chamunda trek.** The older shrine sits high on the Dhauladhar ridge above the temple. Incredible India puts it about 16 km uphill. It is a long, steep day hike of 7 to 9 hours for most people. The shrine is below 3,000 m, and as of 2 November 2026 no permission is needed for treks that stay below 3,000 m. Winter orders can change that: a **Kangra district order of 6 January 2026** required SP Kangra permission for Adi Himani Chamunda, Triund and Kareri, cancelled on weather alerts, so check again before a winter trek. Our guided [Adi Himani Chamunda trek](/treks/adi-himani-chamunda-trek) includes transfers and a local guide, and you can browse all our [treks from Dharamshala](/treks).
+**Adi Himani Chamunda trek.** The older shrine sits high on the Dhauladhar ridge above the temple. Incredible India puts it about 16 km uphill. It is a long, steep day hike of 7 to 9 hours for most people. No permission is needed until 19 December 2026, but from 20 December 2026 a **DM Kangra order of 10 December 2026** (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above and allows Adi Himani Chamunda, Triund and Kareri only with prior permission from the SP Kangra office, cancelled on any IMD Shimla warning or alert. Our guided [Adi Himani Chamunda trek](/treks/adi-himani-chamunda-trek) includes transfers and a local guide, and you can browse all our [treks from Dharamshala](/treks).
 
 ## Where should I stay to visit Chamunda Devi?
 
@@ -132,12 +132,12 @@ Most people visit as a short trip from **lower Dharamshala**, which is closer th
 | Aarti times | Not confirmed; no official timetable found |
 | Dress code | No published rules found |
 | Bus timetable and fare | Not checked |
-| Permission for the Adi Himani Chamunda trek | Not needed below 3,000 m as of 2 November 2026 (our local team); winter orders such as the one of 6 January 2026 can require it |`,
+| Permission for the Adi Himani Chamunda trek | Not needed until 19 December 2026; from 20 December 2026 it needs prior SP Kangra permission under DM Kangra order No. 967/DM-Winter 26 (10 December 2026) |`,
     category: 'Temples & Heritage',
     tags: ['chamunda devi temple', 'chamunda devi temple timings', 'chamunda nandikeshwar dham', 'chamunda temple dharamshala', 'kangra temples', 'navratri', 'adi himani chamunda', 'day trips from dharamshala', 'kangra valley'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-11-02',
-    updated_at: '2026-11-02',
+    updated_at: '2026-12-12',
     image: placeImage('chamunda-devi'),
     image_alt: 'Chamunda Devi temple complex and riverside ghat on the Baner river near Dharamshala',
     read_time: 7,
@@ -146,6 +146,7 @@ Most people visit as a short trip from **lower Dharamshala**, which is closer th
     meta_description: 'Chamunda Devi is 15 km from Dharamshala on the Palampur road, open about 6 am to 8-9 pm. Legend, Shiva cave, aarti, Navratri 2027, taxi and bus.',
     related_slugs: ['kangra-devi-temples-guide', 'kangra-fort-guide', 'palampur-travel-guide', 'places-to-visit-in-kangra', 'sidhbari-norbulingka-gyuto-guide', 'baijnath-temple-guide'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Shri Chamunda Nandikeshwar Dham: location, timings, legend, Nandikeshwar cave (Kangra district administration, official; updated 19 December 2025, checked 2 November 2026)', url: 'https://hpkangra.nic.in/tourist-place/shri-chamunda-nandikeshwar-dham/' },
       { title: 'Chamunda Devi: opening hours and history (Incredible India, Ministry of Tourism; checked 2 November 2026)', url: 'https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/chamunda-devi' },
       { title: 'Chamunda Devi Temple: coordinates, distances, Shaktipeeth status (Wikipedia; checked 2 November 2026)', url: 'https://en.wikipedia.org/wiki/Chamunda_Devi_Temple' },
@@ -177,7 +178,7 @@ Most people visit as a short trip from **lower Dharamshala**, which is closer th
       },
       {
         question: 'What is Adi Himani Chamunda?',
-        answer: 'Adi Himani Chamunda is the original hilltop shrine of the goddess, high on the Dhauladhar ridge above the main temple, reached by a long, steep pilgrim trek of about 7 to 9 hours for most people. As of 2 November 2026 no permission is needed, because the shrine is below 3,000 m, but winter orders such as the one of 6 January 2026 have required SP Kangra permission, so check again in winter.',
+        answer: 'Adi Himani Chamunda is the original hilltop shrine of the goddess, high on the Dhauladhar ridge above the main temple, reached by a long, steep pilgrim trek of about 7 to 9 hours for most people. No permission is needed until 19 December 2026; from 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) allows the trek only with prior SP Kangra permission, cancelled on any IMD Shimla warning or alert.',
       },
       {
         question: 'When is Chamunda Devi temple most crowded?',

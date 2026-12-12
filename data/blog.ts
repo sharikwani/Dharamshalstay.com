@@ -45,6 +45,11 @@ import { blogPostsW37 } from './blog-posts-w37';
 import { blogPostsW38 } from './blog-posts-w38';
 import { blogPostsW39 } from './blog-posts-w39';
 import { blogPostsW40 } from './blog-posts-w40';
+import { blogPostsW41 } from './blog-posts-w41';
+import { blogPostsW42 } from './blog-posts-w42';
+import { blogPostsW43 } from './blog-posts-w43';
+import { blogPostsW44 } from './blog-posts-w44';
+import { blogPostsW45 } from './blog-posts-w45';
 import { coreOverrides } from './blog-core';
 
 // Real photos of each place (see lib/place-images.ts).
@@ -157,7 +162,7 @@ The standard route starts from Gallu Devi temple above Dharamkot. From there the
 
 Forest Department entry fee: Rs.100 per person per day. Overnight tent fee: about Rs.550 for two people (includes entry). Overnight stays at the top are capped (about 20 tents / 40 people), so book camping through a registered operator. Fees were last revised in 2024 -- check locally before you go.
 
-**2026 updates:** a refundable Rs.500 waste deposit for Triund trekkers was reported in August 2026 but we could not find an official notice, so carry Rs.500 extra in cash in case it is collected -- and bring your non-biodegradable waste back down either way. In January 2026 the Kangra District Disaster Management Authority also restricted trekking above 3,000 m and routed permission for Triund and Kareri through the SP Kangra office during bad-weather spells. Rules have been changing through 2026, so confirm the current position at the Gallu checkpost or with us before you set out. See our [Triund camping guide](/blog/triund-camping-guide) for overnight rules.
+**2026 updates:** a refundable Rs.500 waste deposit for Triund trekkers was reported in August 2026 but we could not find an official notice, so carry Rs.500 extra in cash in case it is collected -- and bring your non-biodegradable waste back down either way. From 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26, 10 December 2026) bans all trekking at 2,500 m and above and allows Triund, Kareri and Adi Himani Chamunda only with prior SP Kangra permission, cancelled on any IMD Shimla alert. Rules have been changing through 2026, so confirm the current position at the Gallu checkpost or with us before you set out. See our [Triund camping guide](/blog/triund-camping-guide) for overnight rules.
 
 ## Best Time to Trek
 
@@ -175,7 +180,7 @@ We recommend staying in [McLeod Ganj](/blog/best-hotels-in-mcleod-ganj) the nigh
 
 If Triund gives you the trekking bug, consider a [Bir Billing paragliding trip](/blog/bir-billing-paragliding-guide) for a completely different adrenaline rush. [Browse our trek packages](/treks) or [contact us](/contact) for guided trips.`,
     category: 'Treks', tags: ['triund', 'trekking', 'dharamshala', 'hiking', 'camping'],
-    author: 'Dharamshala Stay Team', published_at: '2026-02-01', updated_at: '2026-10-01',
+    author: 'Dharamshala Stay Team', published_at: '2026-02-01', updated_at: '2026-12-12',
     image: UI.trek1, image_alt: 'Triund summit with Dhauladhar mountain view',
     read_time: 10, featured: true,
     meta_title: 'Triund Trek Guide 2026: Route, Permits & Camping',
@@ -496,7 +501,7 @@ function withPhotoAlt(post: BlogPost): BlogPost {
 }
 
 /** All guides, newest first. */
-export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC, ...blogPostsW1, ...blogPostsW2, ...blogPostsW3, ...blogPostsW4, ...blogPostsW5, ...blogPostsW6, ...blogPostsW7, ...blogPostsW8, ...blogPostsW9, ...blogPostsE1, ...blogPostsW10, ...blogPostsW11, ...blogPostsW12, ...blogPostsW13, ...blogPostsW14, ...blogPostsW15, ...blogPostsW16, ...blogPostsW17, ...blogPostsW18, ...blogPostsW19, ...blogPostsW20, ...blogPostsW21, ...blogPostsW22, ...blogPostsW23, ...blogPostsW24, ...blogPostsW25, ...blogPostsW26, ...blogPostsW27, ...blogPostsW28, ...blogPostsW29, ...blogPostsW30, ...blogPostsW31, ...blogPostsW32, ...blogPostsW33, ...blogPostsW34, ...blogPostsW35, ...blogPostsW36, ...blogPostsW37, ...blogPostsW38, ...blogPostsW39, ...blogPostsW40, ...corePosts]
+export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC, ...blogPostsW1, ...blogPostsW2, ...blogPostsW3, ...blogPostsW4, ...blogPostsW5, ...blogPostsW6, ...blogPostsW7, ...blogPostsW8, ...blogPostsW9, ...blogPostsE1, ...blogPostsW10, ...blogPostsW11, ...blogPostsW12, ...blogPostsW13, ...blogPostsW14, ...blogPostsW15, ...blogPostsW16, ...blogPostsW17, ...blogPostsW18, ...blogPostsW19, ...blogPostsW20, ...blogPostsW21, ...blogPostsW22, ...blogPostsW23, ...blogPostsW24, ...blogPostsW25, ...blogPostsW26, ...blogPostsW27, ...blogPostsW28, ...blogPostsW29, ...blogPostsW30, ...blogPostsW31, ...blogPostsW32, ...blogPostsW33, ...blogPostsW34, ...blogPostsW35, ...blogPostsW36, ...blogPostsW37, ...blogPostsW38, ...blogPostsW39, ...blogPostsW40, ...blogPostsW41, ...blogPostsW42, ...blogPostsW43, ...blogPostsW44, ...blogPostsW45, ...corePosts]
   .map((p) => (coreOverrides[p.slug] ? { ...p, ...coreOverrides[p.slug] } : p))
   .map(withPhotoAlt)
   .sort((a, b) => b.published_at.localeCompare(a.published_at));

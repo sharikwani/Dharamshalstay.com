@@ -244,7 +244,7 @@ export const faqCategories: FAQCategory[] = [
       {
         question: 'Can I go beyond Triund to Snowline and Indrahar Pass?',
         answer:
-          "Yes, but only with a guide and proper preparation. Snowline Cafe and Laka Got lie roughly 2-2.5 km beyond Triund, while Indrahar Pass at about 4,300 m involves a long, exposed day with boulder scrambling. The Kangra administration has at times banned trekking above 3,000 m during snowfall, so check current orders and the forecast. This is a serious high-altitude trek, not a casual add-on.",
+          "Yes, but only with a guide and proper preparation. Snowline Cafe and Laka Got lie roughly 2-2.5 km beyond Triund, while Indrahar Pass at about 4,300 m involves a long, exposed day with boulder scrambling. From 20 December 2026 a DM Kangra order bans all trekking at 2,500 m and above for the winter (Triund, Kareri and Adi Himani Chamunda only with SP Kangra permission), so Indrahar is closed in winter; check current orders and the forecast. This is a serious high-altitude trek, not a casual add-on.",
         link: { href: '/treks', label: 'All treks near Dharamshala' },
       },
       {

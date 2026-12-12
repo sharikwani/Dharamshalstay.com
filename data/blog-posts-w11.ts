@@ -232,7 +232,7 @@ Arrive by afternoon, avoid driving the hill roads after dark, and keep a buffer 
 - **Tibetan butter tea and thukpa** — The right season for hot Tibetan comfort food. [Tibetan food guide](/blog/tibetan-food-mcleod-ganj).
 - **Cafe hopping** — Settle into a window seat at a McLeod Ganj cafe with a view of snow-dusted rooftops. [Cafe guide](/blog/top-cafes-in-mcleod-ganj).
 - **Meditation and yoga retreats** — Winter is the quietest and most introspective season. Tushita and other centres run sessions through winter. [Meditation and yoga guide](/blog/meditation-yoga-retreats-dharamshala).
-- **Triund snow trek** — On a clear day, with microspikes, poles and ideally a guide, a snowy Triund is spectacular. Check the current permission rules first (past winter orders required SP Kangra permission and cancelled it on weather alerts) and never go after fresh heavy snow. Read the [Triund guide](/blog/triund-trek-complete-guide) or book a [guided Triund trek](/treks/triund-trek).
+- **Triund snow trek** — On a clear day, with microspikes, poles and ideally a guide, a snowy Triund is spectacular. From 20 December 2026 Triund needs prior permission from the SP Kangra office, and any IMD Shimla warning or alert cancels it (DM Kangra order of 10 December 2026) and never go after fresh heavy snow. Read the [Triund guide](/blog/triund-trek-complete-guide) or book a [guided Triund trek](/treks/triund-trek).
 
 ## What to Pack for Winter Dharamshala
 
@@ -266,7 +266,7 @@ The reward is Dharamshala at its clearest and least crowded.
     tags: ['december', 'january', 'winter', 'snow', 'dharamshala', 'christmas', 'new year', 'weather', 'dharamshala in january', 'mcleod ganj snow', 'kangra valley carnival'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-11',
-    updated_at: '2026-10-29',
+    updated_at: '2026-12-12',
     image: placeImage('dharamshala-snow'),
     image_alt: 'Snow-covered McLeod Ganj with the Dhauladhar range in winter',
     read_time: 10,
@@ -293,7 +293,7 @@ The reward is Dharamshala at its clearest and least crowded.
       },
       {
         question: 'Is Triund open in December and January?',
-        answer: 'Often, but check before you go. Triund is snowy and icy in midwinter, and in recent winters (27 November 2024 and 6 January 2026) the Kangra administration banned trekking above 3,000 m and required SP Kangra permission for Triund, cancelling permissions on weather alerts. Go on a clear day with microspikes and preferably a local guide.',
+        answer: 'Often, but check before you go. Triund is snowy and icy in midwinter, and Kangra orders have restricted winter trekking before (27 November 2024, 6 January 2026). From 20 December 2026 a new order bans all trekking at 2,500 m and above and allows Triund only with prior SP Kangra permission, cancelled on any IMD Shimla alert. Go on a clear day with microspikes and preferably a local guide.',
       },
       {
         question: 'Are hotels cheaper in Dharamshala in January?',
@@ -309,6 +309,7 @@ The reward is Dharamshala at its clearest and least crowded.
       },
     ],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Dharamshala climate normals 1991-2020, India Meteorological Department (via Wikipedia climate table; checked 29 October 2026)', url: 'https://en.wikipedia.org/wiki/Dharamshala' },
       { title: 'IMD Meteorological Centre Shimla: forecasts and district warnings for Himachal Pradesh', url: 'https://mausam.imd.gov.in/shimla/' },
       { title: 'Snowfall grips McLeodganj, cold wave tightens hold on Kangra (The Tribune, 25 January 2026)', url: 'https://www.tribuneindia.com/news/himachal/snowfall-grips-mcleodganj-cold-wave-tightens-hold-on-kangra/' },

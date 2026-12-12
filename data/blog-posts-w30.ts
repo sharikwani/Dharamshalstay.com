@@ -279,7 +279,7 @@ Here are the main winter destinations side by side. Snow odds are our assessment
 
 - **Solang and the Atal Tunnel side of Manali.** Higher than Manali town, so snow tends to come here earlier and stay longer. After fresh snow, police restrict traffic beyond Solang: on 2 January 2021 about 250 tourist vehicles were turned back (The Tribune). Rohtang Pass itself closes to traffic for the winter. Read [Rohtang Pass and Atal Tunnel status](/blog/rohtang-pass-atal-tunnel-status) and [Manali in December and January](/blog/manali-in-december-january).
 - **Kufri and Narkanda, above Shimla.** On 28 December 2020 Kufri had 30 cm and Narkanda 15 cm while Shimla had 9 cm (The Tribune). Narkanda runs ski courses from January to March when there is snow (Incredible India). See [Shimla in December](/blog/shimla-in-december-christmas-new-year).
-- **Triund, above McLeod Ganj.** At about 2,850 m, the ridge holds snow roughly December to March, but a Kangra district order of 6 January 2026 restricted trekking above 3,000 m and made SP Kangra permission mandatory for Triund. Check the current position before you go: [Triund trek guide](/blog/triund-trek-complete-guide) and our [guided Triund trek](/treks/triund-trek).
+- **Triund, above McLeod Ganj.** At about 2,850 m, the ridge holds snow roughly December to March, but from 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above and allows Triund only with prior SP Kangra permission. Check the current position before you go: [Triund trek guide](/blog/triund-trek-complete-guide) and our [guided Triund trek](/treks/triund-trek).
 - **Naddi and Dharamkot.** The likeliest places for snow on your doorstep in the Dharamshala area: on 23 and 24 January 2026, Dharamkot got about 3 inches and Naddi about 2 inches. See [when it snows in Dharamshala](/blog/dharamshala-in-winter-snowfall).
 - **Spiti.** Snow is near-certain in mid-winter, but so are extremely cold nights; read [Spiti Valley in winter](/blog/spiti-valley-in-winter) before you consider it.
 
@@ -308,7 +308,7 @@ Quiet villages above McLeod Ganj at roughly 1,900 to 2,100 m, and the best bet i
 
 ### Triund (winter caution)
 
-Snow-covered ridge, big views, real risk. Snow and ice on the upper trail make it a different trek from October’s. The January 2026 district order on treks above 3,000 m means permission and weather alerts matter. **Suits:** fit hikers with a local guide, never solo after snow.
+Snow-covered ridge, big views, real risk. Snow and ice on the upper trail make it a different trek from October’s. The DM Kangra winter order (No. 967/DM-Winter 26, from 20 December 2026) bans trekking at 2,500 m and above except Triund, Kareri and Adi Himani Chamunda with SP Kangra permission, so permission and weather alerts matter. **Suits:** fit hikers with a local guide, never solo after snow.
 
 ### Bir
 
@@ -401,7 +401,7 @@ We can arrange every leg by road: [Delhi to Dharamshala taxi](/taxi/delhi-to-dha
     tags: ['himachal in winter', 'best places to visit in himachal in winter', 'himachal snowfall', 'snow in himachal', 'winter destinations himachal', 'dharamshala in winter', 'manali in winter', 'shimla in winter', 'spiti in winter', 'himachal itinerary winter'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-26',
-    updated_at: '2026-10-26',
+    updated_at: '2026-12-12',
     image: placeImage('dharamshala-snow'),
     image_alt: 'Snow-covered Dhauladhar peaks above Naddi village near McLeod Ganj, one of the best winter bases in Himachal',
     read_time: 12,
@@ -410,6 +410,7 @@ We can arrange every leg by road: [Delhi to Dharamshala taxi](/taxi/delhi-to-dha
     meta_description: 'For snow in Himachal, go high: Solang, Sissu, Narkanda, Kufri, Triund. Without snow: Dharamshala, Bir, Palampur. Snow odds, closed roads, 3-7 day plans.',
     related_slugs: ['dharamshala-in-winter-snowfall', 'dharamshala-in-december-january', 'dalhousie-khajjiar-from-dharamshala', 'himachal-itinerary-delhi-dharamshala-manali', 'manali-travel-guide', 'shimla-travel-guide'],
     sources: [
+      { title: 'DM Kangra order No. 967/DM-Winter 26, 10 Dec 2026', url: 'https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/12/17969025436845.pdf' },
       { title: 'Lahaul-Spiti district administration: routes to Kaza, Kunzum closure, Shimla-Kaza Blue Route (official; checked 26 October 2026)', url: 'https://hplahaulspiti.nic.in/?p=2807' },
       { title: 'Gramphu-Kaza highway officially closed for traffic via Kunzum Pass (The Tribune, 23 November 2024)', url: 'https://tribuneindia.com/news/gramphu-kaza-highway-officially-closed-for-traffic-via-kunzum-pass' },
       { title: 'NHAI restores Aut-Luhri road via Jalori Pass after 36-day closure (The Tribune, 9 February 2025)', url: 'https://www.tribuneindia.com/news/himachal/nhai-restores-aut-luhri-road-via-jalori-pass' },
@@ -439,7 +440,7 @@ We can arrange every leg by road: [Delhi to Dharamshala taxi](/taxi/delhi-to-dha
       },
       {
         question: 'Is Triund open in winter?',
-        answer: 'The trail is snowy and icy in winter, and a Kangra district order of 6 January 2026 restricted trekking above 3,000 m and made SP Kangra permission mandatory for Triund, with permissions cancelled on weather alerts. Check the current position before you go and hike only with a local guide after snow.',
+        answer: 'The trail is snowy and icy in winter, and from 20 December 2026 a DM Kangra order (No. 967/DM-Winter 26) bans all trekking at 2,500 m and above and allows Triund only with prior SP Kangra permission, cancelled on any IMD Shimla alert. Check the current position before you go and hike only with a local guide after snow.',
       },
       {
         question: 'Which places in Himachal are good in winter without snow?',
