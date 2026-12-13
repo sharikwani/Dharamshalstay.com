@@ -6,6 +6,7 @@ import { localizePath, type Lang } from '@/lib/i18n/core';
 import { COLLECTIONS } from '@/lib/hotels/collections';
 import NewsletterSignup from '@/components/email/NewsletterSignup';
 import BrandMark from '@/components/brand/BrandMark';
+import GoogleFavoritesButton from '@/components/layout/GoogleFavoritesButton';
 
 const GUIDE_SLUGS = [
   'dharamshala-complete-travel-guide', 'places-to-visit-in-dharamshala', 'things-to-do-in-mcleod-ganj',
@@ -39,6 +40,10 @@ export default function Footer({ lang }: { lang: Lang }) {
               <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-2 hover:text-orange-400"><Mail className="h-4 w-4 text-orange-500" /> {siteConfig.email}</a>
               <p className="flex items-start gap-2"><MapPin className="h-4 w-4 text-orange-500 mt-0.5 shrink-0" />{t.footer.address}</p>
               <a href={siteConfig.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-orange-400"><Instagram className="h-4 w-4 text-orange-500" /> @{siteConfig.instagramHandle}</a>
+            </div>
+            <div className="mt-5">
+              <p className="text-xs text-slate-400 mb-2">{lang === 'hi' ? 'Google पर हमारी गाइड ज़्यादा देखें:' : 'See our guides more often on Google:'}</p>
+              <GoogleFavoritesButton label={lang === 'hi' ? 'Google पर पसंदीदा में जोड़ें' : 'Add us to Google favorites'} />
             </div>
           </div>
           <div>
