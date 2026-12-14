@@ -32,6 +32,8 @@ export type DharamshalaEvent = {
   organizerUrl?: string;
   /** Open to the public without a ticket (Google Events: a free offer). */
   free?: boolean;
+  /** Ticketed: the lowest published ticket price in Rs and where it is sold (Google Events: offers). */
+  ticket?: { from: number; url: string };
 };
 
 export const eventsChecked = '2026-11-14';
@@ -56,6 +58,7 @@ export const EVENTS: DharamshalaEvent[] = [
       { label: 'UNI: Kangra Valley Carnival plans', url: 'https://www.uniindia.com/north-india/culture-himachal-kangra-valley-carnival/198184' },
     ],
     page: '/blog/kangra-valley-carnival-2026', image: 'mcleod-ganj', organizer: 'Kangra district administration', organizerUrl: 'https://hpkangra.nic.in/',
+    ticket: { from: 1499, url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
   },
   {
     id: 'snow-season-2027', name: 'Snow season in McLeod Ganj, Naddi and Triund', start: '2027-01-01', end: '2027-02-28', status: 'usual',
@@ -74,6 +77,7 @@ export const EVENTS: DharamshalaEvent[] = [
     note: 'Expected date from published calendars; the Men-Tsee-Khang Tibetan calendar fixes it. Some shops and restaurants close for the first days.',
     sources: [{ label: 'Office Holidays: Losar dates', url: 'https://www.officeholidays.com/holidays/losar' }],
     page: '/monasteries-meditation', image: 'prayer-flags', free: true,
+    organizer: 'Central Tibetan Administration (Department of Religion and Culture)', organizerUrl: 'https://tibet.net/',
   },
   {
     id: 'long-life-prayer-2027-02', name: 'Long Life Prayer for the Dalai Lama', start: '2027-02-24', status: 'confirmed',
@@ -83,6 +87,7 @@ export const EVENTS: DharamshalaEvent[] = [
     note: 'His official schedule says events are subject to change. Phones and bags are usually not allowed inside; plan to queue early.',
     sources: [{ label: 'dalailama.com schedule', url: 'https://www.dalailama.com/schedule' }],
     page: '/blog/dalai-lama-temple-guide', image: 'tsuglagkhang', free: true,
+    organizer: 'Dudjom Lingpa’s Troma Practice Group, the Tibetan Community in Canada and the New York & New Jersey Dolchok Tsokpa', organizerUrl: 'https://www.dalailama.com/schedule',
   },
   {
     id: 'chaitra-navratri-2027', name: 'Chaitra Navratri 2027 at Chamunda Devi and Jwalaji', start: '2027-04-07', end: '2027-04-15', status: 'expected',
@@ -92,6 +97,7 @@ export const EVENTS: DharamshalaEvent[] = [
     note: 'Start date from a published panchang; temple timings change during Navratri.',
     sources: [{ label: 'Dekho Panchang: Chaitra Navratri 2027', url: 'https://dekhopanchang.com/en/festivals/chaitra-navratri/2027' }],
     image: 'chamunda-devi', free: true,
+    organizer: 'Kangra district administration', organizerUrl: 'https://hpkangra.nic.in/',
   },
   {
     id: 'saga-dawa-2027', name: 'Saga Dawa Duchen 2027', start: '2027-05-20', status: 'expected',
@@ -110,6 +116,7 @@ export const EVENTS: DharamshalaEvent[] = [
     note: 'The 2027 programme is not announced, and His Holiness is not always in Dharamshala on the day. July is monsoon season.',
     sources: [{ label: 'Daily Pioneer: 91st birthday in Himachal (2026)', url: 'https://dailypioneer.com/news/dalai-lama---s-91st-birthday-celebrated-across-himachal-pradesh' }],
     image: 'tsuglagkhang', free: true,
+    organizer: 'Central Tibetan Administration', organizerUrl: 'https://tibet.net/',
   },
 ];
 
