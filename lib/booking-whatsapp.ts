@@ -324,9 +324,9 @@ export function detailsLine(v: BookingView): string {
 /** Who to call on the day: the driver/guide, else the hotel, else the partner, else us. */
 export function dayContact(v: BookingView): string {
   if (v.staff_text) return `${roleOf(v)} ${v.staff_text}`;
-  if (v.category === 'hotel') return hotelContactLine(v) || `Dharamshala Stay ${siteConfig.phone}`;
+  if (v.category === 'hotel') return hotelContactLine(v) || `Dharamshala Stay WhatsApp ${siteConfig.whatsappDisplay}`;
   if (v.partner_contact?.phone) return `${v.partner_contact.name} ${v.partner_contact.phone}`;
-  return `Dharamshala Stay ${siteConfig.phone}`;
+  return `Dharamshala Stay WhatsApp ${siteConfig.whatsappDisplay}`;
 }
 
 export const requestReceivedParams = (v: BookingView) => [firstName(v), v.booking_ref, v.item_name, bookingWhen(v).date].map(cleanParam);

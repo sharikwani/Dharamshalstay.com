@@ -125,7 +125,7 @@ export async function TaxiRouteView({ slug, lang }: { slug: string; lang: Lang }
           '@context': 'https://schema.org',
           '@type': 'TaxiService',
           name: g.from + ' to ' + g.to + ' Taxi',
-          provider: { '@type': 'TravelAgency', name: siteConfig.name, url: siteConfig.url, telephone: siteConfig.phone },
+          provider: { '@type': 'TravelAgency', name: siteConfig.name, url: siteConfig.url },
           areaServed: [g.from, g.to],
           url: siteConfig.url + href('/taxi/' + g.slug),
           offers: g.vehicles.map((v) => ({ '@type': 'Offer', name: v.name, price: v.price, priceCurrency: 'INR' })),

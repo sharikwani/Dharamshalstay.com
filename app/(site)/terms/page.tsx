@@ -54,7 +54,7 @@ export default function TermsPage() {
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">11. How can I contact you about these terms?</h2>
-          <p>Email: {siteConfig.email} | Phone: {siteConfig.phone}<br />Address: {siteConfig.address}</p>
+          <p>Email: {siteConfig.email} | WhatsApp: {siteConfig.whatsappDisplay}<br />Address: {siteConfig.address}</p>
         </section>
       </div>
     </div>

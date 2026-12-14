@@ -45,7 +45,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">6. What are your rights?</h2>
-          <p>You may access, correct, or delete your personal data by contacting us at {siteConfig.email} or calling {siteConfig.phone}. We will respond to valid requests within 30 days.</p>
+          <p>You may access, correct, or delete your personal data by contacting us at {siteConfig.email} or messaging us on WhatsApp at {siteConfig.whatsappDisplay}. We will respond to valid requests within 30 days.</p>
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">7. What about links to other websites?</h2>
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">9. How can I contact you about privacy?</h2>
-          <p>Email: {siteConfig.email} | Phone: {siteConfig.phone}<br />Address: {siteConfig.address}</p>
+          <p>Email: {siteConfig.email} | WhatsApp: {siteConfig.whatsappDisplay}<br />Address: {siteConfig.address}</p>
         </section>
       </div>
     </div>

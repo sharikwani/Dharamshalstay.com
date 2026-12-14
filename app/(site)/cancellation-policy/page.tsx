@@ -104,7 +104,7 @@ export default function CancellationPolicyPage() {
 
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">How to Cancel</h2>
-          <p>To cancel a booking, contact us via WhatsApp at {siteConfig.whatsappDisplay}, call {siteConfig.phone}, or email {siteConfig.email}. Please have your booking reference number ready. We aim to confirm cancellation within 2 hours during business hours (9 AM - 9 PM IST).</p>
+          <p>To cancel a booking, contact us via WhatsApp at {siteConfig.whatsappDisplay}, or email {siteConfig.email}. Please have your booking reference number ready. We aim to confirm cancellation within 2 hours during business hours (9 AM - 9 PM IST).</p>
         </section>
 
         <section>
@@ -114,7 +114,7 @@ export default function CancellationPolicyPage() {
 
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">Contact</h2>
-          <p>For cancellation requests or refund inquiries: Email {siteConfig.email} | Phone {siteConfig.phone}<br />Address: {siteConfig.address}</p>
+          <p>For cancellation requests or refund inquiries: Email {siteConfig.email} | WhatsApp {siteConfig.whatsappDisplay}<br />Address: {siteConfig.address}</p>
         </section>
       </div>
     </div>

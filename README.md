@@ -157,7 +157,6 @@ UPDATE profiles SET role = 'admin' WHERE email = 'your-admin@email.com';
    - `SUPABASE_SERVICE_ROLE_KEY`
    - `NEXT_PUBLIC_SITE_URL` (your domain)
    - `NEXT_PUBLIC_WHATSAPP_NUMBER`
-   - `NEXT_PUBLIC_PHONE`
    - `NEXT_PUBLIC_EMAIL`
 4. Deploy
 

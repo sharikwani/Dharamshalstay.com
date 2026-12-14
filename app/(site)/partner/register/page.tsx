@@ -90,7 +90,7 @@ export default function PartnerRegister() {
           </div>
           <div>
             <label className="block text-sm font-medium text-slate-700 mb-1">Phone Number *</label>
-            <input name="phone" type="tel" required className="w-full px-3 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-brand-500 outline-none" placeholder="+91 98057 00665" />
+            <input name="phone" type="tel" required className="w-full px-3 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-brand-500 outline-none" placeholder="+91 98XXX XXXXX" />
           </div>
           <div>
             <label className="block text-sm font-medium text-slate-700 mb-1">Email *</label>

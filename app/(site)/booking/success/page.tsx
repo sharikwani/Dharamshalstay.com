@@ -59,7 +59,7 @@ function SuccessContent() {
       </div>
 
       <p className="text-xs text-slate-400 mt-8">
-        Questions? Call <a href={'tel:' + siteConfig.phone} className="text-brand-600">{siteConfig.phone}</a>
+        Questions? WhatsApp us on <a href={'https://wa.me/' + siteConfig.whatsapp} target="_blank" rel="noopener noreferrer" className="text-brand-600">{siteConfig.whatsappDisplay}</a>
       </p>
     </div>
   );

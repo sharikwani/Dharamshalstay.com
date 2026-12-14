@@ -203,7 +203,6 @@ const ABOUT = `${siteConfig.name} (${B}) is a local travel and booking platform 
 
 function contactBlock(): string {
   return facts([
-    ['Phone', siteConfig.phone],
     ['WhatsApp', 'https://wa.me/' + siteConfig.whatsapp],
     ['Email', siteConfig.email],
     ['Address', siteConfig.address],
@@ -319,7 +318,7 @@ export async function llmsFull(): Promise<string> {
 export async function pageMarkdown(path: string): Promise<string | null> {
   const [, section, slug, extra] = path.split('/');
   if (!section || !slug || extra) return null;
-  const footer = '\n\n---\n\nFrom ' + siteConfig.name + ' (' + B + '). Contact: ' + siteConfig.phone + ', ' + siteConfig.email + '\n';
+  const footer = '\n\n---\n\nFrom ' + siteConfig.name + ' (' + B + '). Contact: WhatsApp ' + siteConfig.whatsappDisplay + ', ' + siteConfig.email + '\n';
   switch (section) {
     case 'blog': { const p = getBlogBySlug(slug); return p ? blogMarkdown(p) + footer : null; }
     case 'destinations': { const d = await getDestinationBySlug(slug); return d ? destinationMarkdown(d) + footer : null; }

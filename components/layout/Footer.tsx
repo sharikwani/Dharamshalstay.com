@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Mail, Phone, MapPin, Instagram } from 'lucide-react';
+import { Mail, MessageCircle, MapPin, Instagram } from 'lucide-react';
 import { siteConfig, DESTINATION_LINKS } from '@/lib/config';
 import { fmt, getDict } from '@/lib/i18n/dict';
 import { localizePath, type Lang } from '@/lib/i18n/core';
@@ -36,7 +36,7 @@ export default function Footer({ lang }: { lang: Lang }) {
             <Link href={href('/')} className="flex items-center gap-2 mb-4"><BrandMark className="h-8 w-8 text-white" /><span className="text-lg font-heading font-bold text-white">Dharamshala Stay</span></Link>
             <p className="text-sm text-slate-400 mb-4">{t.footer.description}</p>
             <div className="space-y-2 text-sm">
-              <a href={`tel:${siteConfig.phone}`} className="flex items-center gap-2 hover:text-orange-400"><Phone className="h-4 w-4 text-orange-500" /> {siteConfig.phone}</a>
+              <a href={`https://wa.me/${siteConfig.whatsapp}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-orange-400"><MessageCircle className="h-4 w-4 text-orange-500" /> WhatsApp {siteConfig.whatsappDisplay}</a>
               <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-2 hover:text-orange-400"><Mail className="h-4 w-4 text-orange-500" /> {siteConfig.email}</a>
               <p className="flex items-start gap-2"><MapPin className="h-4 w-4 text-orange-500 mt-0.5 shrink-0" />{t.footer.address}</p>
               <a href={siteConfig.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-orange-400"><Instagram className="h-4 w-4 text-orange-500" /> @{siteConfig.instagramHandle}</a>

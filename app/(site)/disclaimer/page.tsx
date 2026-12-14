@@ -42,7 +42,7 @@ export default function DisclaimerPage() {
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">How can I contact you about this disclaimer?</h2>
-          <p>If you have questions about this disclaimer, contact us at {siteConfig.email} or call {siteConfig.phone}.</p>
+          <p>If you have questions about this disclaimer, contact us at {siteConfig.email} or WhatsApp us on {siteConfig.whatsappDisplay}.</p>
         </section>
       </div>
     </div>

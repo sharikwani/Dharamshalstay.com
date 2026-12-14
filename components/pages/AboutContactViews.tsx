@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Metadata } from 'next';
-import { MapPin, Shield, Heart, Users, MessageCircle, Phone, Mail, BookOpen, Camera, Building, Clock } from 'lucide-react';
+import { MapPin, Shield, Heart, Users, MessageCircle, Mail, BookOpen, Camera, Building, Clock } from 'lucide-react';
 import { Breadcrumb } from '@/components/ui/Cards';
 import InquiryForm from '@/components/forms/InquiryForm';
 import JsonLd from '@/components/seo/JsonLd';
@@ -34,7 +34,7 @@ export function AboutView({ lang }: { lang: Lang }) {
           inLanguage: lang === 'hi' ? 'hi-IN' : 'en-IN',
           mainEntity: {
             '@type': 'TravelAgency',
-            name: siteConfig.name, url: siteConfig.url, telephone: siteConfig.phone, email: siteConfig.email,
+            name: siteConfig.name, url: siteConfig.url, email: siteConfig.email,
             address: { '@type': 'PostalAddress', streetAddress: 'VPO Khaniyara', addressLocality: 'Dharamshala', addressRegion: 'Himachal Pradesh', postalCode: '176218', addressCountry: 'IN' },
             areaServed: ['Dharamshala', 'McLeod Ganj', 'Bhagsu', 'Dharamkot', 'Naddi', 'Kangra', 'Palampur', 'Bir Billing'],
           },
@@ -103,7 +103,7 @@ export function AboutView({ lang }: { lang: Lang }) {
         <section className="bg-brand-50 rounded-2xl p-6">
           <h2 className="text-xl font-heading font-bold text-slate-900 mb-4">{a.contactTitle}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-            <a href={'tel:' + siteConfig.phone} className="flex items-center gap-2 text-slate-700 hover:text-brand-700"><Phone className="h-4 w-4 text-brand-600" />{siteConfig.phone}</a>
+            <a href={'https://wa.me/' + siteConfig.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-slate-700 hover:text-brand-700"><MessageCircle className="h-4 w-4 text-brand-600" />WhatsApp {siteConfig.whatsappDisplay}</a>
             <a href={'mailto:' + siteConfig.email} className="flex items-center gap-2 text-slate-700 hover:text-brand-700"><Mail className="h-4 w-4 text-brand-600" />{siteConfig.email}</a>
             <p className="flex items-start gap-2 text-slate-700 sm:col-span-2"><MapPin className="h-4 w-4 text-brand-600 mt-0.5" />{t.footer.address}</p>
           </div>
@@ -151,7 +151,6 @@ export function ContactView({ lang }: { lang: Lang }) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="space-y-4">
             <a href={getWhatsAppLink(c.whatsappMsg)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-4 bg-green-50 border border-green-200 rounded-xl hover:bg-green-100"><MessageCircle className="h-5 w-5 text-green-600" /><div><p className="font-medium text-slate-900">{c.whatsappFastest}</p><p className="text-sm text-slate-600">{siteConfig.whatsappDisplay}</p></div></a>
-            <a href={`tel:${siteConfig.phone}`} className="flex items-center gap-3 p-4 bg-white border border-slate-200 rounded-xl hover:bg-slate-50"><Phone className="h-5 w-5 text-brand-600" /><div><p className="font-medium">{c.phone}</p><p className="text-sm text-slate-600">{siteConfig.phone}</p></div></a>
             <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-3 p-4 bg-white border border-slate-200 rounded-xl hover:bg-slate-50"><Mail className="h-5 w-5 text-brand-600" /><div><p className="font-medium">{c.email}</p><p className="text-sm text-slate-600">{siteConfig.email}</p></div></a>
             <div className="flex items-start gap-3 p-4 bg-white border border-slate-200 rounded-xl"><MapPin className="h-5 w-5 text-brand-600 mt-0.5" /><div><p className="font-medium">{c.office}</p><p className="text-sm text-slate-600">{t.footer.address}</p></div></div>
             <div className="flex items-start gap-3 p-4 bg-white border border-slate-200 rounded-xl"><Clock className="h-5 w-5 text-brand-600 mt-0.5" /><div><p className="font-medium">{c.responseTime}</p><p className="text-sm text-slate-600">{c.responseText}</p></div></div>

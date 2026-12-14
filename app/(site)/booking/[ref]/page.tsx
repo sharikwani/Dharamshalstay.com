@@ -123,7 +123,7 @@ export default async function BookingPage({ params, searchParams }: { params: { 
           <MessageCircle className="h-4 w-4" /> Help from Dharamshala Stay
         </a>
       </div>
-      <p className="text-xs text-slate-400 mt-6">Keep this link private: anyone with it can see your booking. Questions? Call <a href={'tel:' + siteConfig.phone} className="text-brand-600">{siteConfig.phone}</a></p>
+      <p className="text-xs text-slate-400 mt-6">Keep this link private: anyone with it can see your booking. Questions? WhatsApp us on <a href={'https://wa.me/' + siteConfig.whatsapp} target="_blank" rel="noopener noreferrer" className="text-brand-600">{siteConfig.whatsappDisplay}</a></p>
     </div>
   );
 }

@@ -1,6 +1,6 @@
 'use client';
 import { useCallback, useMemo, useState, useRef } from 'react';
-import { MessageCircle, Phone, Shield, CheckCircle, Check, BedDouble, Users, Maximize, UtensilsCrossed } from 'lucide-react';
+import { MessageCircle, Shield, CheckCircle, Check, BedDouble, Users, Maximize, UtensilsCrossed } from 'lucide-react';
 import { RoomGallery } from '@/components/ui/PhotoGallery';
 import BookingForm from '@/components/forms/BookingForm';
 import InquiryForm from '@/components/forms/InquiryForm';
@@ -237,10 +237,6 @@ export default function HotelBooking({ hotel }: Props) {
           <a href={getWhatsAppLink('Hi! Interested in ' + hotel.name + (selected.roomName ? ' - ' + selected.roomName : '') + '.')} target="_blank" rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 bg-green-700 text-white py-3 rounded-xl font-medium hover:bg-green-800 w-full">
             <MessageCircle className="h-4 w-4" /> {t.home.ctaWhatsApp}
-          </a>
-          <a href={'tel:' + siteConfig.phone}
-            className="flex items-center justify-center gap-2 border border-slate-300 text-slate-700 py-3 rounded-xl font-medium hover:bg-slate-50 w-full">
-            <Phone className="h-4 w-4" /> {b.call} {siteConfig.phone}
           </a>
         </div>
       </div>

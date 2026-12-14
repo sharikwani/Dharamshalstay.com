@@ -386,7 +386,7 @@ export const en = {
     bookWhatsApp: 'Book via WhatsApp', noMatch: 'No routes match your search. Try different locations or contact us on WhatsApp.',
     whatsappGeneral: 'Hi! I need a taxi in Dharamshala.', customRoutes: 'WhatsApp for Custom Routes', faqTitle: 'Taxi FAQs',
     faqs: [
-      { question: 'How do I book a taxi?', answer: 'Use the booking form, WhatsApp us, or call +91-98057-00665 with your pickup, drop, date, and time.' },
+      { question: 'How do I book a taxi?', answer: 'Use the booking form or WhatsApp us on +1 929-525-5894 with your pickup, drop, date, and time.' },
       { question: 'Are prices fixed?', answer: 'Shown prices are our fixed fares for the route. Tolls, parking and state entry tax are extra where mentioned. We confirm the exact fare before your trip.' },
       { question: 'Can I book a round trip?', answer: 'Yes. Contact us for round-trip and multi-day packages.' },
       { question: 'What vehicles are available?', answer: 'Sedans (Swift Dzire or similar), SUVs (Innova/Ertiga), Tempo Travellers, and other vehicles on request.' },

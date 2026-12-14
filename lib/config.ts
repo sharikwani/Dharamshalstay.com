@@ -15,7 +15,6 @@ export const siteConfig = {
   // every canonical/sitemap URL a redirect. We normalise whatever the env says.
   url: normaliseSiteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   description: 'Discover the best hotels, homestays, treks, paragliding, and experiences in Dharamshala, McLeod Ganj & the Kangra Valley.',
-  phone: process.env.NEXT_PUBLIC_PHONE || '+91-98057-00665',
   email: process.env.NEXT_PUBLIC_EMAIL || 'hello@dharamshalastay.com',
   // WhatsApp Cloud API number: wa.me links open a chat with the AI assistant without saving the contact.
   whatsapp: '19295255894',
