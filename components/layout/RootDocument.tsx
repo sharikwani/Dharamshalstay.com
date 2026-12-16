@@ -5,6 +5,7 @@ import JsonLd from '@/components/seo/JsonLd';
 import Analytics from '@/components/seo/Analytics';
 import LeadLayer from '@/components/leads/LeadLayer';
 import Travelpayouts from '@/components/seo/Travelpayouts';
+import AdSense, { ADSENSE_CLIENT } from '@/components/seo/AdSense';
 import { heading, body } from '@/lib/fonts';
 import { organizationSchema, websiteSchema, localBusinessSchema } from '@/lib/seo';
 import { HTML_LANG, type Lang } from '@/lib/i18n/core';
@@ -20,6 +21,7 @@ export default function RootDocument({ lang, fontClassName = '', children }: { l
       <head>
         <meta name="theme-color" content="#1e3a5f" />
         <meta name="msapplication-TileColor" content="#1e3a5f" />
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
         <link rel="alternate" type="application/rss+xml" title="Dharamshala Stay Travel Guides" href="/feed.xml" />
         <JsonLd data={[organizationSchema(), websiteSchema(), localBusinessSchema()]} />
       </head>
@@ -30,6 +32,7 @@ export default function RootDocument({ lang, fontClassName = '', children }: { l
         <LeadLayer />
         <Analytics />
         <Travelpayouts />
+        <AdSense />
       </body>
     </html>
   );

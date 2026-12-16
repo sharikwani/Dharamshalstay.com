@@ -10,7 +10,7 @@ export default function PrivacyPage() {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
       <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Privacy Policy' }]} />
       <h1 className="text-3xl font-heading font-bold text-slate-900 mb-2">Privacy Policy</h1>
-      <p className="text-sm text-slate-500 mb-8">Last updated: October 2026</p>
+      <p className="text-sm text-slate-500 mb-8">Last updated: December 2026</p>
       <div className="space-y-8 text-slate-600 leading-relaxed">
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">1. What information do we collect?</h2>
@@ -37,7 +37,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">4. Do we use cookies and tracking?</h2>
-          <p>We use essential cookies for website functionality and analytics cookies to understand usage patterns. Some links to airline, bus and other travel booking sites are affiliate links through our partner Travelpayouts: if you book through them we may earn a small commission at no extra cost to you, and Travelpayouts may set its own cookies to track that referral. Its script runs only on our public pages, never on booking, payment, account or admin pages. You can control cookies through your browser settings.</p>
+          <p>We use essential cookies for website functionality and analytics cookies to understand usage patterns. Some links to airline, bus and other travel booking sites are affiliate links through our partner Travelpayouts: if you book through them we may earn a small commission at no extra cost to you, and Travelpayouts may set its own cookies to track that referral. Its script runs only on our public pages, never on booking, payment, account or admin pages. Our travel guides also show advertising from Google AdSense. Google and its partners use cookies to show ads based on your visits to this and other websites; you can turn off personalised ads at <a href="https://adssettings.google.com" className="text-brand-700 underline" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>, and read <a href="https://policies.google.com/technologies/partner-sites" className="text-brand-700 underline" target="_blank" rel="noopener noreferrer">how Google uses information from sites that use its services</a>. Ads never appear on hotel, taxi, trek, booking, payment, account or admin pages. You can control cookies through your browser settings.</p>
         </section>
         <section>
           <h2 className="text-xl font-heading font-semibold text-slate-900 mb-3">5. How do we keep your data secure?</h2>
