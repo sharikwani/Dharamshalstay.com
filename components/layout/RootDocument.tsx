@@ -1,7 +1,6 @@
 import '@/app/globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import WhatsAppButton from '@/components/layout/WhatsAppButton';
 import JsonLd from '@/components/seo/JsonLd';
 import Analytics from '@/components/seo/Analytics';
 import LeadLayer from '@/components/leads/LeadLayer';
@@ -28,7 +27,6 @@ export default function RootDocument({ lang, fontClassName = '', children }: { l
         <Header />
         <main className="flex-1">{children}</main>
         <Footer lang={lang} />
-        <WhatsAppButton lang={lang} />
         <LeadLayer />
         <Analytics />
         <Travelpayouts />
