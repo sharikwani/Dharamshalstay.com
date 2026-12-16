@@ -9,6 +9,7 @@ import { CONSENT_TEXT, upsertContact } from '@/lib/email/contacts';
 import { serviceClient } from '@/lib/server-auth';
 import { roomSummaries } from '@/lib/availability/calc';
 import { availabilityFor } from '@/lib/availability/store';
+import { soldOutProblem } from '@/lib/availability/sold-out';
 import { claimCode, linkCodeBooking, releaseCode } from '@/lib/offers/store';
 import { discounted, formatIST, OFFER_NEEDS_ONLINE, offerNeedsOnline } from '@/lib/offers/rules';
 import { offerForBooking, type OfferOk } from './offer-tools';
@@ -127,6 +128,10 @@ async function quoteTool(a: any, ctx: ToolCtx) {
   const r = await resolve(category, a);
   if ('error' in r) return r;
   if (!UUID.test(String(r.entity.id || ''))) return { error: 'This item cannot be booked in chat. Offer create_enquiry instead.' };
+  if (category === 'hotel') {
+    const whole = soldOutProblem(r.entity, r.input.check_in);
+    if (whole) return { error: `${whole} Ask the customer for other dates or offer another hotel.`, rooms_available: [] as string[] };
+  }
   if (category === 'hotel' && r.input.room_name) {
     const sold = await soldOutCheck(r.entity, r.input);
     if (sold) return sold;

@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { inBackground } from '@/lib/background';
 import { alertHotelOfEnquiry } from '@/lib/listings/enquiry-alert';
 import { afterEnquiry } from '@/lib/email/enquiry';
+import { soldOutProblem } from '@/lib/availability/sold-out';
 
 export const fetchCache = 'force-no-store';
 
@@ -47,6 +48,13 @@ export async function POST(req: NextRequest) {
     if (url && key) {
       const { createClient } = await import('@supabase/supabase-js');
       const sb = createClient(url, key);
+      // A property marked sold out (migration v61) takes no enquiry for a check-in before it opens again.
+      // Before v61 is run the column is missing: the read fails and the enquiry goes ahead as before.
+      if (data.type === 'hotel' && data.property_id && data.check_in) {
+        const { data: p } = await sb.from('properties').select('sold_out_until').eq('id', data.property_id).maybeSingle();
+        const sold = soldOutProblem(p, data.check_in, today);
+        if (sold) return NextResponse.json({ error: sold }, { status: 409 });
+      }
       const { data: saved, error } = await sb.from('inquiries').insert({
         ...data,
         status: 'new',

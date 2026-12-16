@@ -6,6 +6,7 @@ import { useParams, useRouter } from 'next/navigation';
 import { ArrowLeft, Loader2 } from 'lucide-react';
 import { supabase, authFetch } from '@/lib/supabase';
 import AvailabilityCalendar from '@/components/availability/AvailabilityCalendar';
+import SoldOutCard, { type SoldOutState } from '@/components/availability/SoldOutCard';
 import type { RoomSummary } from '@/lib/availability/calc';
 
 const UNTRACKED_NOTE = 'This room type has no room count yet, so it is always bookable and the calendar is off. Set "Rooms to sell" for it on the edit page first.';
@@ -15,6 +16,7 @@ export default function AdminPropertyAvailabilityPage() {
   const params = useParams();
   const id = String(params.id);
   const [property, setProperty] = useState<{ id: string; name: string; rooms: RoomSummary[] } | null>(null);
+  const [soldOut, setSoldOut] = useState<SoldOutState>({ ready: false, until: null });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
@@ -26,7 +28,7 @@ export default function AdminPropertyAvailabilityPage() {
         const res = await authFetch(`/api/admin/availability?property_id=${encodeURIComponent(id)}`);
         const d = await res.json().catch(() => ({}));
         if (!res.ok) setError(d.error || 'Could not load this property');
-        else setProperty(d.property);
+        else { setProperty(d.property); if (d.sold_out) setSoldOut(d.sold_out); }
       } catch { setError('Could not load this property'); }
       setLoading(false);
     }
@@ -41,6 +43,7 @@ export default function AdminPropertyAvailabilityPage() {
       <h1 className="text-2xl font-heading font-bold text-slate-900">Room availability{property ? `: ${property.name}` : ''}</h1>
       <p className="text-sm text-slate-500 mb-6">Rooms open per date for each room type. The default is the room type&apos;s &quot;Rooms to sell&quot;.</p>
       {error && <div className="bg-red-50 border border-red-200 text-red-700 text-sm px-4 py-3 rounded-lg mb-4">{error}</div>}
+      {property && <SoldOutCard propertyId={property.id} initial={soldOut} />}
       {property && (
         <div className="bg-white border border-slate-200 rounded-xl p-4 sm:p-6">
           <AvailabilityCalendar apiUrl="/api/admin/availability" propertyId={property.id} rooms={property.rooms} untrackedNote={UNTRACKED_NOTE} />

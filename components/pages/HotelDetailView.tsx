@@ -18,6 +18,7 @@ import { serverT } from '@/lib/i18n/server';
 import { fmt } from '@/lib/i18n/dict';
 import { localizeHotel } from '@/lib/i18n/content';
 import type { Lang } from '@/lib/i18n/core';
+import { soldOutUntil, fmtDay, lastSoldOutDay } from '@/lib/availability/sold-out';
 
 export async function hotelMetadata(slug: string, lang: Lang): Promise<Metadata> {
   const raw = await getPropertyBySlug(slug);
@@ -89,6 +90,7 @@ export default async function HotelDetailView({ slug, lang }: { slug: string; la
     }
   });
   const p = t.hotel;
+  const soldUntil = soldOutUntil(hotel as any);
 
   return (
     <>
@@ -124,6 +126,16 @@ export default async function HotelDetailView({ slug, lang }: { slug: string; la
           </div>
 
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-slate-900 mb-3">{hotel.name}</h1>
+
+          {soldUntil && (
+            <div role="status" className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+              <strong>{lang === 'hi' ? 'बुक हो चुका है' : 'Sold out'}</strong>{' '}
+              {lang === 'hi'
+                ? `${lastSoldOutDay(soldUntil)} तक कोई कमरा खाली नहीं है। ${fmtDay(soldUntil)} से चेक-इन के लिए बुक करें।`
+                : `until ${lastSoldOutDay(soldUntil)}. Rooms open again for check-in from ${fmtDay(soldUntil)}.`}{' '}
+              <a href="/hotels" className="font-semibold underline">{lang === 'hi' ? 'दूसरे होटल देखें' : 'See other stays'}</a>
+            </div>
+          )}
 
           <div className="flex flex-wrap items-center gap-4 text-sm text-slate-600 mb-4">
             {hotel.address_line1 && (

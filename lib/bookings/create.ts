@@ -4,6 +4,7 @@ import { sendBookingEmails } from '@/lib/booking-emails';
 import { inBackground } from '@/lib/background';
 import { todayIST } from './timing';
 import { roomSummaries } from '@/lib/availability/calc';
+import { soldOutProblem } from '@/lib/availability/sold-out';
 import type { RoomAvailability } from '@/lib/availability/store';
 import { discounted, OFFER_NEEDS_ONLINE } from '@/lib/offers/rules';
 import { ALREADY_RECEIVED, matchEarlier, REQUEST_ID_COLUMNS } from './request-id';
@@ -121,6 +122,11 @@ export async function createBooking(data: BookingInput, opts: { userId: string |
     if (entityId) {
       const { data: row } = await sb.from(TABLE[data.category]).select('*').eq('id', entityId).single();
       entity = row || null;
+    }
+    // The whole property marked sold out (admin, migration v61) takes no stay starting before it opens again.
+    if (data.category === 'hotel') {
+      const sold = soldOutProblem(entity, data.check_in);
+      if (sold) return { ok: false, error: sold, status: 409 };
     }
     // A room switched off by the hotel cannot be booked, even from an old page or quote.
     if (data.category === 'hotel' && data.room_name) {

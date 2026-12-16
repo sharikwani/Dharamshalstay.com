@@ -112,7 +112,7 @@ export default function AdminEditPropertyPage() {
         </div>
         <div className="flex flex-wrap items-center gap-2 sm:gap-3">
           <Link href={`/admin/properties/${params.id}/availability`} className="flex items-center gap-2 border border-brand-200 text-brand-700 px-4 py-2.5 rounded-lg font-semibold text-sm hover:bg-brand-50">
-            <CalendarDays className="h-4 w-4" /> Room availability
+            <CalendarDays className="h-4 w-4" /> Availability / sold out
           </Link>
           <Link href={`/admin/properties/${params.id}/rooms`} className="flex items-center gap-2 border border-brand-200 text-brand-700 px-4 py-2.5 rounded-lg font-semibold text-sm hover:bg-brand-50">
             <BedDouble className="h-4 w-4" /> Rooms
