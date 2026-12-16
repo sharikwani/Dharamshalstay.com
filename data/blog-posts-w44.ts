@@ -213,7 +213,7 @@ Tosh sits on a mountain slope above the **Tosh nullah**, a side stream that meet
 
 Below Tosh, at **Pulga**, is the dam of the NHPC **Parbati Stage II** hydro project, built downstream of the meeting of the Parvati and the Tosh nullah (Wikipedia). You pass the works on the way up.
 
-## How do you reach Tosh from Kasol, Manikaran or Barshaini?
+## What is the Barshaini to Tosh distance, and how do you reach Tosh from Kasol or Manikaran?
 
 Everything runs up one road: **Bhuntar, Jari, Kasol, Manikaran, Barshaini**. From Barshaini you either ride up to the Tosh taxi stand or walk.
 
@@ -309,12 +309,12 @@ From Dharamshala the road is the same one as to Kullu and Manali, so read [Dhara
     tags: ['tosh village', 'tosh', 'tosh village view point', 'tosh waterfall', 'kasol to tosh distance', 'barshaini to tosh distance', 'manikaran to tosh distance', 'tosh village temperature', 'parvati valley', 'kasol', 'barshaini', 'kullu'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-12-12',
-    updated_at: '2026-12-12',
+    updated_at: '2026-12-16',
     image: placeImage('tosh-village'),
     image_alt: 'Tosh village houses on a mountain slope in the upper Parvati valley, about 3 km above Barshaini',
     read_time: 9,
     featured: false,
-    meta_title: 'Tosh Village Guide 2026: Kasol to Tosh, Waterfall',
+    meta_title: 'Tosh Village 2026: Barshaini to Tosh Distance, Kasol',
     meta_description: 'Tosh is a village at about 2,400 m in the Parvati valley, 3 km above Barshaini and 20-25 km from Kasol. How to reach, viewpoint, waterfall, winter.',
     related_slugs: ['kasol-travel-guide', 'manali-in-december-january', 'dharamshala-to-manali', 'himachal-itinerary-delhi-dharamshala-manali'],
     faqs: [

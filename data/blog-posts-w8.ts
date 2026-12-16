@@ -839,9 +839,9 @@ The stadium is in **Jawahar Nagar, lower Dharamshala**, about **1.5-2 km below K
 | Altitude | about 1,457 m (4,780 ft) |
 | First Test | India v Australia, 25-29 March 2017 |
 
-## What are HPCA Stadium timings?
+## What are the Dharamshala stadium timings and closing time?
 
-HPCA Stadium in Dharamshala is open to visitors on **non-match days from about 9:30 am to 5 pm**, so the **closing time is about 5 pm** (Kangra district administration, page updated 1 April 2026; the page still showed this when we re-checked on 26 November 2026). Entry is **about ₹30 per person**. There is **no official weekly closed day**, but the ground is **closed to visitors on match days and around big matches**. One travel site says 9 am to 6 pm and free entry, so we recommend arriving **between 10 am and 4 pm** and asking your hotel to check the gate that morning.
+HPCA Stadium in Dharamshala is open to visitors on **non-match days from about 9:30 am to 5 pm**, so the **closing time is about 5 pm** (Kangra district administration, page updated 1 April 2026; the page still showed this when we re-checked on 16 December 2026). Entry is **about ₹30 per person**. There is **no official weekly closed day**, but the ground is **closed to visitors on match days and around big matches**. One travel site says 9 am to 6 pm and free entry, so we recommend arriving **between 10 am and 4 pm** and asking your hotel to check the gate that morning.
 
 ## What Do Sources Say About Timings and Entry Fee?
 
@@ -999,7 +999,7 @@ For other questions, see our [FAQ](/faq).`,
     tags: ['HPCA Stadium', 'Cricket', 'IPL', 'Dharamshala', 'War Memorial', 'Sightseeing'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-01',
-    updated_at: '2026-11-26',
+    updated_at: '2026-12-16',
     image: placeImage('hpca-stadium'),
     image_alt: 'HPCA Cricket Stadium in Dharamshala with the snow-capped Dhauladhar range behind the pavilion',
     read_time: 10,

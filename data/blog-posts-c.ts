@@ -474,7 +474,7 @@ Stay in central [McLeod Ganj](/destinations/mcleod-ganj) so you can walk to the 
     slug: 'kangra-toy-train-guide',
     title: 'Kangra Toy Train 2026: Running Status, Timetable, Route & Tickets',
     excerpt: "As of 20 October 2026 the Kangra toy train is running again, partly: 4 of its 7 train pairs were restored on 11 October after a two-month monsoon suspension. Here is the timetable, the stations, fares, how to buy tickets and how to check if it runs today.",
-    content: `**Short answer:** As of 20 October 2026, the Kangra toy train **is running again, but only partly**. Northern Railway restored **4 of the 7 pre-2022 train pairs on Sunday 11 October 2026**, after a monsoon suspension of about two months: two pairs between Pathankot and Baijnath Paprola, one pair Baijnath Paprola to Jawalamukhi Road and one pair Baijnath Paprola to Joginder Nagar. We have found no report of a fresh suspension since then, but this line can stop at short notice after rain, so **check the live status on the NTES app or call 139** on the morning you travel.
+    content: `**Short answer:** As of **16 December 2026**, the Kangra toy train **is running, but only partly**, with no change reported since October. Northern Railway restored **4 of the 7 pre-2022 train pairs on Sunday 11 October 2026**, after a monsoon suspension of about two months: two pairs between Pathankot and Baijnath Paprola, one pair Baijnath Paprola to Jawalamukhi Road and one pair Baijnath Paprola to Joginder Nagar. We have found no report of a fresh suspension since then, but this line can stop at short notice after rain, so **check the live status on the NTES app or call 139** on the morning you travel.
 
 The **Kangra toy train** (the Kangra Valley Railway) is a 164 km narrow-gauge line from **Pathankot in Punjab to Joginder Nagar in Himachal Pradesh**, through Nurpur Road, Jawalamukhi Road, Kangra, Nagrota Bagwan, Palampur and Baijnath. It is a slow, cheap local passenger train, not a tourist service, and that is its charm. This guide covers the latest status, the October 2026 timetable as published, the stations, fares, booking and the best section to ride from Dharamshala.
 
@@ -533,7 +533,9 @@ The line was cut in 2022 and has stopped and started several times in 2026. Here
 | 11 October 2026 | Four train pairs restored after the safety review |
 | 20 October 2026 | No report of a fresh suspension found; check NTES or 139 before travel |
 
-## Kangra Toy Train Timetable (October 2026)
+## What is the Kangra Valley toy train timetable and route timings?
+
+This is the timetable as published in October 2026. We re-checked the first train, **52465** (Pathankot Jn 05:00, Kangra 09:09, Palampur 10:40, Baijnath Paprola 12:00), on erail.in on 16 December 2026; confirm the others on NTES or by calling 139 before you travel, as fog can cancel early trains in winter.
 
 These are the timings published by Amar Ujala on 12 October 2026 and shown on the erail.in train-enquiry pages on 20 October 2026, with times at the stations most visitors use. All are listed as daily. Narrow-gauge timings change often and delays of 30 to 60 minutes are normal, so **treat this as a guide and confirm the day before on NTES or 139**.
 
@@ -593,7 +595,7 @@ It is cheap (about ₹50 for the train) and scenic, but slow. A [taxi](/taxi) fr
 - **UTS app:** Indian Railways' unreserved ticketing app can sell general tickets; whether it works for a given station on the day is not something we can guarantee, so keep cash as a backup.
 - **Board early at the starting station** for a window seat. Coaches are crowded at festival times (the restart on 11 October 2026 coincided with Navratri) and on weekdays at school and office hours.
 
-## Kangra Toy Train Fare
+## What is the Pathankot to Kangra toy train ticket price?
 
 Fares are very low. In October 2026:
 
@@ -618,6 +620,8 @@ Board at **Kangra** or **Kangra Mandir** and ride to **Palampur**, about 1.5 hou
 ### Palampur to Baijnath
 
 A short hop through tea estates and terraced fields to **Baijnath Paprola**, close to the 13th-century Baijnath Shiva temple. Combine it with [Bir Billing](/blog/bir-travel-guide), about 15 km from Baijnath.
+
+**Toy train timings for Bir:** Bir has no station of its own; Baijnath Paprola is the nearest. On the October 2026 timetable the 05:00 train from Pathankot reaches Baijnath Paprola at **12:00**, and the morning train to Joginder Nagar leaves Baijnath Paprola at **08:00** (52473), returning at 12:50 (52472).
 
 ### Baijnath to Joginder Nagar (the climb)
 
@@ -670,7 +674,7 @@ Base yourself in [Dharamshala](/destinations/dharamshala) or [McLeod Ganj](/dest
     image_alt: 'Kangra Valley Railway narrow-gauge toy train crossing the Reond Nullah arch bridge with the Dhauladhar range behind',
     read_time: 10,
     featured: false,
-    meta_title: 'Kangra Toy Train: Running Now? Status & Timetable 2026',
+    meta_title: 'Kangra Toy Train Timetable 2026: Timings, Route, Fare',
     meta_description: 'Yes, partly: 4 of 7 Kangra toy train pairs run again since 11 Oct 2026. Timetable, stations, fares from ₹30, how to book and how to check live status.',
     related_slugs: ['places-to-visit-in-kangra', 'palampur-travel-guide', 'how-to-reach-dharamshala', 'kangra-devi-temples-guide', 'pathankot-to-dharamshala', 'baijnath-temple-guide'],
     sources: [
