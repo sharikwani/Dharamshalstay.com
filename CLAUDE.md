@@ -3,7 +3,7 @@
 Next.js 14 (App Router) + Supabase + Vercel. Local travel and hotel guide for Dharamshala / McLeod Ganj.
 
 ## Owner's standing rules
-- Never push or deploy until the owner says "push". Commit locally, then wait.
+- Push and deploy automatically once tsc and tests pass (owner, 16 Dec 2026; replaces the old wait-for-"push" rule). Then check the change is live.
 - Deploy with `npm run deploy` (pushes main, then calls the Vercel deploy hook in `.env.local`): Vercel's GitHub link has been missing pushes since 21 Oct 2026, so a plain `git push` may not deploy. Check with `npx vercel ls` that a new production deploy appears.
 - Check what already exists before creating anything external (GSC/Bing properties, Meta templates, webhooks, accounts).
 - Never submit test enquiries or bookings on the live site: they send real alerts to hotels and the owner.
