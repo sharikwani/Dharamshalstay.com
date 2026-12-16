@@ -271,7 +271,7 @@ For more short walks, see our [easy hikes near McLeod Ganj](/blog/easy-hikes-nea
 |---|---|---|
 | War Memorial (Shaheed Smarak) | A memorial in a pine grove at the entrance to Dharamshala, with lawns and paths, for Himachal soldiers who died after independence | MC Dharamshala |
 | HPCA Cricket Stadium | Next to the War Memorial in Jawahar Nagar, 1.5 to 2 km below Kotwali Bazaar | Our [HPCA stadium guide](/blog/hpca-cricket-stadium-guide) |
-| Kangra Art Museum | In the Kotwali Bazaar area, with Kangra miniature paintings | Hours and fee not confirmed for 2026; check locally |
+| Kangra Art Museum | In the Kotwali Bazaar area, with [Kangra miniature paintings](/blog/kangra-painting-art-guide) | Hours and fee not confirmed for 2026; check locally |
 | Mann Tea Estate | A tea estate of the Dharmsala Tea Company, which says it is about 5 minutes from the HPCA Stadium; its tours start at the factory | Book ahead; tour times and prices not confirmed |
 | Lunch | Dhabas and sweet shops between the bus stand and Kotwali Bazaar | Our [restaurant guide](/blog/best-restaurants-in-dharamshala) |
 
@@ -299,7 +299,7 @@ Stay in **lower Dharamshala** (Kotwali Bazaar, the bus stand area or Jawahar Nag
     tags: ['kunal pathri', 'kunal pathri temple', 'kapaleshwari temple', 'dharamshala tea garden', 'kotwali bazaar', 'war memorial dharamshala', 'easy walks dharamshala', 'temples in dharamshala', 'lower dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-11-02',
-    updated_at: '2026-11-02',
+    updated_at: '2026-12-16',
     image: placeImage('palampur-tea'),
     image_alt: 'Rows of green tea bushes on a Kangra Valley tea plantation, like the tea gardens around Kunal Pathri temple',
     read_time: 6,

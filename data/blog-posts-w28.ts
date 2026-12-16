@@ -5,9 +5,9 @@ export const blogPostsW28: BlogPost[] = [
   {
     id: 'blog-kangra-valley-carnival-2026',
     slug: 'kangra-valley-carnival-2026',
-    title: 'Kangra Valley Carnival 2026 Dharamshala: Tickets, Dates, Venue and Where to Stay',
-    excerpt: 'Tickets for the Kangra Valley Karnival 2026 concert are on sale on District: 24-25 December 2026 at the Sports Stadium, Dharamshala, from Rs 1,499. The wider carnival is announced for 24 to 31 December. What is confirmed, ticket rules, past editions, how to reach and where to stay.',
-    content: `**Short answer:** Tickets for the **Kangra Valley Karnival 2026** music festival are **on sale on District (by Zomato)** for **24 and 25 December 2026** at the **Sports Stadium, Dharamshala**, **from Rs 1,499**, with gates opening at 3:30 pm. The wider **Kangra Valley Carnival** has been announced by the Kangra district administration for **24 to 31 December 2026** in Dharamshala. As of 14 November 2026 **no artists have been named** for 2026. Last year the carnival ran 24 to 31 December 2025 at the Police Ground, with eight evenings of music, a marathon, a drone show and a crafts and millets bazaar.
+    title: 'Kangra Valley Carnival 2026 Dharamshala: Singers, Tickets, Dates and Venue',
+    excerpt: 'Kangra Valley Carnival 2026 in Dharamshala, 24 to 31 December: the singer list for the ticketed concerts (Jasmine Sandlas, Jass Manak, Dhanda Nyoliwala on 24 Dec; Sharry Mann, Harrdy Sandhu, Gajendra Verma on 25 Dec), ticket prices from Rs 1,499, the free carnival at the Police Ground, what is still unannounced, how to reach and where to stay.',
+    content: `**Short answer:** The **Kangra Valley Carnival 2026** runs **24 to 31 December 2026** in Dharamshala, organised by the Kangra district administration (Amar Ujala, 26 Nov 2026). It opens with two **ticketed concerts on 24 and 25 December** at the stadium in Dharamshala: **Jasmine Sandlas, Jass Manak and Dhanda Nyoliwala on 24 December** and **Sharry Mann, Harrdy Sandhu and Gajendra Verma on 25 December**, per the ticket listing on District. Tickets start at **Rs 1,499** for one night (Rs 2,499 for both). From **26 to 31 December** the carnival is reported to move to the **Police Ground**, free to enter, but its artists and day-by-day programme had **not been announced** by 16 December 2026.
 
 ![Dharamshala town spread across green hillsides below the Dhauladhar peaks at dusk](/images/places/dharamshala-town.jpg)
 
@@ -17,17 +17,32 @@ The carnival is the Kangra district administration's own winter festival, and it
 
 | Question | Answer | Source / status |
 |---|---|---|
-| Ticketed concert | "Kangra Valley Karnival 2026" music festival, 24 Dec (from 6 pm) to 25 Dec 2026 | District ticket listing, checked 14 Nov 2026 |
-| Concert venue | Sports Stadium, Dharamshala (the listing does not say which stadium) | District listing |
-| Ticket price | From Rs 1,499; tiers not shown on the listing | District listing |
+| Ticketed concerts | "Kangra Valley Karnival 2026", 24 and 25 December 2026; gates 3:30 pm, music about 6 to 10 pm | District ticket listing, checked 16 Dec 2026 |
+| Concert venue | "Sports Stadium, Dharamshala" on the listing; news reports call it the SAI Stadium | District listing; Goa Chronicle, 16 Dec 2026 |
+| Ticket price | One night: Rs 1,499 (GA), Rs 2,499 (VIP), Rs 3,999 (Fan Pit). Both nights: Rs 2,499, Rs 3,999, Rs 5,999 | Reported from the District listing (On The Hills, 13 Dec 2026) |
+| Singers on 24 December | Jasmine Sandlas, Jass Manak, Dhanda Nyoliwala | District listing |
+| Singers on 25 December | Sharry Mann, Harrdy Sandhu, Gajendra Verma | District listing |
 | Gates | Open 3:30 pm | District listing |
 | Carnival dates | 24 to 31 December 2026 (eight days) | Kangra DC, reported by UNI on 30 Sep 2026 |
-| Carnival main venue | Reported as the Police Ground, Jawahar Nagar, lower Dharamshala (also the 2025 venue) | Himachal Now, Nov 2026; not yet on the district website |
+| Free carnival, 26 to 31 Dec | Reported at the Police Ground, Jawahar Nagar, lower Dharamshala (also the 2025 venue); artists not announced | On The Hills, 13 Dec 2026; not yet on the district website |
 | Organiser | Carnival: Kangra district administration. Ticket listing: Accombliss Private Limited | UNI 30 Sep 2026; District listing |
-| Artists for 2026 | Not announced (14 Nov 2026); the listing says only "leading artists from the music industry" | District listing |
+| Local artists | Auditions on 21 and 22 December, 11 am to 5 pm, at the District Public Relations office, Dharamshala | Goa Chronicle, 16 Dec 2026 |
+| Other events | Marathon, cycling, football and cricket, Miss and Mrs Kangra Valley Carnival, chef contest, literature festival, light and sound show, craft and food stalls | Amar Ujala, 26 Nov 2026 (planned; dates not published) |
 | From McLeod Ganj | About 9 km to the Police Ground, roughly 30 minutes by taxi | Our Dussehra guide |
 | Nearest airport | Kangra Airport, Gaggal, about 13-17 km and 30 minutes from Dharamshala town | Our taxi route listing |
 | Not the same as | The Dussehra mela at the same Police Ground (18 to 24 October 2026, now over) | See below |
+
+## Who is singing at the Kangra Valley Carnival 2026? (singer list)
+
+The **Kangra Valley Carnival 2026 singer list** published so far covers only the two ticketed nights. This is what the ticket listing on District showed on 16 December 2026:
+
+| Night | Singers | Time |
+|---|---|---|
+| Thursday 24 December 2026 | **Jasmine Sandlas**, **Jass Manak**, **Dhanda Nyoliwala** | Gates 3:30 pm, music about 6 to 10 pm |
+| Friday 25 December 2026 | **Sharry Mann**, **Harrdy Sandhu**, **Gajendra Verma** | Gates 3:30 pm, music about 6 to 10 pm |
+| 26 to 31 December (free carnival) | Not announced yet | Evenings, Police Ground (reported) |
+
+**Notes:** set times and running order are not published. One events site (Gigavent) lists only five of the six names, without Gajendra Verma, so check the District listing before you buy if you are going for one singer. Local Himachali artists for the free evenings are being chosen at auditions on 21 and 22 December (Goa Chronicle). The singers you may see online for **Ankit Tiwari, Babbu Maan and Kanwar Grewal were the 2025 edition**, not 2026.
 
 ## What is the Kangra Valley Carnival?
 
@@ -46,22 +61,22 @@ Do not mix it up with the **Shimla Winter Carnival**, a separate event held in S
 
 ## How do I buy Kangra Valley Carnival 2026 tickets?
 
-**Tickets are sold on District (by Zomato)** under the name [Kangra Valley Karnival 2026](https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets), spelt with a K. This is what the listing showed on 14 November 2026:
+**Tickets are sold on District (by Zomato)** under the name [Kangra Valley Karnival 2026](https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets), spelt with a K. This is what the listing showed (first checked 14 November, artists and prices updated 16 December 2026):
 
 | Detail | What the listing says |
 |---|---|
 | Dates and times | 24 December 2026 from 6 pm to 25 December 2026, 10 pm (a two-day music festival) |
 | Venue | Sports Stadium, Dharamshala |
 | Gates open | 3:30 pm |
-| Price | From Rs 1,499 (tier names and what each includes are not shown) |
+| Price | One night Rs 1,499 (GA), Rs 2,499 (VIP), Rs 3,999 (Fan Pit); both nights Rs 2,499, Rs 3,999, Rs 5,999 (as reported by On The Hills, 13 Dec 2026) |
 | Organiser on the listing | Accombliss Private Limited |
 | Age | Entry from age 3; a ticket is needed from age 8 |
 | ID | Aadhaar, PAN, driving licence or passport needed at entry |
 | On site | Food and drink sold, including alcohol; first aid and ambulance |
 | Not allowed / not available | No parking, no pets, no wheelchair access |
-| Artists | Not named yet |
+| Artists | 24 Dec: Jasmine Sandlas, Jass Manak, Dhanda Nyoliwala. 25 Dec: Sharry Mann, Harrdy Sandhu, Gajendra Verma |
 
-**What we cannot confirm yet:** The district administration said in September that a concert was proposed at the Dharamshala cricket stadium to open the carnival, and a local report in October said the stadium concert would be ticketed. Neither the district nor the listing says that this ticketed show is that opening concert, or that "Sports Stadium" is the HPCA cricket stadium. Other carnival events, such as the procession and the evening programmes at the Police Ground, have needed no ticket in past years. Before you travel, check the ticket listing for the exact gate and the line-up. Buy only from District or the organiser, not from resellers.
+**What we cannot confirm yet:** in September the district spoke of an opening concert at the cricket stadium; later reports (Goa Chronicle, 16 Dec 2026) place the 24-25 December concerts at the SAI Stadium instead, run by the private company Accombliss with the district. No official district notice of the concert venue had been published by 16 December 2026.
 
 Since there is **no parking** at the venue, take a [taxi](/taxi) and book your ride back before the show ends.
 
@@ -69,16 +84,17 @@ Since there is **no parking** at the venue, take a [taxi](/taxi) and book your r
 
 **24 to 31 December 2026, as announced.** On 30 September 2026, UNI reported from Dharamsala that the Deputy Commissioner had chaired a review meeting, said the carnival would be held from **December 24 to 31**, and asked all departments to begin preparations early for the week-long event. A concert at the Dharamshala cricket stadium was proposed for the inauguration, and other programmes with visiting dignitaries were also planned.
 
-Treat these as the announced dates rather than a fixed schedule. In 2025 the dates moved once: in November 2025 the administration said **21 to 25 December** (The Tribune, 13 Nov 2025), and the carnival actually ran **24 to 31 December**. We will update this page when the district publishes the 2026 programme.
+Treat these as the announced dates rather than a fixed schedule. In 2025 the dates moved once: in November 2025 the administration said **21 to 25 December** (The Tribune, 13 Nov 2025), and the carnival actually ran **24 to 31 December**. We will update this page as soon as the district publishes the day-by-day programme.
 
-| Detail for 2026 | Status on 14 November 2026 |
+| Detail for 2026 | Status on 16 December 2026 |
 |---|---|
-| Dates 24 to 31 December | Announced by the DC (UNI, 30 Sep 2026) |
-| Ticketed music festival, 24-25 December, Sports Stadium | On sale on District, from Rs 1,499 |
-| Main venue | Reported as the Police Ground (Himachal Now, Nov 2026) |
+| Dates 24 to 31 December | Announced by the DC (UNI, 30 Sep 2026); confirmed as an 8-day carnival (Amar Ujala, 26 Nov 2026) |
+| Ticketed concerts, 24-25 December | On sale on District from Rs 1,499; six singers named |
+| Free carnival, 26-31 December | Reported at the Police Ground (On The Hills, 13 Dec 2026) |
 | Day-by-day programme | Not published |
-| Singers and bands | Not announced |
-| Marathon, sports, drone show, fireworks | Mentioned in local reports; no dates yet |
+| Singers and bands | Named for 24-25 Dec; not announced for 26-31 Dec |
+| Marathon and sports | Planned (Amar Ujala); marathon reported for 27 Dec with early-morning road closures in lower Dharamshala (On The Hills), not officially confirmed |
+| Drone show, fireworks | Not announced for 2026 (both were in the 2025 edition) |
 
 ## What happened at past editions?
 
@@ -157,38 +173,41 @@ The carnival overlaps with Christmas and New Year's Eve, so you can combine them
 ## Tips for the Kangra Valley Carnival 2026
 
 1. **Book rooms now** for the Christmas and New Year week; do not wait for the line-up.
-2. **Concert tickets are on District** for 24-25 December from Rs 1,499. Carry photo ID, and remember there is no parking at the venue.
+2. **Concert tickets are on District** for 24-25 December from Rs 1,499 (both nights from Rs 2,499). Carry photo ID, and remember there is no parking at the venue.
 3. **Wait for the official programme** before booking travel around the other carnival days. Dates moved once in 2025.
 4. **Dress for a cold evening outdoors.** Shows run after dark on an open ground.
 5. **Fix your ride home** before the evening show, especially if you stay in McLeod Ganj, Bhagsu or Dharamkot.
 6. **Follow the district administration and local news** (The Tribune, Hill Post, UNI) for artist and venue announcements.
 
-## What is confirmed and what is not (14 November 2026)
+## What is confirmed and what is not (16 December 2026)
 
 | Detail | Status |
 |---|---|
-| 2026 dates 24 to 31 December, in Dharamshala | Announced by the Kangra DC (UNI, 30 Sep 2026) |
-| Ticketed music festival 24-25 Dec, Sports Stadium, from Rs 1,499 | On sale on District (checked 14 Nov 2026) |
-| That the District show is the official opening concert | Not confirmed by the district administration |
-| Police Ground as the main venue | Reported (Himachal Now, Nov 2026), not on the district website yet |
-| Artists, marathon, drone show for 2026 | Not announced |
+| 2026 dates 24 to 31 December, in Dharamshala | Announced by the Kangra DC (UNI, 30 Sep 2026; Amar Ujala, 26 Nov 2026) |
+| Ticketed concerts 24-25 Dec with six named singers, from Rs 1,499 | On sale on District (checked 16 Dec 2026) |
+| Concert venue (SAI Stadium) | Reported (Goa Chronicle, 16 Dec 2026); no official district notice |
+| Free carnival at the Police Ground, 26-31 Dec | Reported (On The Hills, 13 Dec 2026), not on the district website yet |
+| Artists for 26-31 Dec, day-by-day programme, drone show, fireworks | Not announced |
 | 2025 dates and programme | Confirmed by several news reports |
 
-We will update this guide as soon as the 2026 programme is published. For other winter plans, see the [events page](/events).`,
+We will update this guide as the rest of the 2026 programme is published. For other winter plans, see the [events page](/events).`,
     category: 'Festivals',
-    tags: ['kangra valley carnival', 'kangra valley carnival 2026', 'kangra valley karnival 2026', 'kangra valley carnival tickets', 'dharamshala carnival', 'dharamshala carnival 2026', 'kangra carnival', 'police ground dharamshala', 'dharamshala events', 'christmas in dharamshala', 'new year dharamshala', 'festivals'],
+    tags: ['dharamshala carnival 2026 singer list', 'kangra valley carnival 2026 singers', 'kangra valley carnival', 'kangra valley carnival 2026', 'kangra valley karnival 2026', 'kangra valley carnival tickets', 'dharamshala carnival', 'dharamshala carnival 2026', 'kangra carnival', 'police ground dharamshala', 'dharamshala events', 'christmas in dharamshala', 'new year dharamshala', 'festivals'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-26',
-    updated_at: '2026-11-14',
+    updated_at: '2026-12-16',
     image: placeImage('dharamshala-town'),
     image_alt: 'Dharamshala town on green hillsides below the Dhauladhar range at dusk, host town of the Kangra Valley Carnival',
     read_time: 9,
     featured: false,
-    meta_title: 'Kangra Valley Carnival 2026: Tickets, Dates, Venue',
-    meta_description: 'Kangra Valley Karnival 2026 tickets: 24-25 Dec at the Sports Stadium, Dharamshala, from Rs 1,499 on District. Carnival runs 24-31 Dec. Full guide.',
+    meta_title: 'Kangra Valley Carnival 2026: Singer List, Tickets, Dates',
+    meta_description: 'Kangra Valley Carnival 2026, Dharamshala, 24-31 Dec. Singers: Jasmine Sandlas, Jass Manak, Sharry Mann, Harrdy Sandhu. Tickets from Rs 1,499. Full guide.',
     related_slugs: ['dharamshala-dussehra-police-ground', 'dharamshala-christmas-new-year', 'new-year-in-mcleod-ganj', 'festivals-events-calendar-dharamshala'],
     sources: [
-      { title: 'Kangra Valley Karnival 2026 tickets (District by Zomato, organiser Accombliss Private Limited; checked 14 November 2026)', url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
+      { title: 'Kangra Valley Carnival auditions on December 21-22 to feature local artists (Goa Chronicle, 16 December 2026)', url: 'https://goachronicle.com/kangra-valley-carnival-auditions-on-december-21-22-to-feature-local-artists/' },
+      { title: 'Kangra Valley Carnival 2026 guide: venues, tickets and line-up (On The Hills, updated 13 December 2026; secondary source)', url: 'https://onthehills.in/guides/kangra-valley-carnival-2026' },
+      { title: 'Dharamshala will be immersed in celebrations from Christmas to the New Year (Amar Ujala, 26 November 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kangra/dharamshala-will-be-immersed-in-celebrations-from-christmas-to-the-new-year-kangra-news-c-399-dsl1018-557619-2026-11-26' },
+      { title: 'Kangra Valley Karnival 2026 tickets (District by Zomato, organiser Accombliss Private Limited; checked 14 November and 16 December 2026)', url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
       { title: 'Kangra Carnival 2026 in Dharamshala in December (Himachal Now, November 2026; checked 14 November 2026)', url: 'https://www.himachalnownews.com/kangra-carnival-2026-dharamshala-december.html' },
       { title: 'Kangra Valley Carnival to be held in Dharamsala from December 24 to 31 (UNI, 30 September 2026; checked 26 October 2026)', url: 'https://www.uniindia.com/north-india/culture-himachal-kangra-valley-carnival/198184' },
       { title: 'Past events: Kangra Valley Karnival-2023 and Kangra Valley Karnival-2025 (District Kangra, official site; checked 26 October 2026)', url: 'https://hpkangra.nic.in/past-events' },
@@ -208,11 +227,11 @@ We will update this guide as soon as the 2026 programme is published. For other 
       },
       {
         question: 'How much are Kangra Valley Carnival 2026 tickets and where can I buy them?',
-        answer: 'Tickets for the Kangra Valley Karnival 2026 music festival are sold on District (by Zomato) from Rs 1,499, for 24 December (from 6 pm) to 25 December 2026 at the Sports Stadium, Dharamshala, with gates opening at 3:30 pm. A ticket is needed from age 8 and photo ID is required. The listing did not show ticket tiers or artists when we checked on 14 November 2026.',
+        answer: 'Tickets are sold on District (by Zomato) under the name Kangra Valley Karnival 2026. One night costs Rs 1,499 (GA), Rs 2,499 (VIP) or Rs 3,999 (Fan Pit), and both nights Rs 2,499, Rs 3,999 or Rs 5,999, as reported on 13 December 2026. Gates open at 3:30 pm on 24 and 25 December. A ticket is needed from age 8, photo ID is required and there is no parking at the venue.',
       },
       {
         question: 'Where is the Kangra Valley Carnival held in Dharamshala?',
-        answer: 'The 2026 ticketed music festival on 24 and 25 December is listed at the Sports Stadium, Dharamshala. The main carnival is reported to be at the Police Ground in Jawahar Nagar, lower Dharamshala, which was also the venue in 2025. The Police Ground is about 9 km, roughly 30 minutes by taxi, from McLeod Ganj. The concert venue has no parking, so take a taxi.',
+        answer: 'The ticketed concerts on 24 and 25 December 2026 are listed at the Sports Stadium, Dharamshala, which news reports call the SAI Stadium. The free carnival from 26 to 31 December is reported at the Police Ground in Jawahar Nagar, lower Dharamshala, also the 2025 venue. The Police Ground is about 9 km, roughly 30 minutes by taxi, from McLeod Ganj.',
       },
       {
         question: 'Is the Dharamshala carnival the same as the Dussehra mela?',
@@ -220,11 +239,11 @@ We will update this guide as soon as the 2026 programme is published. For other 
       },
       {
         question: 'Who is performing at the Kangra Valley Carnival 2026?',
-        answer: 'No artists had been announced for 2026 as of 14 November 2026; the ticket listing says only "leading artists from the music industry". In 2025 the announced line-up included Ankit Tiwari, Kanwar Grewal, Babbu Maan and the Kerala band Thaikkudam Bridge, along with Himachali artists.',
+        answer: 'On 24 December 2026 the ticketed concert has Jasmine Sandlas, Jass Manak and Dhanda Nyoliwala, and on 25 December Sharry Mann, Harrdy Sandhu and Gajendra Verma, according to the ticket listing on District checked on 16 December 2026. Artists for the free carnival evenings from 26 to 31 December had not been announced; local artists are being chosen at auditions on 21 and 22 December. Ankit Tiwari, Babbu Maan and Kanwar Grewal performed in 2025, not 2026.',
       },
       {
         question: 'Is the Kangra Valley Carnival free?',
-        answer: 'The 2026 music festival on 24 and 25 December at the Sports Stadium is ticketed, from Rs 1,499 on District. Past news reports for the 2023 to 2025 editions mention no fee for the procession and the evening programmes at the Police Ground, but the district had not said by 14 November 2026 whether other 2026 events are free.',
+        answer: 'Partly. The concerts on 24 and 25 December 2026 are ticketed, from Rs 1,499 on District. The carnival evenings at the Police Ground from 26 to 31 December are reported to be free to enter, as in past years, but the district administration had not published an official statement on entry by 16 December 2026.',
       },
       {
         question: 'Can I combine the carnival with New Year in McLeod Ganj?',

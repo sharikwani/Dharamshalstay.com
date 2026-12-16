@@ -7,10 +7,10 @@ export const override: Partial<BlogPost> = {
   meta_title: 'Triund Trek 2026: Distance, Fees, Winter Rules & Route',
   meta_description:
     'Triund trek: about 6-7 km (3-5 h) from Gallu Devi or 9 km from McLeod Ganj to 2,850 m. ₹100 entry, camping rules, winter snow and how to book.',
-  updated_at: '2026-12-12',
+  updated_at: '2026-12-16',
   read_time: 14,
   image_alt: 'Triund ridge meadow at about 2,850 m with the snow-streaked Dhauladhar wall behind it, above McLeod Ganj',
-  tags: ['triund', 'triund trek', 'triund trek 2026', 'triund in winter', 'trekking', 'dharamshala', 'mcleod ganj treks', 'hiking', 'camping'],
+  tags: ['triund', 'triund trek', 'triund trek 2026', 'triund in winter', 'is triund open in january', 'triund in january', 'trekking', 'dharamshala', 'mcleod ganj treks', 'hiking', 'camping'],
   related_slugs: ['triund-camping-guide', 'snowline-laka-glacier-trek', 'easy-hikes-near-mcleod-ganj', 'dharamshala-in-winter-snowfall', 'dharamkot-travel-guide'],
   content: `**Short answer:** Triund is a grassy ridge at **about 2,850 m** above McLeod Ganj. The trail starts at **Gallu Devi temple above Dharamkot** and is **about 6-7 km one way** (around **9 km** if you walk from McLeod Ganj), taking most people **3-5 hours up and 2-3 hours down**; it is **moderate**, with an easy first half and a steep, rocky last stretch. The Forest Department entry fee is **₹100 per person per day** and the best months are **March-June and September-November**. **Camping is allowed but regulated**: tents are capped and arranged through permitted operators, and in winter the district has repeatedly made Triund subject to police permission and cancelled permits on weather alerts.
 
@@ -136,9 +136,11 @@ As of **29 October 2026** we found **no order closing Triund**. What applies:
 - **Drones.** We found no Triund-specific drone notice. National drone rules apply: check the Digital Sky airspace map, ask at the checkpost, and do not fly over camps, people or wildlife.
 - **Waste.** Bring every wrapper and bottle back down, whatever the deposit position. Bonfires damage the turf and are best avoided.
 
-## Is Triund open in winter?
+## Is Triund trek open in winter (December, January and February)?
 
-**Sometimes, and it depends on the year's order and the weather.** Triund is the most reliable snow you can reach in a day from McLeod Ganj, which is why it stays popular in winter, but it is also where the administration steps in.
+**Is Triund open in January 2027?** Only with permission. From **20 December 2026** a Kangra DM order bans all trekking at **2,500 m and above** for the winter, and Triund (about 2,875 m) is allowed only with **prior permission from the SP Kangra office** in Dharamshala. Permission depends on the IMD Shimla forecast, and any IMD Shimla warning or alert cancels it (DM Kangra order of 10 December 2026, reported by UNI the same day). Until **19 December 2026** no extra permission is needed. How to apply and whether overnight camping is allowed under the order had not been published by 16 December 2026.
+
+**In past winters it has depended on the year's order and the weather.** Triund is the most reliable snow you can reach in a day from McLeod Ganj, which is why it stays popular in winter, but it is also where the administration steps in.
 
 **What the record shows:**
 
@@ -255,7 +257,7 @@ Rules here change at short notice. If you are unsure, ask at the Gallu checkpost
         'Yes. Leave Gallu Devi by about 8 am and most fit walkers reach the top by late morning and are back down before dark. An overnight camp adds sunset and sunrise, but tents are capped and must be arranged through a permitted operator.',
     },
     {
-      question: 'Is Triund open in December and January?',
+      question: 'Is Triund trek open in December and January 2027?',
       answer:
         'Only with permission from 20 December 2026. A Kangra DM order of 10 December 2026 bans all trekking at 2,500 m and above for the winter and allows Triund only with prior permission from the SP Kangra office at Dharamshala, granted on the IMD Shimla forecast; any IMD Shimla warning or alert cancels it. Until 19 December no extra permission is needed. Go on a clear day, with microspikes and preferably a local guide.',
     },
@@ -281,6 +283,8 @@ Rules here change at short notice. If you are unsure, ask at the Gallu checkpost
     },
   ],
   sources: [
+    { title: 'Kangra: complete ban on trekking at 2,500 m and above in winter; Triund, Kareri and Adi Himani Chamunda need SP Kangra permission (UNI, 10 December 2026)', url: 'https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362' },
+    { title: 'Trekking routes above 2,500 m to be restricted in winter (Amar Ujala, 8 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kangra/trekking-routes-at-altitudes-above-2500-meters-will-be-restricted-during-the-winter-kangra-news-c-399-dsl1018-562780-2026-12-08' },
     { title: 'Triund (Wikipedia): altitude and history', url: 'https://en.wikipedia.org/wiki/Triund' },
     { title: 'Himachal Pradesh Forest Dept slashes Triund trekking fee by half (The Tribune, 15 January 2024)', url: 'https://www.tribuneindia.com/news/himachal/himachal-pradesh-forest-dept-slashes-triund-trekking-fee-by-half-581249' },
     { title: 'Kangra administration bans trekking above 3,000 m to ensure tourist safety (The Tribune / PTI, 6 January 2026)', url: 'https://www.tribuneindia.com/news/himachal/kangra-administration-bans-trekking-above-3000-m-to-ensure-tourist-safety/' },

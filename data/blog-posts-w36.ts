@@ -144,7 +144,7 @@ For a full plan, use our [places to visit in Kangra](/blog/places-to-visit-in-ka
 
 ## Where should I stay to visit Kangra Fort?
 
-Most visitors do the fort as a day trip from **Dharamshala or McLeod Ganj**, where the hotels and taxis are. Lower Dharamshala is closest and saves the 9 km road down from McLeod Ganj each way. Browse [hotels in Dharamshala and McLeod Ganj](/hotels) or read [where to stay in Dharamshala](/blog/where-to-stay-in-dharamshala).
+Most visitors do the fort as a day trip from **Dharamshala or McLeod Ganj**, where the hotels and taxis are. Lower Dharamshala is closest and saves the 9 km road down from McLeod Ganj each way. Browse [hotels in Dharamshala and McLeod Ganj](/hotels), read [where to stay in Dharamshala](/blog/where-to-stay-in-dharamshala) or add a mountain day from our [treks](/treks).
 
 ## What is confirmed and what is not (27 October 2026)
 
@@ -161,7 +161,7 @@ Most visitors do the fort as a day trip from **Dharamshala or McLeod Ganj**, whe
     tags: ['kangra fort', 'kangra fort timings', 'kangra fort ticket price', 'kangra fort history', 'maharaja sansar chand museum', 'katoch dynasty', 'kangra', 'asi monuments', 'day trips from dharamshala', 'kangra valley'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-27',
-    updated_at: '2026-10-27',
+    updated_at: '2026-12-16',
     image: placeImage('kangra-fort'),
     image_alt: 'Stone ramparts, stairways and temple ruins inside Kangra Fort above the Manjhi and Banganga rivers',
     read_time: 9,

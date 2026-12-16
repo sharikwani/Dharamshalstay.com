@@ -216,7 +216,7 @@ About 40 km from Dharamshala, a group of 8th century monolithic temples carved o
 | Lingkhor kora | McLeod Ganj | 45 min | Free | Early morning |
 | Bhagsunag temple and waterfall | Bhagsu | 2 to 3 hrs | Free | Weekday morning |
 | Dharamkot | Above Bhagsu | Half day | Free | Any |
-| Naddi viewpoint | Naddi | 1 to 2 hrs | Free | Sunset, Oct to Mar |
+| [Naddi viewpoint](/blog/naddi-dal-lake-guide) | Naddi | 1 to 2 hrs | Free | Sunset, Oct to Mar |
 | Dal Lake | Near Naddi | 30 min | Free | En route to Naddi |
 | St. John in the Wilderness | Forsyth Ganj | 45 min | Free | Morning |
 | Triund | Above Dharamkot | Full day | Forest fee | Mar to Jun, Sep to Nov |
@@ -243,7 +243,7 @@ McLeod Ganj, Bhagsu and Dharamkot are best explored on foot. For Norbulingka, Ka
     tags: ['places to visit in dharamshala', 'mcleod ganj sightseeing', 'dharamshala tourist places', 'kangra', 'travel guide'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-05',
-    updated_at: '2026-10-01',
+    updated_at: '2026-12-16',
     image: placeImage('st-john-church'),
     image_alt: 'Tsuglagkhang Complex, the Dalai Lama Temple in McLeod Ganj, Dharamshala',
     read_time: 12,
@@ -505,7 +505,7 @@ A landscaped nature park on the banks of the Neugal, built in memory of Captain 
 
 ### 6. Andretta artists' village
 
-About 12 to 13 km from Palampur, Andretta became an artists' colony in the 20th century, drawing painters, potters and theatre people. Today the highlights are the **Andretta Pottery and Craft Society**, a working studio making traditional slipware, where you can watch potters and buy pieces, and the **Sobha Singh Art Gallery** in the former home of the painter Sardar Sobha Singh.
+About 12 to 13 km from Palampur, Andretta became an artists' colony in the 20th century, drawing painters, potters and theatre people (see our [Kangra painting and art guide](/blog/kangra-painting-art-guide) for the wider art trail). Today the highlights are the **Andretta Pottery and Craft Society**, a working studio making traditional slipware, where you can watch potters and buy pieces, and the **Sobha Singh Art Gallery** in the former home of the painter Sardar Sobha Singh.
 
 **Time needed:** 2 hours. **Tip:** pottery short courses run occasionally; contact the studio in advance if you want to try the wheel.
 
@@ -559,7 +559,7 @@ Palampur has a mix of tea-estate bungalows, heritage properties, mid-range hotel
     tags: ['palampur', 'palampur tea garden', 'kangra valley', 'baijnath', 'andretta', 'day trip from dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-14',
-    updated_at: '2026-10-01',
+    updated_at: '2026-12-16',
     image: placeImage('palampur-tea'),
     image_alt: 'Tea gardens in Palampur with the Dhauladhar mountains in the background, Kangra Valley',
     read_time: 7,
@@ -616,7 +616,7 @@ Times vary with traffic, especially on festival days at the temples.
 
 ## 1. Kangra Fort
 
-Perched on a ridge above the meeting of the Banganga and Manjhi rivers, Kangra Fort is one of the largest and oldest forts in the Himalayan foothills. It was the stronghold of the Katoch rulers, raided by Mahmud of Ghazni in the 11th century, held by the Mughals from the 17th century, and regained by the Katochs under Raja Sansar Chand in the late 18th century. The great Kangra earthquake of 1905 brought down much of it, but the gateways, ramparts, temple remains and views over the valley are superb.
+Perched on a ridge above the meeting of the Banganga and Manjhi rivers, [Kangra Fort](/blog/kangra-fort-guide) is one of the largest and oldest forts in the Himalayan foothills. It was the stronghold of the Katoch rulers, raided by Mahmud of Ghazni in the 11th century, held by the Mughals from the 17th century, and regained by the Katochs under Raja Sansar Chand in the late 18th century. The great Kangra earthquake of 1905 brought down much of it, but the gateways, ramparts, temple remains and views over the valley are superb.
 
 - **Time needed:** 1.5 to 2 hours
 - **Entry:** paid; approx. ₹150 for Indians with a higher rate for foreigners (as of 2026, check at the gate)
@@ -633,7 +633,7 @@ In the heart of old Kangra town, about 3 km from the fort, Brajeshwari is one of
 
 ## 3. Masroor Rock-Cut Temples
 
-The most unusual monument in Himachal: a group of temples carved from a single sandstone ridge around the 8th century, in the Nagara style, facing a rectangular pond that mirrors them. They were damaged by the 1905 earthquake and were never fully completed, but the scale and carving are remarkable. The site is protected by the Archaeological Survey of India and is often compared to Ellora and Angkor.
+The most unusual monument in Himachal (see our [Masroor rock-cut temple guide](/blog/masroor-rock-cut-temple-guide)): a group of temples carved from a single sandstone ridge around the 8th century, in the Nagara style, facing a rectangular pond that mirrors them. They were damaged by the 1905 earthquake and were never fully completed, but the scale and carving are remarkable. The site is protected by the Archaeological Survey of India and is often compared to Ellora and Angkor.
 
 - **Time needed:** 1 hour
 - **Entry:** ASI ticket, approx. ₹25 for Indians and higher for foreigners (as of 2026); tickets are typically bought online or by scanning a QR code at the gate, so have mobile data
@@ -673,7 +673,7 @@ The Pong Dam on the Beas river, completed in the 1970s, created a vast reservoir
 
 ## 8. Kangra Art Museum, Dharamshala
 
-Not in Kangra town but essential to understanding it, this museum in Kotwali Bazaar, Dharamshala, holds Kangra miniature paintings, sculpture, textiles and folk artefacts.
+Not in Kangra town but essential to understanding it, this museum in Kotwali Bazaar, Dharamshala, holds [Kangra miniature paintings](/blog/kangra-painting-art-guide), sculpture, textiles and folk artefacts.
 
 - **Time needed:** 45 minutes
 - **Entry:** approx. ₹10 to ₹50 depending on nationality (as of 2026)
@@ -723,7 +723,7 @@ Kangra town itself has limited good accommodation, while Dharamshala and McLeod 
     tags: ['places to visit in kangra', 'kangra fort', 'masroor temple', 'brajeshwari devi', 'pong dam', 'kangra valley'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-19',
-    updated_at: '2026-10-01',
+    updated_at: '2026-12-16',
     image: placeImage('kangra-fort'),
     image_alt: 'Ramparts of Kangra Fort above the river valley in Kangra, Himachal Pradesh',
     read_time: 8,

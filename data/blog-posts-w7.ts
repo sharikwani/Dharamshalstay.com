@@ -817,9 +817,9 @@ A car day through the lower valley. Hire a taxi for the day; a Kangra loop costs
 | 9:00-9:45 am | **[Tibet Museum](/blog/tibet-museum-dharamshala-guide)**, Gangchen Kyishong, on the way down to lower Dharamshala (closed Saturdays; Rs 20 for adults) |
 | 10:15-11:30 am | **Norbulingka Institute**, Sidhbari: Tibetan arts workshops, gardens, temple |
 | 11:35 am-12:15 pm | **Gyuto Monastery**, a few minutes away |
-| 1:00-2:00 pm | **Kangra Fort**, one of the oldest forts in India, with the Maharaja Sansar Chand Museum near the entrance |
+| 1:00-2:00 pm | **[Kangra Fort](/blog/kangra-fort-guide)**, one of the oldest forts in India, with the Maharaja Sansar Chand Museum near the entrance |
 | 2:00-2:45 pm | Lunch in Kangra town; optional stop at **Brajeshwari Devi temple** |
-| 3:45-5:00 pm | **Masroor rock-cut temples**, monolithic temples carved into a sandstone ridge facing the Dhauladhar |
+| 3:45-5:00 pm | **[Masroor rock-cut temples](/blog/masroor-rock-cut-temple-guide)**, monolithic temples carved into a sandstone ridge facing the Dhauladhar |
 | 7:00 pm | Back in McLeod Ganj |
 
 Masroor is the most underrated sight in the valley, and the late-afternoon light on the carved stone is superb. Read more in [places to visit in Kangra](/blog/places-to-visit-in-kangra).
@@ -898,7 +898,7 @@ Costs drop noticeably in July-August and January-February, when hotels discount.
     tags: ['kangra valley itinerary', '5 day dharamshala itinerary', 'mcleod ganj', 'triund', 'bir billing', 'palampur', 'masroor'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-29',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('kangra-valley'),
     image_alt: 'Wide view of the Kangra Valley with green fields and the snow-capped Dhauladhar range behind',
     read_time: 9,

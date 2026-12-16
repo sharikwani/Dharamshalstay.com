@@ -268,7 +268,7 @@ Read [five-day Kangra Valley itinerary](/blog/five-day-kangra-valley-itinerary) 
 | Dalhousie and Khajjiar | 125 to 143 km (HPTDC lists 143 km) | 4 to 5 h | Colonial hill station, meadow |
 | Barot Valley | approx. 120 km via Bir/Joginder Nagar | 4 h | Remote river valley, trout |
 | Manali | approx. 235 km | 7 to 8 h | Next stop on a Himachal circuit |
-| Amritsar | approx. 200 km | 5 to 6 h | Golden Temple |
+| Amritsar | approx. 200 km | 5 to 6 h | Golden Temple; [Amritsar to Dharamshala distance and route](/blog/amritsar-to-dharamshala) |
 
 Read more: [Dalhousie and Khajjiar from Dharamshala](/blog/dalhousie-khajjiar-from-dharamshala), [Bir travel guide](/blog/bir-travel-guide), [Barot Valley guide](/blog/barot-valley-guide), [Pong Dam bird sanctuary](/blog/pong-dam-bird-sanctuary-guide), [Palampur travel guide](/blog/palampur-travel-guide).
 
@@ -279,7 +279,7 @@ The best Dharamshala trips are slow. Pick one base, walk a lot, eat at the small
     tags: ['Dharamshala', 'McLeod Ganj', 'travel guide', 'Kangra Valley', 'Himachal Pradesh', 'itinerary', 'pillar'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-15',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('dhauladhar-hero'),
     image_alt: 'Snow-capped Dhauladhar range rising above Dharamshala and McLeod Ganj in Himachal Pradesh',
     read_time: 20,

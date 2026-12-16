@@ -650,7 +650,7 @@ Work began on 2 May 1926 and the full line opened in April 1929, built largely t
 
 ## A Sample Toy Train Day from Dharamshala
 
-1. 10:00 am: taxi from Dharamshala to Kangra station (about 18 to 20 km, 40 minutes; see our [Kangra railway station to Dharamshala taxi](/taxi/kangra-railway-station-to-dharamshala-taxi) page). Visit [Kangra Fort](/blog/places-to-visit-in-kangra) or Brajeshwari Devi temple first if you leave earlier; see our [Kangra Devi temples guide](/blog/kangra-devi-temples-guide).
+1. 10:00 am: taxi from Dharamshala to Kangra station (about 18 to 20 km, 40 minutes; see our [Kangra railway station to Dharamshala taxi](/taxi/kangra-railway-station-to-dharamshala-taxi) page). Visit [Kangra Fort](/blog/kangra-fort-guide) or Brajeshwari Devi temple first if you leave earlier; see our [Kangra Devi temples guide](/blog/kangra-devi-temples-guide).
 2. 11:11 am: train 52467 from Kangra towards Palampur (confirm on NTES the evening before).
 3. 12:40 pm: arrive Palampur; lunch and a tea-garden walk.
 4. Optional: continue to Baijnath for the temple, or to Bir for sunset.
@@ -665,7 +665,7 @@ Base yourself in [Dharamshala](/destinations/dharamshala) or [McLeod Ganj](/dest
     tags: ['kangra toy train', 'kangra valley railway', 'kangra toy train timetable', 'pathankot to dharamshala toy train', 'pathankot joginder nagar', 'palampur', 'baijnath', 'heritage railway'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-24',
-    updated_at: '2026-10-24',
+    updated_at: '2026-12-16',
     image: placeImage('kangra-toy-train'),
     image_alt: 'Kangra Valley Railway narrow-gauge toy train crossing the Reond Nullah arch bridge with the Dhauladhar range behind',
     read_time: 10,

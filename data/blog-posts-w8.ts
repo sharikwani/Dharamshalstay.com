@@ -486,7 +486,7 @@ When the water level drops (roughly March to June), a cluster of old stone templ
 5. **2:30 pm:** optional drive towards Sansarpur Terrace for the wider view, or return to the morning spot for afternoon light.
 6. **5:00 pm:** sunset flights of geese; leave by dusk. Back in Dharamshala around 7 pm.
 
-A sedan taxi for this day costs approx. ₹3,500–5,000 as of 2026 depending on how many shores you cover. You can [book a taxi with us](/taxi). Combine the trip with the [Masroor rock-cut temples](/blog/places-to-visit-in-kangra) (on the way via the Nagrota Surian side) or with Kangra Fort if you have a spare afternoon; our [Kangra devi temples guide](/blog/kangra-devi-temples-guide) covers Jwalamukhi, which is also nearby.
+A sedan taxi for this day costs approx. ₹3,500–5,000 as of 2026 depending on how many shores you cover. You can [book a taxi with us](/taxi). Combine the trip with the [Masroor rock-cut temples](/blog/masroor-rock-cut-temple-guide) (on the way via the Nagrota Surian side) or with Kangra Fort if you have a spare afternoon; our [Kangra devi temples guide](/blog/kangra-devi-temples-guide) covers Jwalamukhi, which is also nearby.
 
 ## What to Carry
 
@@ -537,7 +537,7 @@ If you are planning a wider winter trip, read [Dharamshala in winter](/blog/dhar
     tags: ['Pong Dam', 'Birdwatching', 'Wildlife', 'Kangra', 'Day trip', 'Winter'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-24',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('pong-dam'),
     image_alt: 'Pong Dam Lake (Maharana Pratap Sagar) wetland in Kangra district, a winter home for migratory birds',
     read_time: 9,

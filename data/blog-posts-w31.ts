@@ -342,7 +342,7 @@ Read our [places to visit in Kangra](/blog/places-to-visit-in-kangra) guide for 
 
 ## Where should I stay to visit Masroor?
 
-Most visitors do Masroor as a day trip from **Dharamshala or McLeod Ganj**, where you have the most hotels and taxis. Lower Dharamshala saves the 9 km drive down from McLeod Ganj each way. Browse [hotels in Dharamshala and McLeod Ganj](/hotels) or read [where to stay in Dharamshala](/blog/where-to-stay-in-dharamshala).
+Most visitors do Masroor as a day trip from **Dharamshala or McLeod Ganj**, where you have the most hotels and taxis. Lower Dharamshala saves the 9 km drive down from McLeod Ganj each way. Browse [hotels in Dharamshala and McLeod Ganj](/hotels), read [where to stay in Dharamshala](/blog/where-to-stay-in-dharamshala) or add a mountain day from our [treks](/treks).
 
 ## What is confirmed and what is not (26 October 2026)
 
@@ -358,7 +358,7 @@ Most visitors do Masroor as a day trip from **Dharamshala or McLeod Ganj**, wher
     tags: ['masroor rock cut temple', 'masrur temples', 'masroor temple timings', 'masroor entry fee', 'kangra', 'rock cut temple himachal', 'asi monuments', 'day trips from dharamshala', 'kangra valley'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-26',
-    updated_at: '2026-10-26',
+    updated_at: '2026-12-16',
     image: placeImage('masroor-temple'),
     image_alt: 'Masroor rock-cut temples carved from a sandstone ridge, reflected in the sacred tank, Kangra district',
     read_time: 7,

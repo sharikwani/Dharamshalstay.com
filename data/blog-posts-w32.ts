@@ -190,13 +190,13 @@ Stay in Bir for the flight, or keep your base in Dharamshala or McLeod Ganj and 
     slug: 'pathankot-to-dharamshala',
     title: 'Pathankot to Dharamshala 2026: Taxi, Bus, Toy Train & Time',
     excerpt: 'Pathankot is about 90 km and 2.5 to 3 hours by road from Dharamshala, and about 95 km from McLeod Ganj. Our fixed taxi fares, the two Pathankot stations (Junction and Cantt, the former Chakki Bank), HRTC buses, the toy train to Kangra since the Chakki bridge reopened, and the best option for night arrivals, families and budgets.',
-    content: `**Short answer:** Pathankot is about **90 km from Dharamshala**, **2.5 to 3 hours** by taxi, and about **95 km (3 to 3.5 hours) from McLeod Ganj**. Our fixed taxi fares from Pathankot station start at **₹3,200** to Dharamshala (26 October 2026). HRTC buses are the budget option, and the Kangra toy train runs from Pathankot Junction at **05:00 and 07:00** to Kangra, about 18 to 20 km below Dharamshala, on the October 2026 timetable.
+    content: `**Short answer:** The Pathankot to Dharamshala distance is about **90 km**, **2.5 to 3 hours** by taxi, and about **95 km (3 to 3.5 hours) from McLeod Ganj**. Our fixed taxi fares from Pathankot station start at **₹3,200** to Dharamshala (26 October 2026). HRTC buses are the budget option, and the Kangra toy train runs from Pathankot Junction at **05:00 and 07:00** to Kangra, about 18 to 20 km below Dharamshala, on the October 2026 timetable.
 
 ![Kangra Valley Railway narrow-gauge train crossing an arch bridge with the Dhauladhar range behind](/images/places/kangra-toy-train.jpg)
 
 Pathankot, in Punjab, is the nearest major railhead to Dharamshala: overnight trains from Delhi towards Jammu stop here early in the morning. This guide covers the last leg from the station to your hotel. For every other way in, see [how to reach Dharamshala](/blog/how-to-reach-dharamshala). Checked on 26 October 2026.
 
-## Pathankot to Dharamshala: Quick Facts
+## How far is Pathankot to Dharamshala? Quick facts
 
 | Question | Answer | Source / status |
 |---|---|---|
@@ -243,6 +243,7 @@ The exact fare is confirmed before the trip. Because the driver tracks your trai
 - Allow roughly 3.5 to 4 hours by ordinary bus, as in our [how to reach Dharamshala](/blog/how-to-reach-dharamshala) guide.
 
 Most buses end at the **Dharamshala bus stand** in the lower town. For McLeod Ganj, change there to a local bus or taxi for the last 9 km; our [local transport guide](/blog/local-transport-dharamshala) explains how.
+
 ## Can I take the toy train from Pathankot to Dharamshala?
 
 **Not all the way.** There is no railway station in Dharamshala or McLeod Ganj. The Kangra toy train goes from **Pathankot Junction** to **Kangra**, about 18 to 20 km below Dharamshala, and on to Baijnath Paprola.
@@ -277,7 +278,7 @@ The Chakki river railway bridge near Kandwal, on the Punjab and Himachal border,
 
 ![Morning mist over the Kangra Valley with the Dhauladhar range beyond](/images/places/kangra-valley.jpg)
 
-## Pathankot to Dharamshala by road: what to expect
+## What is the Pathankot to Dharamshala road like?
 
 The road climbs gently from the Punjab plains into Himachal via **Nurpur and Shahpur**, then up through the Kangra Valley with the Dhauladhar range ahead. It is a well-paved highway; the last stretch from Dharamshala up to McLeod Ganj is steep and narrow. Expect a tea stop on the way.
 
@@ -285,7 +286,7 @@ If you are coming from Amritsar instead, the road joins at Pathankot: see [Amrit
 
 ## Where to stay after a long journey
 
-McLeod Ganj suits a first visit without a car; lower Dharamshala is quicker to reach from Pathankot and easier for parking. Read [where to stay in Dharamshala](/blog/where-to-stay-in-dharamshala) and browse [hotels in Dharamshala and McLeod Ganj](/hotels). If an overnight bus from Delhi suits you better than the train, see our [Delhi to Dharamshala by bus guide](/blog/delhi-to-dharamshala-by-bus).
+McLeod Ganj suits a first visit without a car; lower Dharamshala is quicker to reach from Pathankot and easier for parking. Read [where to stay in Dharamshala](/blog/where-to-stay-in-dharamshala) and browse [hotels in Dharamshala and McLeod Ganj](/hotels), or see our [treks](/treks) if you plan a mountain day. If an overnight bus from Delhi suits you better than the train, see our [Delhi to Dharamshala by bus guide](/blog/delhi-to-dharamshala-by-bus).
 
 ## What is confirmed and what is not (26 October 2026)
 
@@ -300,7 +301,7 @@ McLeod Ganj suits a first visit without a car; lower Dharamshala is quicker to r
     tags: ['pathankot to dharamshala', 'pathankot to mcleod ganj', 'pathankot to dharamshala taxi', 'pathankot to dharamshala bus', 'pathankot to dharamshala toy train', 'chakki bank', 'pathankot cantt', 'kangra toy train', 'how to reach dharamshala', 'railway station dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-26',
-    updated_at: '2026-10-26',
+    updated_at: '2026-12-16',
     image: placeImage('kangra-toy-train'),
     image_alt: 'Kangra Valley Railway narrow-gauge train on an arch bridge with the snow-capped Dhauladhar range behind',
     read_time: 7,

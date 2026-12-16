@@ -323,7 +323,7 @@ If nightlife matters, stay central in [McLeod Ganj](/destinations/mcleod-ganj); 
 
 If you are staying in Dharamshala, you are in the heart of this tradition. This guide explains the history in plain language, where to see Kangra miniatures and other art around the valley (the Kangra Art Museum, Norbulingka for Tibetan art, and the Andretta artists' village with its pottery and the Sobha Singh gallery), how to tell a genuine hand-painted piece from a print, and where to look for workshops.
 
-## Quick Facts
+## Kangra Painting Quick Facts
 
 | Item | Detail |
 |---|---|
@@ -336,7 +336,7 @@ If you are staying in Dharamshala, you are in the heart of this tradition. This 
 | Related art trail | Norbulingka (Tibetan thangka), Andretta (pottery, Sobha Singh gallery) |
 | Genuine miniature price | From a few thousand rupees for small works by trained artists; much more for master pieces (approx., as of 2026) |
 
-## A Short History of Kangra Painting
+## What is the history of Kangra painting?
 
 ### From Guler to Kangra
 
@@ -365,7 +365,7 @@ Sansar Chand's power collapsed after the Gurkha invasion of the early 1800s and 
 
 A small painting can take a skilled artist weeks.
 
-## Where to See Kangra Painting and Art Near Dharamshala
+## Where can I see Kangra painting near Dharamshala?
 
 ### Kangra Art Museum, Dharamshala
 
@@ -399,7 +399,7 @@ Andretta pairs naturally with Palampur's tea gardens and Baijnath. See our [Pala
 
 Thangka studios and shops along Jogiwara Road and Temple Road sell painted thangkas, and some artists will let you watch them work. The same buying rules below apply: hand-painted thangkas are slow and expensive; cheap ones are usually printed. Our [shopping in McLeod Ganj guide](/blog/shopping-in-mcleod-ganj) covers where to look.
 
-## Art Trail at a Glance
+## What is the Kangra painting and art trail from McLeod Ganj?
 
 | Stop | What you see | Distance from McLeod Ganj (approx.) | Time needed |
 |---|---|---|---|
@@ -411,7 +411,7 @@ Thangka studios and shops along Jogiwara Road and Temple Road sell painted thang
 
 A full day with a [taxi](/taxi) can link Norbulingka, Kangra Fort and the museum, or Palampur and Andretta.
 
-## How to Buy a Genuine Kangra Painting
+## How do I buy a genuine Kangra painting?
 
 Most cheap miniatures sold in tourist markets are printed or partially printed. Here is how to buy well.
 
@@ -423,18 +423,18 @@ Most cheap miniatures sold in tourist markets are printed or partially printed. 
 - **Antiques need care.** Objects over 100 years old are antiquities under Indian law and cannot be exported. Buy contemporary work unless you know exactly what you are doing.
 - **Buy from artists and institutions** where possible: museum shops, state handicraft emporiums, recognised art societies and artists' studios.
 
-## Workshops and Learning
+## Where can I learn Kangra painting or thangka?
 
 - **Kangra miniature painting.** Short introductions are occasionally offered by local artists and art societies in the Kangra region. Offerings change year to year, so ask at the Kangra Art Museum or your hotel.
 - **Thangka painting.** Some studios in McLeod Ganj and Dharamkot teach thangka basics, from short sessions to multi-week courses. Norbulingka's own training is for Tibetan apprentices, but it is the best place to understand the craft.
 - **Pottery.** Andretta Pottery has historically offered courses; contact them in advance.
 
-If you want a slower, creative trip, base yourself in [Dharamshala](/destinations/dharamshala) or Palampur, browse places on our [hotels page](/hotels), and see our [FAQ](/faq) for general planning questions.`,
+If you want a slower, creative trip, base yourself in [Dharamshala](/destinations/dharamshala) or Palampur, browse places on our [hotels page](/hotels), add a mountain day from our [treks](/treks), and see our [FAQ](/faq) for general planning questions.`,
     category: 'Food & Culture',
     tags: ['kangra painting', 'pahari miniature', 'kangra art museum', 'norbulingka', 'andretta', 'art in dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-24',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('kangra-painting'),
     image_alt: 'Kangra miniature painting tradition from the Kangra Valley near Dharamshala',
     read_time: 9,
@@ -443,6 +443,7 @@ If you want a slower, creative trip, base yourself in [Dharamshala](/destination
     meta_description: 'Kangra miniature painting explained: Sansar Chand\'s golden age, where to see it near Dharamshala, Norbulingka and Andretta, and how to buy a genuine piece.',
     related_slugs: ['sidhbari-norbulingka-gyuto-guide', 'places-to-visit-in-kangra', 'palampur-travel-guide'],
     faqs: [
+      { question: 'Where did Kangra painting begin and who was its greatest patron?', answer: 'Kangra painting grew out of the Guler school in the early to mid 18th century, when painters of the Pandit Seu family, including Manaku and Nainsukh, brought a softer, more naturalistic style. Raja Sansar Chand Katoch (ruled c. 1775 to 1823) was its greatest patron and gathered painters at Tira Sujanpur, Nadaun and Alampur.' },
       { question: 'What is Kangra painting?', answer: 'Kangra painting is a school of Pahari miniature art from the Kangra region of Himachal Pradesh. It developed from painters working at Guler in the 18th century and reached its peak under Raja Sansar Chand (ruled c. 1775 to 1823). It is known for graceful figures, cool fresh colours, lush landscapes and themes of Krishna and Radha.' },
       { question: 'Where can I see Kangra paintings in Dharamshala?', answer: 'The Kangra Art Museum in Kotwali Bazaar, lower Dharamshala, displays Kangra miniatures along with local crafts and textiles. State museums are usually closed on Mondays and gazetted holidays, so check timings locally. Larger Pahari collections are at the Bhuri Singh Museum in Chamba, the Government Museum in Chandigarh and the National Museum in Delhi.' },
       { question: 'How can I tell if a miniature painting is hand-painted?', answer: 'Look closely with a magnifier or zoomed phone camera. Prints show a regular dot pattern, while hand-painted work shows brush strokes and layered colour. Genuine work is usually on handmade paper, the seller can name the artist, and prices reflect weeks of work.' },

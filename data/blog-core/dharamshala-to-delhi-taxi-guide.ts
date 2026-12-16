@@ -7,7 +7,7 @@ export const override: Partial<BlogPost> = {
   meta_title: 'Dharamshala to Delhi Taxi Fare 2026: Route, Time & Tips',
   meta_description:
     'Dharamshala to Delhi taxi: ₹17,000 sedan, ₹22,000 Ertiga/Innova, driver allowance included, tolls extra. About 480 km, 10-12 hrs via Una or Pathankot.',
-  updated_at: '2026-11-26',
+  updated_at: '2026-12-16',
   content: `**Short answer:** A one-way taxi from Dharamshala to Delhi costs **₹17,000 in a Swift Dzire or Etios sedan (up to 4 passengers)** and **₹22,000 in an Ertiga or Innova (up to 6)**, as a fixed fare that includes the AC car and the driver allowance; tolls, parking and any Delhi entry tax are extra. The trip is about **480 km** and takes **10-12 hours** with meal breaks, usually via **Una and Chandigarh** or via **Pathankot and Jalandhar (NH44)**. Leave by 5-6 am to reach Delhi in the afternoon, before the evening traffic.
 
 Fares below are our published fares as of 2026 and are indicative; the exact price is confirmed when you book on our [Dharamshala to Delhi taxi page](/taxi/dharamshala-to-delhi-taxi).
@@ -150,7 +150,7 @@ For every option side by side, see [how to reach Dharamshala](/blog/how-to-reach
 Ten to twelve hours is a long day in a car. Two good ways to break it:
 
 - **Via Chandigarh.** Take a [Dharamshala to Chandigarh taxi](/taxi/dharamshala-to-chandigarh-taxi) (240 km, 5.5-6.5 hrs, from ₹6,000), spend a night, then continue to Delhi by train, bus or car the next day. Our [Chandigarh to Dharamshala guide](/blog/chandigarh-to-dharamshala) has the route in detail.
-- **Via Amritsar.** A [Dharamshala to Amritsar taxi](/taxi/dharamshala-to-amritsar-taxi) (200 km, 5-6 hrs, from ₹5,500) lets you see the Golden Temple, then take a train or flight to Delhi.
+- **Via Amritsar.** A [Dharamshala to Amritsar taxi](/taxi/dharamshala-to-amritsar-taxi) (200 km, 5-6 hrs, from ₹5,500) lets you see the Golden Temple, then take a train or flight to Delhi. The road is covered in our [Dharamshala to Amritsar distance and route guide](/blog/amritsar-to-dharamshala).
 
 ## Practical Tips for the Drive
 

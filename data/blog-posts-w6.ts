@@ -116,7 +116,7 @@ Add a sixth day for Triund if you are hikers, or drop day 4 if you only have thr
 | Dharamshala + Dalhousie/Khajjiar | approx. 125-143 km depending on route (HPTDC lists 143 km), 4-5 hrs | 4 nights + 3 nights | Gentle, colonial, pine forests; Khajjiar meadow is a good half day |
 | Dharamshala + Manali | approx. 235 km, 7-8 hrs | 4 nights + 4 nights | Long hill drive; break it at Bir or Palampur |
 | Dharamshala + Bir | approx. 70 km, 2.5 hrs | 4 nights + 2 nights | Easiest add-on; paragliding and Tibetan monasteries |
-| Dharamshala + Amritsar | approx. 200 km, 5-6 hrs | 4 nights + 1-2 nights | Golden Temple; good finish if flying out of Amritsar |
+| Dharamshala + Amritsar | approx. 200 km, 5-6 hrs ([Dharamshala to Amritsar distance](/blog/amritsar-to-dharamshala)) | 4 nights + 1-2 nights | Golden Temple; good finish if flying out of Amritsar |
 
 Our [Dalhousie and Khajjiar from Dharamshala guide](/blog/dalhousie-khajjiar-from-dharamshala) and the [Delhi-Dharamshala-Manali itinerary](/blog/himachal-itinerary-delhi-dharamshala-manali) give day-by-day routes. A private car for the whole trip is usually easier than separate taxis; get a quote on our [taxi page](/taxi).
 
@@ -153,7 +153,7 @@ If you have other questions about weather, ID rules or transport, our [FAQ page]
     tags: ['honeymoon', 'couples', 'romantic stays', 'dharamshala', 'mcleod ganj', 'naddi', 'itinerary'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-18',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('naddi'),
     image_alt: 'Naddi village viewpoint above Dharamshala with the snow-capped Dhauladhar range, a favourite honeymoon spot',
     read_time: 10,

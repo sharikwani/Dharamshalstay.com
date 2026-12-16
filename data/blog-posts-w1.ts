@@ -372,7 +372,7 @@ Combine Dharamkot with a [Bhagsu stay or day](/blog/bhagsu-travel-guide), the [D
     slug: 'naddi-dal-lake-guide',
     title: 'Naddi Sunrise Point, Dharamshala: Dal Lake & Tota Rani (2026)',
     excerpt: 'An honest guide to Naddi and Dal Lake above Dharamshala: the Naddi viewpoint at sunrise and sunset, the real state of Dal Lake, Tota Rani village, the St. John in the Wilderness walk, Kunal Pathri and where to stay.',
-    content: `**Short answer:** **If you are looking for the sunrise point in Dharamshala, it is the Naddi viewpoint** — a ridge above Naddi village, about **3 to 4 km west of McLeod Ganj** and a 10-minute drive up from it. There is no entry fee and no gate; you walk out onto the ridge. Arrive 20 to 30 minutes before sunrise, which means roughly **5:15 to 5:30 am in summer** and **6:30 to 6:45 am in winter**, and dress for cold even in May.
+    content: `**Short answer:** **If you are looking for the sunrise point in Dharamshala, it is the Naddi viewpoint** (also spelt "Naddi view point") — a ridge above Naddi village, about **3 to 4 km west of McLeod Ganj** and a 10-minute drive up from it. There is no entry fee and no gate; you walk out onto the ridge. Arrive 20 to 30 minutes before sunrise, which means roughly **5:15 to 5:30 am in summer** and **6:30 to 6:45 am in winter**, and dress for cold even in May.
 
 **Looking for a room?** Compare every [stay in Naddi](/destinations/naddi) side by side, or see [where to stay around Dharamshala](/blog/where-to-stay-in-dharamshala) area by area.
 
@@ -380,7 +380,7 @@ Combine Dharamkot with a [Bhagsu stay or day](/blog/bhagsu-travel-guide), the [D
 
 This guide tells you when to be at the Naddi viewpoint, what Dal Lake is really like in 2026, how to walk the area, which stays are worth it, and what to skip. Prices are approx. as of 2026.
 
-## Quick facts
+## Naddi view point: quick facts
 
 | | |
 |---|---|
@@ -392,7 +392,7 @@ This guide tells you when to be at the Naddi viewpoint, what Dal Lake is really 
 | Getting there | Taxi from McLeod Ganj (approx. ₹250 to ₹400) or walk 1 to 1.5 hours |
 | Best months | October to March for the clearest views; April to June for pleasant weather |
 
-## Naddi viewpoint: sunrise or sunset?
+## Is the Naddi view point better at sunrise or sunset?
 
 The **Naddi viewpoint** is a railing-lined lookout at the end of the village road, facing the Dhauladhar peaks across a deep valley. On a clear day you can see the snow line, the Kareri side of the range and the forested ridges in front.
 
@@ -402,7 +402,7 @@ The **Naddi viewpoint** is a railing-lined lookout at the end of the village roa
 
 If you only do one, do sunset for atmosphere and convenience; stay a night in Naddi if you want sunrise without a 5 am taxi.
 
-## Dal Lake: what it is really like
+## What is Dal Lake near Naddi really like?
 
 Dal Lake near McLeod Ganj is **not** the Dal Lake of Srinagar. It is a small, shallow lake ringed by tall deodar cedars, with a small **Shiva temple** on its bank associated locally with the sage Durvasa. It is important to the local **Gaddi** community and hosts a fair around **Radha Ashtami**, usually in late August or September, when pilgrims take a ritual dip.
 
@@ -444,7 +444,7 @@ The church is usually open to visitors during the day and holds Sunday services;
 
 For more temples in the valley, see our [Kangra Devi temples guide](/blog/kangra-devi-temples-guide).
 
-## Where to stay in Naddi
+## Where should I stay in Naddi?
 
 Naddi is where you stay for **views and quiet**. Most hotels face the mountains, and the best rooms have balconies looking straight at the Dhauladhar.
 
@@ -463,7 +463,7 @@ Things to know:
 
 Browse view-facing rooms on our [hotels page](/hotels) and the [Naddi destination page](/destinations/naddi). Planning a romantic stay? See our [honeymoon guide](/blog/honeymoon-in-dharamshala).
 
-## How to get there
+## How do I get to the Naddi view point from McLeod Ganj?
 
 - **From McLeod Ganj:** taxi to Naddi approx. ₹250 to ₹400; ask the driver to wait or arrange pick-up, because empty taxis are scarce at the viewpoint after sunset.
 - **On foot:** 1 to 1.5 hours uphill from McLeod Ganj via the Naddi road.
@@ -471,7 +471,7 @@ Browse view-facing rooms on our [hotels page](/hotels) and the [Naddi destinatio
 
 More route options are in [how to reach Dharamshala](/blog/how-to-reach-dharamshala).
 
-## Best time to visit
+## What is the best time to visit the Naddi view point?
 
 | Season | What to expect |
 |---|---|
@@ -521,12 +521,12 @@ In **winter**, Naddi is colder than McLeod Ganj and gets snow more often in a go
 
 ## Plan the rest of your trip
 
-Naddi works well with a [weekend in Dharamshala](/blog/dharamshala-weekend-itinerary) and our full list of [places to visit](/blog/places-to-visit-in-dharamshala). Questions about bookings or transfers? See our [FAQ](/faq).`,
+Naddi works well with a [weekend in Dharamshala](/blog/dharamshala-weekend-itinerary) and our full list of [places to visit](/blog/places-to-visit-in-dharamshala). For a hike from the same base, see our [treks](/treks). Questions about bookings or transfers? See our [FAQ](/faq).`,
     category: 'Guides',
     tags: ['Naddi', 'Dal Lake', 'sunset', 'St John in the Wilderness', 'Kunal Pathri', 'Dharamshala'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-23',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('naddi'),
     image_alt: 'Naddi village and terraced fields with the snow-capped Dhauladhar range behind, near McLeod Ganj',
     read_time: 9,
@@ -535,6 +535,8 @@ Naddi works well with a [weekend in Dharamshala](/blog/dharamshala-weekend-itine
     meta_description: 'Naddi viewpoint, 3-4 km above McLeod Ganj, is the sunrise point of Dharamshala: when to go, what you see, Dal Lake, Tota Rani and St. John church.',
     related_slugs: ['places-to-visit-in-dharamshala', 'honeymoon-in-dharamshala', 'photography-spots-sunset-points-dharamshala'],
     faqs: [
+      { question: 'What time is sunrise at the Naddi view point?', answer: 'Arrive 20 to 30 minutes before sunrise: roughly 5:15 to 5:30 am in summer and 6:30 to 6:45 am in winter. It is cold even in May, so bring a jacket.' },
+      { question: 'Is there an entry fee at the Naddi view point?', answer: 'No. The Naddi view point and Dal Lake are free as of 2026, with no gate. A taxi from McLeod Ganj costs approx. ₹250 to ₹400, and ask the driver to wait because empty taxis are scarce after sunset.' },
       { question: 'Is Naddi better at sunrise or sunset?', answer: 'Sunset is more popular and easier to reach; sunrise is quieter and very beautiful if you stay overnight in Naddi. October to March gives the clearest views either way.' },
       { question: 'Is Dal Lake near McLeod Ganj worth visiting?', answer: 'It is a pleasant stop on a walk, ringed by deodars and with a small Shiva temple, but it is small and its water level drops a lot in dry months. Visit after the monsoon for the best chance of a full lake.' },
       { question: 'Is boating available at Dal Lake Dharamshala?', answer: 'Boating has run on and off depending on water levels and season. Check locally before you go rather than planning around it.' },
@@ -704,12 +706,12 @@ With a third day, add Baijnath temple (about 15 km) or Palampur's tea estates on
 
 ## Plan the rest of your trip
 
-Bir fits naturally into a [five-day Kangra Valley itinerary](/blog/five-day-kangra-valley-itinerary) or a longer [Himachal circuit to Manali](/blog/himachal-itinerary-delhi-dharamshala-manali). Questions on bookings? See our [FAQ](/faq).`,
+Bir fits naturally into a [five-day Kangra Valley itinerary](/blog/five-day-kangra-valley-itinerary) or a longer [Himachal circuit to Manali](/blog/himachal-itinerary-delhi-dharamshala-manali); for the road leg see the [Dharamshala to Manali distance](/blog/dharamshala-to-manali). Questions on bookings? See our [FAQ](/faq).`,
     category: 'Guides',
     tags: ['Bir', 'Bir Billing', 'Sherab Ling', 'Chokling Monastery', 'Deer Park Institute', 'Rajgundha', 'Kangra Valley'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-25',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-16',
     image: placeImage('bir-monastery'),
     image_alt: 'Colourful Chokling Monastery in the Tibetan colony at Bir, Himachal Pradesh',
     read_time: 8,
