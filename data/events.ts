@@ -32,8 +32,8 @@ export type DharamshalaEvent = {
   organizerUrl?: string;
   /** Open to the public without a ticket (Google Events: a free offer). */
   free?: boolean;
-  /** Ticketed: the lowest published ticket price in Rs and where it is sold (Google Events: offers). */
-  ticket?: { from: number; url: string };
+  /** Ticketed: lowest and highest published prices in Rs, the date we first confirmed tickets on sale, and where they are sold (Google Events: offers). */
+  ticket?: { from: number; to: number; onSaleSince: string; url: string };
 };
 
 export const eventsChecked = '2026-11-14';
@@ -52,13 +52,13 @@ export const EVENTS: DharamshalaEvent[] = [
     venue: 'Dharamshala: ticketed music festival at the Sports Stadium (24-25 Dec); main carnival reported at the Police Ground', where: 'Lower Dharamshala, near Kotwali Bazaar; about 9 km and 30 minutes by taxi from McLeod Ganj',
     summary: 'A week of music, food and culture across Dharamshala over Christmas and New Year, run by the Kangra district administration. Tickets for the 24-25 December music festival are on sale on District from Rs 1,499.',
     pack: { title: 'Christmas and New Year week', nights: '3-7 nights', includes: ['Hotel in McLeod Ganj, Dharamkot or Dharamshala town', 'Airport or bus stand pickup and drop', 'Taxi to and from the concert (no parking at the venue)', 'Optional Triund trek or paragliding'] },
-    note: 'Concert tickets on District (from Rs 1,499, 24-25 Dec); artists and the full programme not announced yet. Hotels fill early for 24-31 December, so ask soon.',
+    note: 'Concert tickets on District, checked 23 Dec 2026: general access Rs 1,499 on 25 Dec; the Rs 1,499 tier for 24 Dec is sold out and general access is now Rs 2,499. Six singers are named, including Jasmine Sandlas and Harrdy Sandhu; see our carnival guide for the line-up. Hotels fill early for 24-31 December, so ask soon.',
     sources: [
       { label: 'District: Kangra Valley Karnival 2026 tickets', url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
       { label: 'UNI: Kangra Valley Carnival plans', url: 'https://www.uniindia.com/north-india/culture-himachal-kangra-valley-carnival/198184' },
     ],
     page: '/blog/kangra-valley-carnival-2026', image: 'mcleod-ganj', organizer: 'Kangra district administration', organizerUrl: 'https://hpkangra.nic.in/',
-    ticket: { from: 1499, url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
+    ticket: { from: 1499, to: 64999, onSaleSince: '2026-11-14', url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
   },
   {
     id: 'snow-season-2027', name: 'Snow season in McLeod Ganj, Naddi and Triund', start: '2027-01-01', end: '2027-02-28', status: 'usual',

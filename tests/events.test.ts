@@ -8,6 +8,11 @@ describe('events', () => {
       if (e.end) expect(e.end >= e.start).toBe(true);
       expect(e.sources.length).toBeGreaterThan(0);
       expect(e.pack.includes.length).toBeGreaterThan(1);
+      // Google Events: AggregateOffer needs a price range and validFrom.
+      if (e.ticket) {
+        expect(e.ticket.to).toBeGreaterThanOrEqual(e.ticket.from);
+        expect(e.ticket.onSaleSince).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      }
     }
     expect(new Set(EVENTS.map((e) => e.id)).size).toBe(EVENTS.length);
   });

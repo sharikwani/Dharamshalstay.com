@@ -103,7 +103,7 @@ export function EventsView() {
           ...(e.organizer ? { organizer: { '@type': 'Organization', name: e.organizer, ...(e.organizerUrl ? { url: e.organizerUrl } : {}) } } : {}),
           // Free public events say so; ticketed ones without a published price get no offer rather than a guessed one.
           ...(e.free ? { isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'INR', availability: 'https://schema.org/InStock', validFrom: eventsChecked + 'T00:00:00+05:30', url: siteConfig.url + '/events#' + e.id } } : {}),
-          ...(e.ticket ? { offers: { '@type': 'AggregateOffer', lowPrice: e.ticket.from, priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: e.ticket.url } } : {}),
+          ...(e.ticket ? { offers: { '@type': 'AggregateOffer', lowPrice: e.ticket.from, highPrice: e.ticket.to, priceCurrency: 'INR', availability: 'https://schema.org/InStock', validFrom: e.ticket.onSaleSince + 'T00:00:00+05:30', url: e.ticket.url } } : {}),
         })),
         faqSchema(EVENTS_FAQS),
       ]} />
