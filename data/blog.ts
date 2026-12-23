@@ -1,6 +1,7 @@
 import { BlogPost } from '@/types';
 import { placeImage } from '@/lib/place-images';
 import { photoCredits } from './photo-credits';
+import { hasTimedText, timedText } from '@/lib/timed-text';
 import { blogPostsA } from './blog-posts-a';
 import { blogPostsB } from './blog-posts-b';
 import { blogPostsC } from './blog-posts-c';
@@ -500,10 +501,24 @@ function withPhotoAlt(post: BlogPost): BlogPost {
   return credit ? { ...post, image_alt: credit.alt } : post;
 }
 
+/** Guides with {{until ...}} text: components/blog/TimedRefresh keeps their pages fresh. */
+export const TIMED_POSTS = new Set<string>();
+
+/** Dated text is worked out each time it is read, so a long-running server also switches on the day. */
+function withTimedText(post: BlogPost): BlogPost {
+  if (!hasTimedText(post.content) && !post.faqs?.some((f) => hasTimedText(f.answer))) return post;
+  TIMED_POSTS.add(post.slug);
+  return Object.defineProperties({ ...post }, {
+    content: { enumerable: true, get: () => timedText(post.content) },
+    faqs: { enumerable: true, get: () => post.faqs?.map((f) => ({ ...f, answer: timedText(f.answer) })) },
+  });
+}
+
 /** All guides, newest first. */
 export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC, ...blogPostsW1, ...blogPostsW2, ...blogPostsW3, ...blogPostsW4, ...blogPostsW5, ...blogPostsW6, ...blogPostsW7, ...blogPostsW8, ...blogPostsW9, ...blogPostsE1, ...blogPostsW10, ...blogPostsW11, ...blogPostsW12, ...blogPostsW13, ...blogPostsW14, ...blogPostsW15, ...blogPostsW16, ...blogPostsW17, ...blogPostsW18, ...blogPostsW19, ...blogPostsW20, ...blogPostsW21, ...blogPostsW22, ...blogPostsW23, ...blogPostsW24, ...blogPostsW25, ...blogPostsW26, ...blogPostsW27, ...blogPostsW28, ...blogPostsW29, ...blogPostsW30, ...blogPostsW31, ...blogPostsW32, ...blogPostsW33, ...blogPostsW34, ...blogPostsW35, ...blogPostsW36, ...blogPostsW37, ...blogPostsW38, ...blogPostsW39, ...blogPostsW40, ...blogPostsW41, ...blogPostsW42, ...blogPostsW43, ...blogPostsW44, ...blogPostsW45, ...corePosts]
   .map((p) => (coreOverrides[p.slug] ? { ...p, ...coreOverrides[p.slug] } : p))
   .map(withPhotoAlt)
+  .map(withTimedText)
   .sort((a, b) => b.published_at.localeCompare(a.published_at));
 
 /** Posts kept for readers who follow a link, but not offered to search engines (off-topic for travellers). */

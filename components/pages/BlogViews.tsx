@@ -7,6 +7,7 @@ import { BlogCard, Breadcrumb, FAQSection } from '@/components/ui/Cards';
 import MarkdownContent, { extractHeadings } from '@/components/blog/MarkdownContent';
 import GuideSearch from '@/components/blog/GuideSearch';
 import FlightSearch from '@/components/blog/FlightSearch';
+import TimedRefresh from '@/components/blog/TimedRefresh';
 import LocalGuidesStrip from '@/components/blog/LocalGuidesStrip';
 import JsonLd from '@/components/seo/JsonLd';
 import LeadBox from '@/components/leads/LeadBox';
@@ -224,6 +225,7 @@ export function BlogPostView({ slug, lang }: { slug: string; lang: Lang }) {
 
   return (
     <>
+      <TimedRefresh slug={raw.slug} />
       <JsonLd data={[
         articleSchema(post, post.translated ? lang : 'en'),
         breadcrumbSchema([
