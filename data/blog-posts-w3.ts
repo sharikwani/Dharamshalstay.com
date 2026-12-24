@@ -11,7 +11,7 @@ export const blogPostsW3: BlogPost[] = [
 
 McLeod Ganj is the home in exile of the Dalai Lama and the seat of the **Central Tibetan Administration (CTA)**, so you are visiting a living community, not a theme park. The etiquette is simple: **walk clockwise** around temples, stupas and prayer wheels, **dress modestly**, **take your shoes off** where you see a shoe rack or others doing so, **ask before photographing monks, nuns or people praying**, and never photograph inside shrine halls. Greet people with "Tashi delek" and refer to the Dalai Lama as **His Holiness** in conversation with Tibetans.
 
-This guide explains why Tibetans are here, the do's and don'ts that locals actually notice, how to talk about Tibet without causing hurt or putting anyone at risk, and which institutions to visit if you want to understand the culture rather than just photograph it.
+New to the religion itself? Start with [Tibetan Buddhism explained](/blog/tibetan-buddhism-explained). This guide explains why Tibetans are here, the do's and don'ts that locals actually notice, how to talk about Tibet without causing hurt or putting anyone at risk, and which institutions to visit if you want to understand the culture rather than just photograph it.
 
 ## Quick facts
 
@@ -196,7 +196,7 @@ To soak up the culture, stay in or near McLeod Ganj: Temple Road and Jogiwara Ro
 
 If you want a serious meditation retreat in Dharamshala, the two established options are **Tushita Meditation Centre** in Dharamkot (Tibetan Buddhist; known for its 10-day Introduction to Buddhism course, open February to November) and **Dhamma Sikhara**, the Himachal Vipassana Centre, also above McLeod Ganj (10-day silent courses in the S.N. Goenka tradition, run on donations only). For study rather than retreat, the **Library of Tibetan Works and Archives (LTWA)** runs Buddhist philosophy classes for about ₹400 a month. Yoga is concentrated in **Dharamkot and Bhagsu**, where schools offer drop-in classes and 200-hour teacher trainings from roughly March to November.
 
-The catch: the good courses fill up, often weeks to months in advance, and both main centres close in winter. Below is how each works, what it costs (approx., as of 2026), and how to choose.
+Comparing Dharamshala with other parts of the country? See [meditation retreats in India](/blog/meditation-retreats-in-india). The catch: the good courses fill up, often weeks to months in advance, and both main centres close in winter. Below is how each works, what it costs (approx., as of 2026), and how to choose.
 
 ## Quick comparison
 

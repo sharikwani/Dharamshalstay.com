@@ -757,7 +757,7 @@ Kangra town itself has limited good accommodation, while Dharamshala and McLeod 
     excerpt: "Dalai Lama Temple (Tsuglagkhang) timings: commonly listed as about 5 am to 8 pm daily, but no official hours are published. Entry is free and there are no tickets. Closing time, prayer and debate times, Tibet Museum hours, dress code, photo rules and the kora.",
     content: `**Short answer:** The Dalai Lama Temple (the **Tsuglagkhang complex**) in McLeod Ganj is open every day and is **commonly listed as about 5 am to 8 pm** (a few guides say 6 am to 6 or 7 pm). **Entry is free and there are no tickets.** No official visiting hours are published by the Dalai Lama's office or the temple, and the gates can close at short notice for ceremonies, teachings or security, so aim to arrive by about 5 pm if you want unhurried time inside the halls.
 
-The complex contains the main temple with a large gilded Buddha, the Kalachakra temple, **Namgyal Monastery** and the official residence of the Dalai Lama. Plan on 1 to 2 hours, dress modestly, keep your camera in your bag inside the shrine halls, and walk the **kora** path around the complex while you are there.
+The complex contains the main temple with a large gilded Buddha, the Kalachakra temple, **Namgyal Monastery** and the official residence of the Dalai Lama (see [where the Dalai Lama lives and where he is now](/blog/where-does-the-dalai-lama-live)). Plan on 1 to 2 hours, dress modestly, keep your camera in your bag inside the shrine halls, and walk the **kora** path around the complex while you are there.
 
 ## Dalai Lama Temple quick facts (checked 20 October 2026)
 
@@ -894,7 +894,7 @@ His Holiness the Dalai Lama, now in his nineties, gives fewer public teachings t
 5. **Bring:** a cushion, a cup (butter tea or bread may be served), a sun hat, and a small FM radio with earphones, because translations into English and other languages are often broadcast on FM frequencies announced at the venue.
 6. **Leave behind:** cameras, phones, bags and anything bulky, which are generally not allowed past security.
 
-Private audiences are rarely granted to individual tourists these days, so do not plan a trip around one.
+The Dalai Lama's office says it has stopped scheduling private audiences, so do not plan a trip around one. For the tradition behind the title, read [how the Dalai Lama is chosen](/blog/how-is-the-dalai-lama-chosen).
 
 ## What is the best time to visit the Dalai Lama Temple?
 
@@ -936,7 +936,7 @@ Temple Road and the streets just above it have guesthouses and hotels within a f
     tags: ['dalai lama temple', 'dalai lama temple timings', 'tsuglagkhang', 'mcleod ganj', 'namgyal monastery', 'tibet museum', 'kora', 'dalai lama teachings'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-24',
-    updated_at: '2026-10-24',
+    updated_at: '2026-12-24',
     image: placeImage('tsuglagkhang'),
     image_alt: 'Tsuglagkhang complex, the Dalai Lama Temple on Temple Road in McLeod Ganj',
     read_time: 10,
@@ -984,7 +984,7 @@ Temple Road and the streets just above it have guesthouses and hotels within a f
       },
       {
         question: 'How can I meet the Dalai Lama in McLeod Ganj?',
-        answer: 'The realistic way is to attend a public teaching or event when one is scheduled at the Tsuglagkhang. Check the official schedule at dalailama.com, then register in person a few days before, in the Main Tibetan Temple courtyard from 9 am to 1 pm and 2 pm to 5 pm (as of October 2026), with passport, visa and C-form copies for foreigners or an Aadhaar copy for Indian residents. The registration card costs Rs 10. Private audiences are rarely granted to individual tourists, so do not plan a trip around one.',
+        answer: 'The realistic way is to attend a public teaching or event when one is scheduled at the Tsuglagkhang. Check the official schedule at dalailama.com, then register in person a few days before, in the Main Tibetan Temple courtyard from 9 am to 1 pm and 2 pm to 5 pm (as of October 2026), with passport, visa and C-form copies for foreigners or an Aadhaar copy for Indian residents. The registration card costs Rs 10. His office says it has stopped scheduling private audiences.',
       },
       {
         question: 'What is the Dalai Lama Temple closing time?',

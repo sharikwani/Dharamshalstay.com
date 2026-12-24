@@ -9,7 +9,7 @@ export const blogPostsB: BlogPost[] = [
     excerpt: 'Every practical way to reach Dharamshala and McLeod Ganj from Delhi, Chandigarh, Amritsar, Mumbai and Bangalore, with realistic times, approx. costs and a side-by-side comparison table.',
     content: `**Short answer:** The fastest way to reach Dharamshala is to fly into **Kangra Airport at Gaggal** (airport code DHM), about 13-17 km from Dharamshala town and roughly 20-22 km from McLeod Ganj. The cheapest and most popular way, especially from Delhi, is an **overnight Volvo bus** from Delhi that drops you in Dharamshala or McLeod Ganj in the morning. There is no broad-gauge railway station in Dharamshala itself, so train travellers usually ride to **Pathankot** and finish the last 85-90 km by road.
 
-Which option is best depends on where you start, how much time you have and your budget. Below we break down every route the way a local would explain it, with approx. costs as of 2026, then answer the question most people forget to ask: how do you get from Dharamshala up to McLeod Ganj?
+Which option is best depends on where you start, how much time you have and your budget. Below we break down every route the way a local would explain it, with approx. costs as of 2026, then answer the question most people forget to ask: how do you get from Dharamshala up to McLeod Ganj? Coming from abroad? Sort out your visa first with our [India e-visa guide](/blog/india-e-visa-guide).
 
 ## Quick Comparison: Delhi to Dharamshala
 
