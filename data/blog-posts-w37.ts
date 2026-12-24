@@ -344,19 +344,19 @@ Stay in **lower Dharamshala** (Kotwali Bazaar, the bus stand area or Jawahar Nag
   {
     id: 'blog-manali-winter-carnival-2027',
     slug: 'manali-winter-carnival-2027',
-    title: 'Manali Winter Carnival 2027: Expected Dates, Venue, Events & How to Reach from Dharamshala',
-    excerpt: 'Manali Winter Carnival 2027 dates have not been announced (checked 2 November 2026). The 2025 and 2026 editions both ran from 20 to 24 January, after years of early-January dates. Venues on Mall Road and at Manu Rangshala, the Hadimba temple opening, the Winter Queen and other events, snow and Atal Tunnel caveats, how to get there from Dharamshala, and how to pair it with the Kangra Valley Carnival.',
-    content: `**Short answer:** The **Manali Winter Carnival 2027** dates have **not been announced** as of 2 November 2026. The last two editions both ran for five days from **20 to 24 January** (2025 and 2026, All India Radio), after earlier years that started on **2 January**. So expect **January 2027**, most likely the second half, but do not book around exact dates until the Kullu district administration announces them. The carnival opens with prayers at the **Hadimba Devi temple**, a tableaux parade to **Mall Road**, and stage events at **Manu Rangshala**. Manali is about **230 to 250 km** (7 to 9 hours) from Dharamshala.
+    title: 'Manali Winter Carnival 2027 Dates: 8 to 12 January, Venue, Events & How to Reach',
+    excerpt: 'Manali Winter Carnival 2027 is scheduled for 8 to 12 January 2027, five days, says the Kullu district administration (checked 24 December 2026). Venues on Mall Road and at Manu Rangshala, the Hadimba temple opening, the Winter Queen and other events, snow and Atal Tunnel caveats, how to get there from Dharamshala, and how to pair it with the Kangra Valley Carnival.',
+    content: `**Short answer:** The **Manali Winter Carnival 2027** is scheduled for **8 to 12 January 2027** (Friday to Tuesday, five days), confirmed by the Kullu Deputy Commissioner (Hill Post, 19 December 2026). Expect folk dances, street plays and tableaux on **Mall Road**, and the **Winter Queen**, **Voice of Winter Carnival** and **Manali Got Talent** contests at **Manu Rangshala**. Winter games are planned only if it snows. The day-by-day programme was not published when we checked on 24 December 2026. Manali is about **230 to 250 km** (7 to 9 hours) from Dharamshala.
 
 ![The Beas valley near Manali in late December, with snow on the peaks and pine forest on the slopes](/images/places/manali-snow.jpg)
 
-The Winter Carnival is Manali’s big winter festival: a week of folk dance, parades, music and the Winter Queen contest in the coldest part of the year. If you are spending Christmas and New Year in Dharamshala, it can be the second half of a winter trip. This guide gives what we could confirm on 2 November 2026 and will be updated when the 2027 dates come out.
+The Winter Carnival is Manali’s big winter festival: a week of folk dance, parades, music and the Winter Queen contest in the coldest part of the year. If you are spending Christmas and New Year in Dharamshala, it can be the second half of a winter trip. This guide gives what we could confirm on 24 December 2026.
 
 ## Manali Winter Carnival 2027: quick facts
 
 | Question | Answer | Source / status |
 |---|---|---|
-| 2027 dates | Not announced (2 Nov 2026) | Our check of news and official sources |
+| 2027 dates | **8 to 12 January 2027**, five days | Kullu Deputy Commissioner, via Hill Post, 19 Dec 2026; Manali MLA, via Amar Ujala, 24 Dec 2026 |
 | 2026 dates | 20 to 24 January 2026, five days | All India Radio, 20 Jan 2026; ETV Bharat, 14 Jan 2026 |
 | 2025 dates | 20 to 24 January 2025, moved from 2 January | All India Radio, 20 Jan 2025 |
 | 2024 dates | Five days from 2 January 2024 (the 12th national-level carnival) | The Tribune, 2 Jan 2024 |
@@ -368,17 +368,20 @@ The Winter Carnival is Manali’s big winter festival: a week of folk dance, par
 
 ## When is the Manali Winter Carnival 2027?
 
-**Not announced yet.** We found no official notice or news report giving 2027 dates when we checked on 2 November 2026. Here is the pattern so far:
+**From Friday 8 to Tuesday 12 January 2027.** Kullu Deputy Commissioner Amit Kumar Sharma confirmed the dates at a review meeting (Hill Post, 19 December 2026), and Manali MLA Bhuvneshwar Gaur gave the same dates (Amar Ujala, 24 December 2026). Here is how they compare with past years:
 
 | Edition | Dates | Notes | Source |
 |---|---|---|---|
 | 2024 | From 2 January, five days | Called the 12th national-level Winter Carnival | The Tribune, 2 Jan 2024 |
 | 2025 | 20 to 24 January | Moved from 2 January by the carnival committee | All India Radio, 20 Jan 2025 |
 | 2026 | 20 to 24 January | Opened by Chief Minister Sukhvinder Singh Sukhu | All India Radio, 20 Jan 2026 |
+| **2027** | **8 to 12 January** | Earlier than the last two years | Hill Post, 19 Dec 2026 |
 
-**Our reading:** two years in a row at 20 to 24 January suggests a late-January slot again, but that is not confirmed. Dates are usually reported in Himachal news a few weeks before. Check The Tribune (Himachal) or the Kullu district administration in December, and we will update this page.
+**Before you book:** the carnival has moved before (in 2025 it went from 2 to 20 January), so choose a room you can cancel.
 
 ## What happens at the Manali Winter Carnival?
+
+**Announced for 2027:** a National Cultural Competition with teams from across the country, Himachali folk dances, street plays and tableaux on Mall Road, and the Winter Queen, Voice of Winter Carnival and Manali Got Talent contests at Manu Rangshala (Hill Post). Winter games will be added if there is snow (Amar Ujala).
 
 Based on the 2025 and 2026 programmes reported by All India Radio, ETV Bharat and IANS:
 
@@ -393,7 +396,7 @@ Based on the 2025 and 2026 programmes reported by All India Radio, ETV Bharat an
 | Sports | Tug-of-war and other games; winter sports only if there is snow |
 | Stalls | Self-help group food and woollens on Mall Road, Rambagh and the taxi union area |
 
-**What changed in 2026:** ETV Bharat reported **no Star Night** and **no performers from outside Himachal** in 2026, because of damage from the 2025 monsoon. Whether star nights return in 2027 is not known.
+**What changed in 2026:** ETV Bharat reported **no Star Night** and **no performers from outside Himachal** in 2026, because of damage from the 2025 monsoon. For 2027, teams from other states were invited to the cultural competition; whether star nights return is not known.
 
 **History:** Discover Kullu Manali, a local tourism site, says the carnival was first held in **1977** to promote winter games and local culture. We have not seen this in an official source.
 
@@ -429,16 +432,14 @@ The usual road route is **Dharamshala, Palampur, Baijnath, Mandi, Kullu, Manali*
 
 ![The wooden Hadimba Devi temple with tiered roofs among deodar trees in Dhungri, Manali](/images/places/hadimba-temple.jpg)
 
-**Yes, and the dates fit well.** The [Kangra Valley Carnival 2026](/blog/kangra-valley-carnival-2026) has been announced for **24 to 31 December 2026 in Dharamshala** (Kangra Deputy Commissioner, reported by UNI on 30 September 2026). If the Manali carnival keeps its late-January slot, a sample plan:
+**Yes, and in 2027 they are only a week apart.** The [Kangra Valley Carnival 2026](/blog/kangra-valley-carnival-2026) has been announced for **24 to 31 December 2026 in Dharamshala** (Kangra Deputy Commissioner, reported by UNI on 30 September 2026). With the Manali carnival on 8 to 12 January 2027, a sample plan:
 
 | Dates | Where | What |
 |---|---|---|
 | 24 to 31 Dec 2026 | Dharamshala and McLeod Ganj | Kangra Valley Carnival evenings; see [Christmas and New Year in Dharamshala](/blog/dharamshala-christmas-new-year) |
-| Early January | Dharamshala area | Quieter days after New Year; short walks or a [trek](/treks) if the weather allows |
-| Day before the carnival | Dharamshala to Manali | Road trip via Palampur and Mandi |
-| Carnival week | Manali | Opening parade, Mahanati, Mall Road stalls; Solang if roads are open |
-
-If the Manali dates turn out to be in early January instead, the two carnivals run almost back to back: leave Dharamshala on 1 January.
+| 1 to 6 January | Dharamshala area | Quieter days after New Year; short walks or a [trek](/treks) if the weather allows |
+| 7 January | Dharamshala to Manali | Road trip via Palampur and Mandi |
+| 8 to 12 January | Manali | Tableaux, Mahanati, Mall Road stalls; Solang if roads are open |
 
 ## Where should I stay for the Manali Winter Carnival?
 
@@ -446,14 +447,16 @@ Stay **on or near Mall Road** to walk to the parade, Manu Rangshala and the stal
 
 We list checked hotels in **Dharamshala and McLeod Ganj**, not in Manali. For the Dharamshala leg, browse our [hotels in Dharamshala and McLeod Ganj](/hotels). For Manali itself, see our [Manali travel guide](/blog/manali-travel-guide) and [places to visit in Manali](/blog/places-to-visit-in-manali).
 
-## What is confirmed and what is not (2 November 2026)
+## What is confirmed and what is not (24 December 2026)
 
 | Detail | Status |
 |---|---|
-| 2027 dates | Not announced |
+| 2027 dates, 8 to 12 January | Announced by the Kullu Deputy Commissioner (Hill Post, 19 Dec 2026) |
+| Day-by-day programme for 2027 | Not published yet |
 | 2025 and 2026 held 20 to 24 January | Confirmed (All India Radio) |
 | Opening at Hadimba temple, parade to Mall Road, competitions at Manu Rangshala | Confirmed for 2025 and 2026 (All India Radio, Amar Ujala) |
-| Star nights and outside performers in 2027 | Not known (none in 2026) |
+| Outside teams in 2027 | Invited to the National Cultural Competition (Hill Post) |
+| Star nights in 2027 | Not known (none in 2026) |
 | Entry fee | None reported; not confirmed |
 | First held in 1977 | Local tourism site only; not confirmed officially |
 | Direct Volvo from Dharamshala to Manali | Not confirmed |
@@ -462,15 +465,17 @@ We list checked hotels in **Dharamshala and McLeod Ganj**, not in Manali. For th
     tags: ['manali winter carnival', 'manali winter carnival 2027', 'manali winter carnival dates', 'manali in january', 'winter queen manali', 'manu rangshala', 'hadimba temple', 'dharamshala to manali', 'himachal winter festivals', 'kangra valley carnival'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-11-02',
-    updated_at: '2026-11-02',
+    updated_at: '2026-12-24',
     image: placeImage('manali-snow'),
     image_alt: 'The Beas valley near Manali in winter, with snow on the surrounding peaks and pine forest on the slopes',
     read_time: 7,
     featured: false,
-    meta_title: 'Manali Winter Carnival 2027: Dates, Events, How to Reach',
-    meta_description: 'Manali Winter Carnival 2027 dates are not announced yet; 2026 ran 20-24 January. Venue, events, snow caveats and how to reach from Dharamshala.',
+    meta_title: 'Manali Winter Carnival 2027 Dates: 8 to 12 January, Events',
+    meta_description: 'Manali Winter Carnival 2027 runs 8 to 12 January. Events on Mall Road and at Manu Rangshala, Winter Queen, snow chances and how to reach.',
     related_slugs: ['manali-in-december-january', 'dharamshala-to-manali', 'rohtang-pass-atal-tunnel-status', 'kangra-valley-carnival-2026', 'solang-valley-guide', 'manali-travel-guide'],
     sources: [
+      { title: 'Manali 5 Day Winter Carnival From January 8, 2027 (Hill Post, 19 December 2026)', url: 'https://hillpost.in/2026/12/manali-5-day-winter-carnival-from-january-8-2027/170536/' },
+      { title: 'Winter games during the Winter Carnival if it snows, says MLA Gaur (Amar Ujala, Hindi, 24 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kullu/winter-games-will-be-held-during-the-winter-carnival-if-it-snows-gaur-kullu-news-c-89-1-klu1002-195411-2026-12-24' },
       { title: 'National-level Winter Carnival begins in Manali, runs to 24 January 2026 (All India Radio News, Hindi, 20 January 2026)', url: 'https://newsonair.gov.in/hi/%e0%a4%b9%e0%a4%bf%e0%a4%ae%e0%a4%be%e0%a4%9a%e0%a4%b2-%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%a6%e0%a5%87%e0%a4%b6-%e0%a4%95%e0%a5%87-%e0%a4%ae%e0%a4%a8%e0%a4%be%e0%a4%b2%e0%a5%80-%e0%a4%ae%e0%a5%87/' },
       { title: 'Manali Winter Carnival begins today, 20 to 24 January 2025, moved from 2 January (All India Radio News, Hindi, 20 January 2025)', url: 'https://newsonair.gov.in/hi/%e0%a4%86%e0%a4%9c-%e0%a4%b8%e0%a5%87-%e0%a4%86%e0%a4%97%e0%a4%be%e0%a4%9c-%e0%a4%b9%e0%a5%8b%e0%a4%97%e0%a4%be-%e0%a4%ae%e0%a4%a8%e0%a4%be%e0%a4%b2%e0%a5%80-%e0%a4%b5%e0%a4%bf%e0%a4%82%e0%a4%9f/' },
       { title: 'No Star Night and performers from other states at Manali Winter Carnival this time (ETV Bharat, 14 January 2026)', url: 'https://www.etvbharat.com/en/state/no-star-night-and-performers-from-other-states-at-manali-winter-carnival-this-time-enn26011404418' },
@@ -483,7 +488,7 @@ We list checked hotels in **Dharamshala and McLeod Ganj**, not in Manali. For th
     faqs: [
       {
         question: 'When is the Manali Winter Carnival 2027?',
-        answer: 'The 2027 dates had not been announced as of 2 November 2026. The 2025 and 2026 editions both ran for five days from 20 to 24 January, after earlier years that began on 2 January, so expect January 2027, probably the second half. Wait for the Kullu district announcement before booking around exact dates.',
+        answer: 'The Manali Winter Carnival 2027 is scheduled for 8 to 12 January 2027, Friday to Tuesday. The Kullu Deputy Commissioner confirmed the dates at a review meeting reported on 19 December 2026. The 2025 and 2026 editions both ran from 20 to 24 January, so the 2027 carnival is earlier.',
       },
       {
         question: 'Where is the Manali Winter Carnival held?',
@@ -507,7 +512,7 @@ We list checked hotels in **Dharamshala and McLeod Ganj**, not in Manali. For th
       },
       {
         question: 'Can I see the Kangra Valley Carnival and the Manali Winter Carnival on one trip?',
-        answer: 'Yes. The Kangra Valley Carnival in Dharamshala has been announced for 24 to 31 December 2026. If the Manali carnival keeps its late-January slot, spend New Year in Dharamshala and drive to Manali the day before it starts; if Manali returns to early January, leave Dharamshala on 1 January.',
+        answer: 'Yes. The Kangra Valley Carnival in Dharamshala has been announced for 24 to 31 December 2026. The Manali Winter Carnival follows from 8 to 12 January 2027, so you can spend New Year in Dharamshala and drive to Manali on 7 January.',
       },
     ],
   },

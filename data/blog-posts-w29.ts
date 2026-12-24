@@ -23,7 +23,7 @@ This guide is for travellers planning a winter trip to Manali in December 2026 o
 | Solang Nala | About 14 km north-west of Manali, on the road to Rohtang | Wikipedia |
 | Atal Tunnel | 9.02 km long; south portal about 25 km north of Manali; opened 3 October 2020 | Wikipedia; news reports |
 | Rohtang Pass | Closed beyond the Gulaba barrier in winter; reopens in May | Kullu ADM order (Tribune, 2 Dec 2024); Tribune, May 2026 |
-| Manali Winter Carnival | 2026 edition: five days from 20 January. **2027 dates not announced** (2 Nov 2026) | ETV Bharat, 14 Jan 2026 |
+| Manali Winter Carnival | 2026 edition: five days from 20 January. **2027 edition: 8 to 12 January** | ETV Bharat, 14 Jan 2026; Hill Post, 19 Dec 2026 |
 | Dharamshala to Manali | About 230 to 250 km, 7 to 9 hours by road | [Our route guide](/blog/dharamshala-to-manali) |
 | Nearest airport | Kullu-Manali Airport at Bhuntar, about 52 km from Manali | Wikipedia |
 
@@ -96,9 +96,9 @@ When there is snow, Solang Nala is the centre of winter fun near Manali. On the 
 
 ## When is the Manali Winter Carnival 2027?
 
-**Not announced yet** (checked 2 November 2026). The carnival is held in January; see our full [Manali Winter Carnival 2027 guide](/blog/manali-winter-carnival-2027) for past dates, events and how to get there. In **2026** it ran for **five days from Tuesday 20 January**, opened by Chief Minister Sukhvinder Singh Sukhu, with a parade of nearly 300 tableaux (Himachal Headlines, 20 January 2026). ETV Bharat reported that the 2026 edition had no Star Night and no performers from outside Himachal, after the monsoon damage of 2025.
+**8 to 12 January 2027**, as confirmed by the Kullu Deputy Commissioner (Hill Post, 19 December 2026). See our full [Manali Winter Carnival 2027 guide](/blog/manali-winter-carnival-2027) for events and how to get there. In **2026** it ran for **five days from Tuesday 20 January**, opened by Chief Minister Sukhvinder Singh Sukhu, with a parade of nearly 300 tableaux (Himachal Headlines, 20 January 2026). ETV Bharat reported that the 2026 edition had no Star Night and no performers from outside Himachal, after the monsoon damage of 2025.
 
-The programme in 2026 included the opening parade from the Hidimba Devi temple area, a Mahanati (mass folk dance) on Mall Road, the Winter Queen contest and Voice of the Carnival (ETV Bharat, 14 January 2026). We will add the 2027 dates when they are announced. A site at manaliwintercarnival.co.in that appears in search results did **not** show carnival information when we checked, so do not rely on it.
+The programme in 2026 included the opening parade from the Hidimba Devi temple area, a Mahanati (mass folk dance) on Mall Road, the Winter Queen contest and Voice of the Carnival (ETV Bharat, 14 January 2026). A site at manaliwintercarnival.co.in that appears in search results did **not** show carnival information when we checked, so do not rely on it.
 
 ## How busy is Manali at Christmas and New Year?
 
@@ -160,7 +160,7 @@ On the Dharamshala leg of your trip, browse our checked [hotels in Dharamshala a
 | Rohtang reopening in May | Confirmed pattern (Tribune, May 2026) |
 | Snow at the Atal Tunnel north portal and Sissu, October 2026 | Reported with IANS photos, 15 and 25 Oct 2026 |
 | Winter road rules for 2026-27 (4x4, chains, timings) | **Not yet issued**; past orders above show what to expect |
-| Manali Winter Carnival 2027 dates | **Not announced** |
+| Manali Winter Carnival 2027 dates | 8 to 12 January 2027 (Kullu Deputy Commissioner, via Hill Post, 19 Dec 2026) |
 | Sissu tourism closure in early 2027 | **Not announced** |
 | Solang ropeway winter fares and timings | Not verified |`,
     category: 'Seasons',
@@ -215,7 +215,7 @@ On the Dharamshala leg of your trip, browse our checked [hotels in Dharamshala a
       },
       {
         question: 'When is the Manali Winter Carnival 2027?',
-        answer: 'The 2027 dates had not been announced when we checked on 26 October 2026. The carnival is held in January; the 2026 edition ran for five days from 20 January 2026 and was opened by Chief Minister Sukhvinder Singh Sukhu.',
+        answer: 'From 8 to 12 January 2027, as confirmed by the Kullu Deputy Commissioner in December 2026. The 2026 edition ran for five days from 20 January 2026 and was opened by Chief Minister Sukhvinder Singh Sukhu.',
       },
       {
         question: 'How do I get from Dharamshala to Manali in winter?',
@@ -230,9 +230,9 @@ On the Dharamshala leg of your trip, browse our checked [hotels in Dharamshala a
   {
     id: 'blog-rohtang-pass-atal-tunnel-status',
     slug: 'rohtang-pass-atal-tunnel-status',
-    title: 'Rohtang Pass & Atal Tunnel Status Today (December 2026): Closed, 4x4 Only',
-    excerpt: 'Is Rohtang Pass or the Atal Tunnel open today? Dated status for 16 December 2026: Rohtang closed to vehicles since 4 December after heavy snow, ordinary cars stopped at Solang Nala, Atal Tunnel and Sissu by 4x4 only. Plus the Rohtang permit rules, winter rules for the tunnel, how to check live and what to do near Manali instead.',
-    content: `**Short answer:** As of **16 December 2026**, **Rohtang Pass is closed to vehicles**: the Manali SDM confirmed the closure on **4 December** after about 2 ft of snow at the pass (PTI). The **Atal Tunnel** is open only in part: ordinary cars and taxis may go **up to Solang Nala** (about 14 km from Manali), and only **4x4 vehicles** carry tourists on to the tunnel and **Sissu** (Amar Ujala, 16 Dec). Officials still advise against the trip because of **black ice**, so go early, in a 4x4, and check on the morning.
+    title: 'Rohtang Pass & Atal Tunnel Status Today: Open or Closed? (24 December 2026)',
+    excerpt: 'Is Rohtang Pass or the Atal Tunnel open today? Dated status for 24 December 2026: Rohtang closed to vehicles since 4 December after heavy snow, Atal Tunnel access changing day by day, and more snow forecast for 25 to 28 December. Plus the Rohtang permit rules, winter rules for the tunnel, how to check live and what to do near Manali instead.',
+    content: `**Short answer:** As of **24 December 2026**, **Rohtang Pass is closed to vehicles**: the Manali SDM confirmed the closure on **4 December** (PTI) and we found no report of it reopening. **Atal Tunnel access changes day by day.** It opened to all vehicles with snow chains on **20 December**, but after fresh snow on **21 December** ordinary cars were again stopped at **Solang Nala** (about 14 km from Manali) and only 4x4s went on (Amar Ujala). Tourists were at the tunnel on 24 December, but the report does not say which vehicles were allowed. **Heavy snow is forecast for 25 to 28 December**, so check on the morning you travel.
 
 ![The upper Kullu valley of the Beas near Palchan, on the Manali road towards Solang, the Atal Tunnel and Rohtang](/images/places/kullu-valley.jpg)
 
@@ -242,8 +242,8 @@ We update this page when the status changes. Every line in the status log below 
 
 | Question | Answer | Source / status |
 |---|---|---|
-| Rohtang Pass on 16 December 2026 | **Closed to vehicles** since at least 4 December 2026 (heavy snow); no reopening reported | PTI via Outlook, 5 Dec; Amar Ujala, 16 Dec 2026 |
-| Atal Tunnel on 16 December 2026 | Ordinary vehicles up to Solang Nala only; tourists reach the tunnel and Sissu in 4x4s | Amar Ujala, 16 Dec 2026 |
+| Rohtang Pass on 24 December 2026 | **Closed to vehicles** since at least 4 December 2026 (heavy snow); no reopening reported | PTI via Outlook, 5 Dec; DD India, 24 Dec 2026 |
+| Atal Tunnel, latest dated rule (21 December 2026) | Ordinary vehicles stopped at Solang Nala, 4x4s only beyond; the rule for 22 to 24 December is not confirmed | Amar Ujala, 21 and 24 Dec 2026 |
 | Altitude of Rohtang Pass | About 3,980 m (13,058 ft) | Wikipedia; HimTimes, May 2026 |
 | Distance from Manali | About 50 km (The Tribune calls it the 50-km Manali-Rohtang route) | The Tribune, 17 May 2026 |
 | Permit needed? | Yes, for vehicles going beyond the Gulaba barrier. Online only | rohtangpermits.hp.gov.in |
@@ -257,14 +257,15 @@ We update this page when the status changes. Every line in the status log below 
 
 ## Is Rohtang Pass or the Atal Tunnel open today?
 
-**On 16 December 2026: Rohtang is closed; the Atal Tunnel side is open to 4x4s only.** What the reports say:
+**On 24 December 2026: Rohtang is closed; the Atal Tunnel is being opened and restricted day by day.** What the reports say:
 
-- **Rohtang Pass: closed to vehicles.** Manali SDM Gunjit Singh Chimma said on **4 December 2026** that "Rohtang Pass is closed to vehicles", after about 2 ft of snow at Rohtang, 1.5 ft at Gramphu and 1 ft around the Atal Tunnel (PTI, 5 Dec). Lahaul-Spiti Police also listed Gramphu-Rohtang, Gramphu-Losar (Kunzum), Darcha-Sarchu-Leh and Darcha-Shinkula as closed. We found no report of Rohtang reopening since, and none is expected before May.
-- **Atal Tunnel: 4x4 only beyond Solang Nala.** On **10 December** Kullu Deputy Commissioner Amit Kumar Sharma said no tourist vehicle may go beyond Solang Nala, with 4x4s allowed only in emergencies (ETV Bharat). By **16 December** the snow had stopped: ordinary vehicles were still stopped at **Solang Nala**, while hundreds of 4x4s took tourists to the Atal Tunnel, Rohtang road and Sissu each day (Amar Ujala).
-- **Still risky:** 84 roads in Kullu and Lahaul-Spiti were still blocked on 16 December, buses on NH-3 had not resumed, and black ice remained. Kullu Additional DC Surjeet Rathore asked tourists to avoid the Atal Tunnel and Jalori Pass or check conditions first.
+- **Rohtang Pass: closed to vehicles.** Manali SDM Gunjit Singh Chimma said on **4 December 2026** that "Rohtang Pass is closed to vehicles", after about 2 ft of snow at Rohtang, 1.5 ft at Gramphu and 1 ft around the Atal Tunnel (PTI, 5 Dec). Lahaul-Spiti Police also listed Gramphu-Rohtang, Gramphu-Losar (Kunzum), Darcha-Sarchu-Leh and Darcha-Shinkula as closed; Darcha-Shinku La has since reopened with conditions, for vehicles with snow chains from 10 am to 12 noon on 24 December (Amar Ujala). We found no report of Rohtang reopening since, and none is expected before May.
+- **Atal Tunnel: open on 20 December, restricted again on 21 December.** After about 15 days of limits, all vehicles were allowed on **20 December** with snow chains compulsory for ordinary cars (Amar Ujala). On **21 December**, after more snow, ordinary vehicles were stopped at Solang Nala and traffic for Gulaba at the Kothi barrier; the Manali SDM said this would be reviewed when the weather allows. On **24 December** tourists were in the snow at the tunnel, Solang Nala and Gulaba, with over 40,000 visitors reaching Manali on 23 and 24 December (Amar Ujala).
+- **Earlier in December:** on **10 December** Kullu Deputy Commissioner Amit Kumar Sharma said no tourist vehicle may go beyond Solang Nala, with 4x4s allowed only in emergencies (ETV Bharat). By **16 December** the snow had stopped: ordinary vehicles were still stopped at **Solang Nala**, while hundreds of 4x4s took tourists to the Atal Tunnel, Rohtang road and Sissu each day (Amar Ujala).
+- **More snow coming:** snow is forecast for **25 to 28 December**, heaviest on 26 and 27, with an orange alert for Lahaul-Spiti and Chamba and heavy snow likely in higher Kullu (The Tribune, 23 Dec). On 24 December 21 roads were closed across Himachal, six of them in Kullu and three in Lahaul-Spiti (DD India). Expect new limits at short notice.
 - **What happened on 4-5 December:** heavy snow and black ice trapped more than 400 vehicles over about 5 km between the tunnel and Solang Nala, worst near Dhundhi. Kullu Police guided more than 200 out overnight (PTI; ETV Bharat). Do not drive this road after dark in winter.
 
-**Not confirmed:** we found no formal Rohtang closure order for 2026-27 with a date and order number, and no fixed daily timings for the tunnel. The official permit portal was not reachable when we checked on 16 December. Restrictions change after every snowfall, so ask your Manali hotel or driver on the morning.
+**Not confirmed:** we found no formal Rohtang closure order for 2026-27 with a date and order number, and no fixed daily timings for the tunnel. We also found no report of the vehicle rule for the tunnel on 22, 23 or 24 December, and nothing dated after 20 December on access to Sissu. Restrictions change after every snowfall, so ask your Manali hotel or driver on the morning.
 
 ## Rohtang and Atal Tunnel status log
 
@@ -272,6 +273,9 @@ Newest first. "Tourist vehicles" means vehicles with a valid permit beyond Gulab
 
 | Date | What happened | Source |
 |---|---|---|
+| 24 Dec 2026 | Tourists at the Atal Tunnel, Solang Nala and Gulaba; over 40,000 visitors in Manali in two days; vehicle rule not stated; 21 roads closed statewide; snow forecast 25-28 Dec | Amar Ujala; DD India, 24 Dec 2026 |
+| 21 Dec 2026 | Fresh snow; ordinary vehicles stopped at Solang Nala, 4x4s only beyond; Gulaba traffic stopped at Kothi | Amar Ujala, 21 Dec 2026 |
+| 20 Dec 2026 | Atal Tunnel opened to all vehicles after about 15 days, snow chains compulsory for ordinary cars; drivers fined ₹2,500 each for stunts near the north portal | Amar Ujala, 20 Dec 2026 |
 | 16 Dec 2026 | Snow stopped; ordinary vehicles allowed only to Solang Nala; tourists going to the Atal Tunnel, Rohtang road and Sissu in 4x4s; 84 roads in Kullu and Lahaul-Spiti still blocked; ADC Kullu asks tourists to avoid the Atal Tunnel and Jalori | Amar Ujala, 16 Dec 2026 |
 | 15 Dec 2026 | Snow covers the Atal Tunnel north portal | IANS photos |
 | 10 Dec 2026 | Kullu DC Amit Kumar Sharma: no tourist vehicle beyond Solang Nala, 4x4s only in emergencies; movement restricted beyond Gulaba; orange alert for 11 Dec | ETV Bharat, 10 Dec 2026 |
@@ -322,6 +326,8 @@ We found **no official fixed opening hours** for tourists at the Atal Tunnel. It
 
 | Rule | When and who | Source |
 |---|---|---|
+| Ordinary vehicles stopped at Solang Nala; 4x4s only beyond | 21 December 2026, after fresh snow | Amar Ujala, 21 Dec 2026 |
+| All vehicles allowed; snow chains compulsory for ordinary cars | 20 December 2026 | Amar Ujala, 20 Dec 2026 |
 | Ordinary vehicles only up to Solang Nala; 4x4s beyond to the tunnel and Sissu | 16 December 2026 | Amar Ujala, 16 Dec 2026 |
 | No tourist vehicle beyond Solang Nala; 4x4s only in emergencies | Kullu DC, 10 December 2026 | ETV Bharat, 10 Dec 2026 |
 | Only 4x4s beyond Marhi after the snow jam | 5 December 2026; Kullu Police | PTI via Outlook, 5 Dec 2026 |
@@ -367,7 +373,7 @@ We found **no official fixed opening hours** for tourists at the Atal Tunnel. It
 
 **Need transport or a room?** [Book a taxi from Dharamshala or McLeod Ganj to Manali](/taxi/dharamshala-to-manali-taxi), see our [treks](/treks) around Dharamshala, or stay a night in our checked [hotels in Dharamshala and McLeod Ganj](/hotels) before the drive.
 
-## What is confirmed and what is not (16 December 2026)
+## What is confirmed and what is not (24 December 2026)
 
 | Detail | Status |
 |---|---|
@@ -375,22 +381,29 @@ We found **no official fixed opening hours** for tourists at the Atal Tunnel. It
 | Tuesday closure | Reported by The Tribune (May 2026); not shown on the portal (26 Oct 2026) |
 | 2026 reopening in stages (Marhi 4 May, Rahni Nala 17 May) | Confirmed by The Tribune |
 | Exact date the full pass reopened in 2026 | Not found in an official notice |
-| Rohtang closed for winter 2026-27 | **Confirmed closed to vehicles** from 4 Dec 2026 (Manali SDM, via PTI) and still closed on 16 Dec; a formal dated closure order was not found |
-| Winter rules for the Atal Tunnel 2026-27 | Kullu DC on 10 Dec: no tourist vehicles beyond Solang Nala except 4x4s in emergencies; on 16 Dec ordinary vehicles to Solang Nala, 4x4s beyond. No fixed timings published |
+| Rohtang closed for winter 2026-27 | **Confirmed closed to vehicles** from 4 Dec 2026 (Manali SDM, via PTI) with no reopening reported by 24 Dec; a formal dated closure order was not found |
+| Winter rules for the Atal Tunnel 2026-27 | Kullu DC on 10 Dec: no tourist vehicles beyond Solang Nala except 4x4s in emergencies; all vehicles with snow chains on 20 Dec; 4x4s only beyond Solang Nala again on 21 Dec. No fixed timings published |
 | Snow at the Atal Tunnel north portal, October 2026 | Reported with IANS photos, 15 and 25 Oct |`,
     category: 'Transport',
     tags: ['rohtang pass', 'rohtang pass status', 'rohtang open or closed', 'rohtang permit', 'atal tunnel', 'atal tunnel status', 'sissu', 'manali', 'gulaba', 'lahaul', 'road status'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-26',
-    updated_at: '2026-12-16',
+    updated_at: '2026-12-24',
     image: placeImage('atal-tunnel'),
     image_alt: 'Portal building of the Atal Tunnel, Rohtang, with the approach road curving past',
     read_time: 8,
     featured: false,
-    meta_title: 'Atal Tunnel & Rohtang Status Today: 4x4 Only (Dec 2026)',
-    meta_description: 'Rohtang Pass is closed to vehicles since 4 Dec 2026. Atal Tunnel and Sissu: 4x4 only, ordinary cars stop at Solang Nala (16 Dec). How to check live.',
+    meta_title: 'Rohtang Pass & Atal Tunnel: Open Today? (24 Dec 2026)',
+    meta_description: 'Rohtang Pass is closed (24 Dec 2026). Atal Tunnel rules change daily: snow chains or 4x4 needed, and heavy snow is forecast 25-28 Dec. Status log.',
     related_slugs: ['manali-in-december-january', 'dharamshala-to-manali', 'himachal-itinerary-delhi-dharamshala-manali', 'bir-travel-guide', 'solang-valley-guide', 'manali-travel-guide'],
     sources: [
+      { title: 'Over 40,000 visitors reach Manali in two days for Christmas (Amar Ujala, 24 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kullu/manali-abuzz-with-tourists-over-40-000-visitors-arrive-in-two-days-for-christmas-watch-video-2026-12-24' },
+      { title: 'Alert for heavy snowfall in Himachal from 25 December (DD India / PTI, 24 December 2026)', url: 'https://ddindia.co.in/2026/12/alert-issued-for-heavy-snowfall-in-himachal-from-dec-25-state-govt-releases-advisory' },
+      { title: 'Darcha-Shinku La route reopens with conditions (Amar Ujala, 24 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kullu/movement-restored-on-darcha-shinku-la-route-subject-to-conditions-kullu-news-c-89-1-klu1015-195403-2026-12-24' },
+      { title: 'White Christmas likely in Himachal as IMD forecasts heavy snowfall (The Tribune, 23 December 2026)', url: 'https://www.tribuneindia.com/news/himachal/white-christmas-likely-in-himachal-as-imd-forecasts-heavy-snowfall' },
+      { title: 'Regular vehicles stopped again on the Atal Tunnel road after snow (Amar Ujala, 21 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kullu/manali-snowfall-blocks-the-way-movement-of-regular-vehicles-through-atal-tunnel-halted-2026-12-21' },
+      { title: 'Atal Tunnel to reopen for all vehicles, snow chains mandatory (Amar Ujala, 20 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kullu/atal-tunnel-to-reopen-for-all-vehicles-in-15-days-use-of-snow-chains-made-mandatory-kullu-news-c-89-1-ssml1014-195081-2026-12-20' },
+      { title: 'Fines for stunt driving near the Atal Tunnel (Amar Ujala, 20 December 2026)', url: 'https://www.amarujala.com/himachal-pradesh/kullu/atal-tunnel-stunt-driving-fine-and-traffic-update-2026-12-20' },
       { title: 'Manali: 4x4s take tourists to Atal Tunnel and Sissu, ordinary vehicles only to Solang Nala (Amar Ujala, 16 December 2026)', url: 'https://www.amarujala.com/shimla/manali-snowfall-tourists-rush-atal-tunnel-sissu-winter-tourism-2026-12-16' },
       { title: 'Himachal Pradesh and Uttarakhand battle rain and snow: Kullu DC bars tourist vehicles beyond Solang Nala (ETV Bharat, 10 December 2026)', url: 'https://www.etvbharat.com/en/bharat/himachal-pradesh-and-uttarakhand-battle-rain-and-snow-enn26121004425' },
       { title: 'Over 200 vehicles stranded near Atal Tunnel guided out after heavy snow, several roads shut (Outlook / PTI, 5 December 2026)', url: 'https://www.outlookindia.com/national/over-200-vehicles-stranded-near-atal-tunnel-guided-out-after-heavy-snow-several-roads-shut' },
@@ -423,7 +436,7 @@ We found **no official fixed opening hours** for tourists at the Atal Tunnel. It
     faqs: [
       {
         question: 'Is Rohtang Pass open or closed now?',
-        answer: 'Closed. Rohtang Pass has been closed to vehicles since at least 4 December 2026, when the Manali SDM confirmed the closure after about 2 ft of snow, and it was still closed on 16 December 2026. In most years it stays shut until May, when the Border Roads Organisation clears the snow.',
+        answer: 'Closed. Rohtang Pass has been closed to vehicles since at least 4 December 2026, when the Manali SDM confirmed the closure after about 2 ft of snow, and we found no report of it reopening by 24 December 2026. In most years it stays shut until May, when the Border Roads Organisation clears the snow.',
       },
       {
         question: 'How do I get a Rohtang Pass permit?',
@@ -439,7 +452,7 @@ We found **no official fixed opening hours** for tourists at the Atal Tunnel. It
       },
       {
         question: 'Is the Atal Tunnel open now in December 2026?',
-        answer: 'Partly. On 16 December 2026 ordinary cars and taxis were allowed only up to Solang Nala, about 14 km from Manali, and tourists reached the Atal Tunnel and Sissu in 4x4 vehicles. On 10 December the Kullu Deputy Commissioner had barred tourist vehicles beyond Solang Nala except 4x4s in emergencies. Rules change after each snowfall, so check on the morning.',
+        answer: 'It changes day by day. On 20 December 2026 all vehicles were allowed, with snow chains compulsory for ordinary cars. On 21 December, after fresh snow, ordinary cars were stopped at Solang Nala and only 4x4s went on. Tourists were at the tunnel on 24 December, but the vehicle rule that day was not reported. Heavy snow is forecast for 25 to 28 December, so check on the morning.',
       },
       {
         question: 'Is the Atal Tunnel open in winter?',
