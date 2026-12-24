@@ -51,9 +51,9 @@ export const EVENTS: DharamshalaEvent[] = [
   {
     id: 'kangra-valley-carnival-2026', name: 'Kangra Valley Carnival 2026', start: '2026-12-24', end: '2026-12-31', status: 'confirmed',
     venue: 'Dharamshala: ticketed music festival at the Sports Stadium (24-25 Dec); main carnival reported at the Police Ground', where: 'Lower Dharamshala, near Kotwali Bazaar; about 9 km and 30 minutes by taxi from McLeod Ganj',
-    summary: 'A week of music, food and culture across Dharamshala over Christmas and New Year, run by the Kangra district administration. Tickets for the 24-25 December music festival are on sale on District from Rs 1,499.',
+    summary: 'A week of music, food and culture across Dharamshala over Christmas and New Year, run by the Kangra district administration. {{until 2026-12-25}}Tickets for the 24-25 December music festival are on sale on District from Rs 1,499.{{then}}The ticketed concerts of 24-25 December are over; the evenings from 26 December are reported to be free to enter.{{end}}',
     pack: { title: 'Christmas and New Year week', nights: '3-7 nights', includes: ['Hotel in McLeod Ganj, Dharamkot or Dharamshala town', 'Airport or bus stand pickup and drop', 'Taxi to and from the concert (no parking at the venue)', 'Optional Triund trek or paragliding'] },
-    note: 'Concert tickets on District, checked 23 Dec 2026: general access Rs 1,499 on 25 Dec{{until 2026-12-24}}; the Rs 1,499 tier for 24 Dec is sold out and general access is now Rs 2,499{{then}}{{end}}. Six singers are named, including Jasmine Sandlas and Harrdy Sandhu; see our carnival guide for the line-up. Hotels fill early for 24-31 December, so ask soon.',
+    note: '{{until 2026-12-24}}Concert tickets on District, checked 23 Dec 2026: general access Rs 1,499 on 25 Dec; the Rs 1,499 tier for 24 Dec is sold out and general access is now Rs 2,499. Six singers are named, including Jasmine Sandlas and Harrdy Sandhu; see our carnival guide for the line-up. {{until 2026-12-25}}Concert tickets on District, checked 23 Dec 2026: general access Rs 1,499 on 25 Dec. Six singers are named, including Jasmine Sandlas and Harrdy Sandhu; see our carnival guide for the line-up. {{then}}Artists for 26-31 December were not announced when we last checked. {{end}}Hotels fill early for 24-31 December, so ask soon.',
     sources: [
       { label: 'District: Kangra Valley Karnival 2026 tickets', url: 'https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets' },
       { label: 'UNI: Kangra Valley Carnival plans', url: 'https://www.uniindia.com/north-india/culture-himachal-kangra-valley-carnival/198184' },
@@ -124,7 +124,7 @@ export const EVENTS: DharamshalaEvent[] = [
 /** Events still to come (or on now), in date order. */
 export function upcomingEvents(today = indiaToday()): DharamshalaEvent[] {
   return EVENTS.filter((e) => (e.end || e.start) >= today)
-    .map((e) => ({ ...e, note: e.note && timedText(e.note, today), ticket: e.ticket && e.ticket.until >= today ? e.ticket : undefined }))
+    .map((e) => ({ ...e, summary: timedText(e.summary, today), note: e.note && timedText(e.note, today), ticket: e.ticket && e.ticket.until >= today ? e.ticket : undefined }))
     .sort((a, b) => a.start.localeCompare(b.start));
 }
 

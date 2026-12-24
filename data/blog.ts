@@ -506,10 +506,11 @@ export const TIMED_POSTS = new Set<string>();
 
 /** Dated text is worked out each time it is read, so a long-running server also switches on the day. */
 function withTimedText(post: BlogPost): BlogPost {
-  if (!hasTimedText(post.content) && !post.faqs?.some((f) => hasTimedText(f.answer))) return post;
+  if (!hasTimedText(post.content + post.meta_description) && !post.faqs?.some((f) => hasTimedText(f.answer))) return post;
   TIMED_POSTS.add(post.slug);
   return Object.defineProperties({ ...post }, {
     content: { enumerable: true, get: () => timedText(post.content) },
+    meta_description: { enumerable: true, get: () => timedText(post.meta_description) },
     faqs: { enumerable: true, get: () => post.faqs?.map((f) => ({ ...f, answer: timedText(f.answer) })) },
   });
 }

@@ -213,7 +213,7 @@ Live music in McLeod Ganj is informal and seasonal. You will find acoustic sets,
 
 There is no real club scene. A few places have run DJ or dance nights over the years, especially around Christmas and New Year, but they come and go. If you want a proper night out, treat New Year's Eve as the one big night (see our [Christmas and New Year in Dharamshala guide](/blog/dharamshala-christmas-new-year) and the [New Year parties page](/new-year-parties)) and check what is announced locally that week.
 
-**Christmas week 2026:** the biggest ticketed night out this winter is the **Kangra Valley Karnival 2026** music festival on **24 and 25 December** at the Sports Stadium in lower Dharamshala, with tickets from Rs 1,499 on District (checked 14 November 2026). It is about 30 minutes by taxi from McLeod Ganj and the venue has no parking, so book your ride back in advance. See the [Kangra Valley Carnival 2026 guide](/blog/kangra-valley-carnival-2026).
+{{until 2026-12-25}}**Christmas week 2026:** the biggest ticketed night out this winter is the **Kangra Valley Karnival 2026** music festival on **24 and 25 December** at the Sports Stadium in lower Dharamshala, with tickets from Rs 1,499 on District (checked 14 November 2026). It is about 30 minutes by taxi from McLeod Ganj and the venue has no parking, so book your ride back in advance.{{then}}**Christmas and New Year week 2026:** the Kangra Valley Carnival runs to 31 December, with evenings at the Police Ground in lower Dharamshala reported to be free to enter.{{end}} See the [Kangra Valley Carnival 2026 guide](/blog/kangra-valley-carnival-2026).
 
 ### Bhagsu and Dharamkot
 
