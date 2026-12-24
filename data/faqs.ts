@@ -328,7 +328,7 @@ export const faqCategories: FAQCategory[] = [
       {
         question: 'Do I need a permit to visit Dharamshala or McLeod Ganj?',
         answer:
-          "No special permit is needed for Indian or foreign tourists to visit Dharamshala, McLeod Ganj, Bhagsu, Palampur or Bir. The permits you are likely to meet are trek fees, such as the Triund entry and camping fees, and permissions for higher Dhauladhar routes. Foreign nationals should carry their passport and visa, because hotels are required to register foreign guests.",
+          "No special permit is needed for Indian or foreign tourists to visit Dharamshala, McLeod Ganj, Bhagsu, Palampur or Bir. Foreigners staying overnight at a listed Tibetan monastery, institute or settlement should first ask about a Restricted Area Permit. The other permits you are likely to meet are trek fees, such as the Triund entry and camping fees, and permissions for higher Dhauladhar routes. Foreign nationals should carry their passport and visa, because hotels are required to register foreign guests.",
         link: { href: '/treks', label: 'Treks and permits' },
       },
       {

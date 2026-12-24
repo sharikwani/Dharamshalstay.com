@@ -51,6 +51,11 @@ import { blogPostsW42 } from './blog-posts-w42';
 import { blogPostsW43 } from './blog-posts-w43';
 import { blogPostsW44 } from './blog-posts-w44';
 import { blogPostsW45 } from './blog-posts-w45';
+import { blogPostsW46 } from './blog-posts-w46';
+import { blogPostsW47 } from './blog-posts-w47';
+import { blogPostsW48 } from './blog-posts-w48';
+import { blogPostsW49 } from './blog-posts-w49';
+import { blogPostsW50 } from './blog-posts-w50';
 import { coreOverrides } from './blog-core';
 
 // Real photos of each place (see lib/place-images.ts).
@@ -516,7 +521,7 @@ function withTimedText(post: BlogPost): BlogPost {
 }
 
 /** All guides, newest first. */
-export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC, ...blogPostsW1, ...blogPostsW2, ...blogPostsW3, ...blogPostsW4, ...blogPostsW5, ...blogPostsW6, ...blogPostsW7, ...blogPostsW8, ...blogPostsW9, ...blogPostsE1, ...blogPostsW10, ...blogPostsW11, ...blogPostsW12, ...blogPostsW13, ...blogPostsW14, ...blogPostsW15, ...blogPostsW16, ...blogPostsW17, ...blogPostsW18, ...blogPostsW19, ...blogPostsW20, ...blogPostsW21, ...blogPostsW22, ...blogPostsW23, ...blogPostsW24, ...blogPostsW25, ...blogPostsW26, ...blogPostsW27, ...blogPostsW28, ...blogPostsW29, ...blogPostsW30, ...blogPostsW31, ...blogPostsW32, ...blogPostsW33, ...blogPostsW34, ...blogPostsW35, ...blogPostsW36, ...blogPostsW37, ...blogPostsW38, ...blogPostsW39, ...blogPostsW40, ...blogPostsW41, ...blogPostsW42, ...blogPostsW43, ...blogPostsW44, ...blogPostsW45, ...corePosts]
+export const blogPosts: BlogPost[] = [...blogPostsA, ...blogPostsB, ...blogPostsC, ...blogPostsW1, ...blogPostsW2, ...blogPostsW3, ...blogPostsW4, ...blogPostsW5, ...blogPostsW6, ...blogPostsW7, ...blogPostsW8, ...blogPostsW9, ...blogPostsE1, ...blogPostsW10, ...blogPostsW11, ...blogPostsW12, ...blogPostsW13, ...blogPostsW14, ...blogPostsW15, ...blogPostsW16, ...blogPostsW17, ...blogPostsW18, ...blogPostsW19, ...blogPostsW20, ...blogPostsW21, ...blogPostsW22, ...blogPostsW23, ...blogPostsW24, ...blogPostsW25, ...blogPostsW26, ...blogPostsW27, ...blogPostsW28, ...blogPostsW29, ...blogPostsW30, ...blogPostsW31, ...blogPostsW32, ...blogPostsW33, ...blogPostsW34, ...blogPostsW35, ...blogPostsW36, ...blogPostsW37, ...blogPostsW38, ...blogPostsW39, ...blogPostsW40, ...blogPostsW41, ...blogPostsW42, ...blogPostsW43, ...blogPostsW44, ...blogPostsW45, ...blogPostsW46, ...blogPostsW47, ...blogPostsW48, ...blogPostsW49, ...blogPostsW50, ...corePosts]
   .map((p) => (coreOverrides[p.slug] ? { ...p, ...coreOverrides[p.slug] } : p))
   .map(withPhotoAlt)
   .map(withTimedText)

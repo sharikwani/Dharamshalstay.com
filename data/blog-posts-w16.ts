@@ -98,6 +98,8 @@ If you only want a taste of meditation, the drop-in sessions at Tushita are a be
 
 **Autumn fills early.** October and November are the clearest, most comfortable months in Dharamshala, and the ten-day courses then are often full for new students soon after they open. If you are set on autumn, put the opening date in your calendar. Spring and early summer courses are usually easier to get.
 
+**Foreign passport holders:** Dhamma Sikhara is named in the restricted list of India's Immigration and Foreigners Order, 2025. Daytime visits need no permit. For overnight stays at listed Tibetan sites, Phayul reported on 11 December 2026 that foreigners need a **Restricted Area Permit**, applied for on the [FRRO website](https://indianfrro.gov.in). We could not confirm how each centre applies this, so ask the centre in writing before you book flights.
+
 ## Season and Closures
 
 The schedule follows the weather. Ten-day courses run on the 1st to 12th and 15th to 26th of each month through the warmer part of the year. December usually brings shorter or specialised courses for old students, and the published schedule shows **no courses in January and February**, when this part of the hill is at its coldest. The first course of the year is in early March; for 2027 that first course is a Satipatthana course for old students, and the first new-student ten-day course is in mid-March.
@@ -150,7 +152,7 @@ Read the code of discipline in full, check the live schedule, be honest on the h
     tags: ['vipassana', 'dhamma sikhara', 'dharamkot', 'meditation', 'mcleod ganj', 'retreat', 'goenka', 'silent retreat'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-16',
-    updated_at: '2026-10-16',
+    updated_at: '2026-12-24',
     image: placeImage('dharamkot'),
     image_alt: 'Dharamkot village in the forest above McLeod Ganj, near the Dhamma Sikhara Vipassana centre',
     read_time: 9,

@@ -25,6 +25,7 @@ export function stripLang(pathname: string): string {
 
 /** Guides not yet translated: their /hi URL redirects to English. Kept in sync with data/hi by tests/seo/hindi-links.test.ts. */
 export const EN_ONLY_POSTS = [
+  'where-does-the-dalai-lama-live', 'how-is-the-dalai-lama-chosen', 'tibetan-buddhism-explained', 'india-e-visa-guide', 'meditation-retreats-in-india',
   'ludhiana-to-dharamshala', 'jammu-to-dharamshala', 'dalhousie-snowfall-guide', 'tosh-village-guide', 'amb-andaura-to-dharamshala', 'dharamshala-cricket-stadium-match-tickets', 'triund-weather-temperature', 'mcleod-ganj-weather-temperature', 'dharamshala-to-mcleod-ganj', 'kangra-to-dharamshala',
   'dharamshala-distance-chart', 'dharamshala-to-dalhousie', 'bhagsunag-waterfall-guide', 'first-kenya-safari-planning-mistakes',
   'budget-hotels-in-dharamshala', 'eating-out-dharamshala-what-it-costs', 'accessibility-dharamshala-limited-mobility',

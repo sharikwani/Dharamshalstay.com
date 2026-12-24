@@ -47,7 +47,7 @@ This is the course Tushita is known for. It is residential and held in a mostly 
 
 ### How often it runs
 
-In 2026 the course ran once or twice in most months from late February to late November. The official 2026 list had fifteen courses. The first began on 23 February and the last two run from **3 to 12 November** and **17 to 26 November 2026**, with a Hindi course in June. The 2027 dates are published on tushita.info; expect a similar pattern starting in late February.
+In 2026 the course ran once or twice in most months from late February to late November. The official 2026 list had fifteen courses. The first began on 23 February and the last two run from **3 to 12 November** and **17 to 26 November 2026**, with a Hindi course in June. For 2027, tushita.info lists the first English-language course for **13 to 22 February** and the last so far ending on 2 July (checked 24 December 2026).
 
 ### What a day looks like
 
@@ -105,6 +105,8 @@ If you book and cannot come, tell Tushita so the place can go to someone else. A
 
 **Drop-in: no booking.** Just turn up at 9am.
 
+**Foreign passport holders:** Tushita is named in the restricted list of India's Immigration and Foreigners Order, 2025. Daytime visits need no permit. For overnight stays at listed Tibetan sites, Phayul reported on 11 December 2026 that foreigners need a **Restricted Area Permit**, applied for on the [FRRO website](https://indianfrro.gov.in). We could not confirm how Tushita applies this, so ask the centre in writing before you book flights.
+
 ## What it costs
 
 Tushita runs on donations, but courses have a **minimum donation**. As of October 2026 the official site gives these figures:
@@ -161,7 +163,7 @@ If Tushita is full or you want a stricter, completely silent retreat, the 10-day
     tags: ['Tushita', 'meditation', 'Buddhism', 'Dharamkot', 'McLeod Ganj', 'retreats', 'FPMT'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-10-16',
-    updated_at: '2026-10-16',
+    updated_at: '2026-12-24',
     image: '/images/monasteries/tushita-meditation-centre.jpg',
     image_alt: 'Main gompa of Tushita Meditation Centre in Dharamkot, a red Tibetan-style hall among cedar trees',
     read_time: 9,

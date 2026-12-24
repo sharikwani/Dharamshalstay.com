@@ -504,9 +504,9 @@ If you have a condition that needs quick access to care, or are travelling with 
     slug: 'rules-permits-dos-donts-dharamshala',
     title: 'Rules, Permits and Dos & Don\'ts in Dharamshala and McLeod Ganj (2026)',
     excerpt: 'The rules visitors actually run into in Dharamshala: Himachal\'s plastic ban, littering fines, public drinking and smoking, drones, Triund forest fees, entry tax for out-of-state cars, monastery photography, C-forms for foreigners, plus a clear Do and Don\'t table.',
-    content: `**Short answer:** Dharamshala needs **no special permits** for Indian or foreign tourists, but some rules catch visitors out: Himachal Pradesh bans polythene bags and many single-use plastics, drinking and smoking in public places are prohibited, drones need permission, and Triund charges an entry fee of approx. ₹100 per person per day. Out-of-state cars pay an entry tax at the border, and foreigners are registered by their hotel through a C-form (fees as of 2026).
+    content: `**Short answer:** Dharamshala and McLeod Ganj towns need **no special permit** for Indian or foreign tourists, but foreigners should ask about a **Restricted Area Permit** before sleeping at a listed Tibetan monastery or centre, and some other rules catch visitors out: Himachal Pradesh bans polythene bags and many single-use plastics, drinking and smoking in public places are prohibited, drones need permission, and Triund charges an entry fee of approx. ₹100 per person per day. Out-of-state cars pay an entry tax at the border, and foreigners are registered by their hotel through a C-form (fees as of 2026).
 
-Dharamshala does not need special permits for Indian or foreign tourists, but there are rules that catch visitors out every season. The ones that matter most: **Himachal Pradesh bans polythene bags and many single-use plastics**, **drinking and smoking in public places are prohibited**, **drones need permission**, **Triund and other forest trails have entry and camping fees**, **out-of-state cars pay an entry tax** at the border, and **foreigners are registered by their hotel through a C-form**. Respect for monasteries and temples is expected rather than enforced, but it matters to the people who live here.
+The towns do not need special permits for Indian or foreign tourists, but there are rules that catch visitors out every season. The ones that matter most: **Himachal Pradesh bans polythene bags and many single-use plastics**, **drinking and smoking in public places are prohibited**, **drones need permission**, **Triund and other forest trails have entry and camping fees**, **out-of-state cars pay an entry tax** at the border, and **foreigners are registered by their hotel through a C-form**. Respect for monasteries and temples is expected rather than enforced, but it matters to the people who live here.
 
 This guide explains each rule simply, with what happens if you break it, and ends with a one-glance Do and Don't table. Fees and fines change, so we mark them approx. as of 2026 and tell you where to check locally.
 
@@ -514,7 +514,7 @@ This guide explains each rule simply, with what happens if you break it, and end
 
 | Topic | Rule (as of 2026) |
 |---|---|
-| Permits for tourists | None needed for Dharamshala, McLeod Ganj, Bhagsu, Dharamkot, Palampur, Bir |
+| Permits for tourists | None needed to visit the towns. Foreigners staying overnight at a listed Tibetan monastery, institute or settlement: ask about a Restricted Area Permit |
 | Plastic | Polythene bags and many single-use plastic items banned; fines apply |
 | Littering | Fines under state law and local bylaws |
 | Public drinking | Prohibited in public places |
@@ -591,7 +591,7 @@ Our [Tibetan culture and etiquette guide](/blog/tibetan-culture-etiquette-guide)
 
 ## Paperwork for foreigners
 
-- **No special permit** is needed for foreign tourists in Kangra district, including Dharamshala, McLeod Ganj, Bir and Palampur.
+- **No special permit for the towns.** We found no entry for the towns of Dharamshala, McLeod Ganj or Palampur, or their ordinary hotels, in the restricted list for foreigners. Overnight stays at listed Tibetan sites are different; see the next section.
 - **C-form registration:** Indian law requires hotels, guesthouses and homestays to register foreign guests with the immigration authorities (the Form C, filed online) within 24 hours of arrival. Your accommodation does this; you just provide your passport and visa. Be wary of any place that does not ask.
 - **Carry your passport** (or at least copies of passport and visa) at all times; police checks, SIM purchases and Dalai Lama teaching registration all need it.
 - **Visa type matters.** Tourist visas do not permit paid work. Volunteering is a grey area; see our [volunteering guide](/blog/volunteering-in-mcleod-ganj).
@@ -599,7 +599,9 @@ Our [Tibetan culture and etiquette guide](/blog/tibetan-culture-etiquette-guide)
 
 ## Protected and restricted areas
 
-Kangra district does not have Protected Area Permit zones for foreigners. The **Dhauladhar Wildlife Sanctuary** above McLeod Ganj covers high trekking routes; forest rules apply and some routes may require permission. Military cantonment areas around Dharamshala and Yol are off-limits for photography. The area around the Dalai Lama's residence has tight security. If a sign says no photography or no entry, take it seriously.
+**Tibetan sites (foreign passport holders).** India's Immigration and Foreigners Order, 2025 lists named Tibetan settlements, monasteries and institutes as restricted areas. In Kangra district they include Namgyal, Kirti, Nechung and Gyuto monasteries, the Library of Tibetan Works and Archives, Norbulingka Institute, **Tushita** and **Dhamma Sikhara** in Dharamkot, Sherabling, and the Tibetan settlement at Bir. **Daytime visits need no permit**, though the site may record your passport and visa details. For **overnight stays**, the Dalai Lama's Delhi bureau says foreigners need a Restricted Area Permit before entering a settlement (Phayul, 11 December 2026), applied for through the [FRRO website](https://indianfrro.gov.in). We could not confirm how each centre here applies this, so ask the centre in writing before you book a residential course. Our [India e-visa guide](/blog/india-e-visa-guide) has more.
+
+**Other sensitive areas.** The **Dhauladhar Wildlife Sanctuary** above McLeod Ganj covers high trekking routes; forest rules apply and some routes may require permission. Military cantonment areas around Dharamshala and Yol are off-limits for photography. The area around the Dalai Lama's residence has tight security. If a sign says no photography or no entry, take it seriously.
 
 ## The Do and Don't table
 
@@ -625,7 +627,7 @@ None of these rules are hard to follow, and most come down to keeping the mounta
     tags: ['rules', 'permits', 'plastic ban', 'drones', 'Triund fee', 'entry tax', 'C-form', 'etiquette'],
     author: 'Dharamshala Stay Team',
     published_at: '2026-09-27',
-    updated_at: '2026-10-02',
+    updated_at: '2026-12-24',
     image: placeImage('prayer-flags'),
     image_alt: 'Colourful Tibetan prayer flags in McLeod Ganj, where monastery etiquette and local rules apply',
     read_time: 10,
@@ -636,7 +638,7 @@ None of these rules are hard to follow, and most come down to keeping the mounta
     faqs: [
       {
         question: 'Do I need a permit to visit Dharamshala or McLeod Ganj?',
-        answer: 'No. Indian and foreign tourists do not need a permit for Dharamshala, McLeod Ganj, Bhagsu, Dharamkot, Palampur or Bir. You will pay forest fees on treks such as Triund, and foreigners are registered by their hotel through a C-form.',
+        answer: 'Not to visit the towns or stay in an ordinary hotel. Foreigners who want to stay overnight at a listed Tibetan monastery, institute or settlement should first ask about a Restricted Area Permit; daytime visits need no permit. You will pay forest fees on treks such as Triund, and foreigners are registered by their hotel through a C-form.',
       },
       {
         question: 'Is plastic banned in Himachal Pradesh?',
