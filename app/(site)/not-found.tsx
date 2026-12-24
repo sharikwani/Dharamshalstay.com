@@ -3,7 +3,7 @@ import { Mountain, Search, ArrowLeft } from 'lucide-react';
 
 export default function NotFound() {
   return (
-    <div className="min-h-[60vh] flex items-center justify-center px-4">
+    <div data-no-ads className="min-h-[60vh] flex items-center justify-center px-4">
       <div className="text-center max-w-md">
         <Mountain className="h-16 w-16 text-brand-300 mx-auto mb-6" />
         <h1 className="text-4xl font-heading font-bold text-slate-900 mb-3">Page Not Found</h1>

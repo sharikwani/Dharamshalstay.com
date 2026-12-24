@@ -5,7 +5,7 @@ export const blogPostsW8: BlogPost[] = [
   {
     id: 'blog-dalhousie-khajjiar-from-dharamshala',
     slug: 'dalhousie-khajjiar-from-dharamshala',
-    title: 'Dalhousie & Khajjiar from Dharamshala: Route, Day Trip or Overnight (2026)',
+    title: 'Dharamshala to Dalhousie and Khajjiar Distance 2026: Route, Day Trip or Overnight',
     excerpt: 'How to do Dalhousie and Khajjiar from Dharamshala: the road route, honest drive times, whether a day trip works, what to see, adding Chamba, and winter road conditions.',
     content: `**Short answer:** Dalhousie is about **125–143 km depending on route (HPTDC lists 143 km) from Dharamshala**, about **4 to 4.5 hours by road**, and Khajjiar is another 22–24 km beyond. A same-day loop is around 280 km and 9 to 10 hours in the car, so we recommend an overnight stay. A sedan taxi from Dharamshala is approx. ₹5,500–7,000 for a day trip or ₹8,000–11,000 for two days.
 
@@ -157,8 +157,8 @@ Dalhousie–Khajjiar works well at the start or end of a Kangra trip because it 
     image_alt: 'Khajjiar meadow ringed by deodar forest near Dalhousie, a popular trip from Dharamshala',
     read_time: 10,
     featured: false,
-    meta_title: 'Dalhousie & Khajjiar from Dharamshala: Route & Plan 2026',
-    meta_description: 'Dharamshala to Dalhousie and Khajjiar: route, distance, drive times, day trip vs overnight, Chamba extension, taxi costs and winter road conditions.',
+    meta_title: 'Dharamshala to Khajjiar & Dalhousie: Distance, Route 2026',
+    meta_description: 'Dharamshala to Dalhousie is 125-143 km, 4-4.5 hours; Khajjiar is 22-24 km further. Day trip or overnight, taxi cost and winter road conditions.',
     related_slugs: ['five-day-kangra-valley-itinerary', 'places-to-visit-in-kangra', 'dharamshala-in-winter-snowfall', 'best-places-to-visit-in-himachal-in-winter'],
     sources: [
       { title: 'Important distances from Dharamshala (HPTDC, Himachal Pradesh Tourism Development Corporation; checked 26 November 2026)', url: 'https://hptdc.hp.gov.in/access' },

@@ -188,7 +188,7 @@ Stay in Bir for the flight, or keep your base in Dharamshala or McLeod Ganj and 
   {
     id: 'blog-pathankot-to-dharamshala',
     slug: 'pathankot-to-dharamshala',
-    title: 'Pathankot to Dharamshala 2026: Taxi, Bus, Toy Train & Time',
+    title: 'Pathankot to Dharamshala Distance 2026: 90 km by Taxi, Bus or Toy Train',
     excerpt: 'Pathankot is about 90 km and 2.5 to 3 hours by road from Dharamshala, and about 95 km from McLeod Ganj. Our fixed taxi fares, the two Pathankot stations (Junction and Cantt, the former Chakki Bank), HRTC buses, the toy train to Kangra since the Chakki bridge reopened, and the best option for night arrivals, families and budgets.',
     content: `**Short answer:** The Pathankot to Dharamshala distance is about **90 km**, **2.5 to 3 hours** by taxi, and about **95 km (3 to 3.5 hours) from McLeod Ganj**. Our fixed taxi fares from Pathankot station start at **₹3,200** to Dharamshala (26 October 2026). HRTC buses are the budget option, and the Kangra toy train runs from Pathankot Junction at **05:00 and 07:00** to Kangra, about 18 to 20 km below Dharamshala, on the October 2026 timetable.
 
@@ -306,7 +306,7 @@ McLeod Ganj suits a first visit without a car; lower Dharamshala is quicker to r
     image_alt: 'Kangra Valley Railway narrow-gauge train on an arch bridge with the snow-capped Dhauladhar range behind',
     read_time: 7,
     featured: false,
-    meta_title: 'Pathankot to Dharamshala 2026: Taxi, Bus & Toy Train',
+    meta_title: 'Pathankot to Dharamshala Distance: 90 km, Taxi, Bus, Train',
     meta_description: 'Pathankot to Dharamshala is about 90 km, 2.5-3 hrs by taxi (ours from ₹3,200). Toy train to Kangra at 05:00 or 07:00, HRTC buses and which to pick.',
     related_slugs: ['how-to-reach-dharamshala', 'kangra-toy-train-guide', 'amritsar-to-dharamshala', 'kangra-airport-gaggal-guide'],
     sources: [

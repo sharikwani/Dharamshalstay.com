@@ -5,7 +5,7 @@ export const blogPostsW16: BlogPost[] = [
   {
     id: 'blog-vipassana-dharamkot-dhamma-sikhara',
     slug: 'vipassana-dharamkot-dhamma-sikhara',
-    title: 'Vipassana in Dharamkot (Dhamma Sikhara): 10-Day Course Guide',
+    title: 'Vipassana in Dharamshala: Dhamma Sikhara, Dharamkot, 10-Day Course Guide',
     excerpt: 'Dhamma Sikhara is the Vipassana centre in the forest near Dharamkot, above McLeod Ganj. It runs silent 10-day courses in the S.N. Goenka tradition, free of charge. Here is how the days run, who it suits, how to apply on dhamma.org and how to arrive.',
     content: `**Short answer:** **Dhamma Sikhara**, near Dharamkot above McLeod Ganj, runs **10-day silent Vipassana courses in the S.N. Goenka tradition**. There is no charge for teaching, food or a bed; you may donate at the end. Apply online through the Dhamma Sikhara schedule on dhamma.org, usually about two months before the course, as popular autumn courses fill quickly. Courses run from March to December.
 
@@ -155,7 +155,7 @@ Read the code of discipline in full, check the live schedule, be honest on the h
     image_alt: 'Dharamkot village in the forest above McLeod Ganj, near the Dhamma Sikhara Vipassana centre',
     read_time: 9,
     featured: false,
-    meta_title: 'Vipassana Dharamkot: Dhamma Sikhara 10-Day Course Guide',
+    meta_title: 'Vipassana Dharamshala: Dhamma Sikhara 10-Day Course Guide',
     meta_description: 'Dhamma Sikhara in Dharamkot runs free, silent 10-day Vipassana courses in the Goenka tradition. How to apply on dhamma.org, the rules, season and arrival.',
     related_slugs: ['meditation-yoga-retreats-dharamshala', 'tushita-meditation-centre-guide', 'dharamkot-travel-guide', 'where-to-stay-in-dharamshala'],
     sources: [

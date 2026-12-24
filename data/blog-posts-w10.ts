@@ -155,7 +155,7 @@ For getting around in Dharamshala and McLeod Ganj, read our [local transport gui
   {
     id: 'blog-shimla-to-dharamshala',
     slug: 'shimla-to-dharamshala',
-    title: 'Shimla to Dharamshala by Road: Route, Bus & Taxi (2026)',
+    title: 'Shimla to Dharamshala Distance: 230-240 km, Route, Bus & Taxi (2026)',
     excerpt: 'How to get from Shimla to Dharamshala by HRTC bus, taxi or self-drive. Two routes compared with distances, drive times (6-7 hours by car, 8-9 by bus), costs and stops.',
     content: `**Short answer:** Shimla to Dharamshala is about **230 to 240 km** by road and takes roughly **6 to 7 hours** by car with a tea stop, or **8 to 9 hours** by HRTC bus. The usual road runs south-west from Shimla through Bilaspur, Hamirpur and Nadaun to Kangra, then up to Dharamshala. There is no rail link, but Alliance Air has flown Shimla to Kangra (Gaggal) since May 2026, about 50 minutes and five days a week (The Tribune, 9 May 2026); check the current schedule before you plan around it. Otherwise the road is the way. Map apps often show about 4.5 hours, but that assumes no stops and no slow trucks on the hill sections; plan for more.
 
@@ -239,7 +239,7 @@ Once in Dharamshala, our [local transport guide](/blog/local-transport-dharamsha
     image_alt: 'Kangra Valley with Dhauladhar mountains in the background',
     read_time: 8,
     featured: false,
-    meta_title: 'Shimla to Dharamshala: Route, Bus & Taxi Guide 2026',
+    meta_title: 'Shimla to Dharamshala Distance: 230-240 km, Bus & Taxi',
     meta_description: 'Shimla to Dharamshala is about 230-240 km: 6-7 hours by car, 8-9 by HRTC bus. Fares, two routes, stops and tips.',
     related_slugs: ['how-to-reach-dharamshala', 'chandigarh-to-dharamshala', 'himachal-itinerary-delhi-dharamshala-manali', 'shimla-in-december-christmas-new-year', 'spiti-valley-in-winter', 'shimla-travel-guide', 'how-to-reach-shimla'],
     faqs: [

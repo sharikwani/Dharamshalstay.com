@@ -5,6 +5,7 @@ Next.js 14 (App Router) + Supabase + Vercel. Local travel and hotel guide for Dh
 ## Owner's standing rules
 - Push and deploy automatically once tsc and tests pass (owner, 16 Dec 2026; replaces the old wait-for-"push" rule). Then check the change is live.
 - Deploy with `npm run deploy` (pushes main, then calls the Vercel deploy hook in `.env.local`): Vercel's GitHub link has been missing pushes since 21 Oct 2026, so a plain `git push` may not deploy. Check with `npx vercel ls` that a new production deploy appears.
+- Ads are the main income (owner, 24 Dec 2026): AdSense runs on every public page; exceptions only in `lib/private-pages.ts` (private, payment, health and no-content pages, which Google forbids or would risk the account). Pick topics for traffic and ad value, with US/UK/Canada/Australia readers a priority, using Search Console and SEO Rank Fixer data. Never ask anyone to click ads.
 - Check what already exists before creating anything external (GSC/Bing properties, Meta templates, webhooks, accounts).
 - Never submit test enquiries or bookings on the live site: they send real alerts to hotels and the owner.
 - Anything that messages real people (WhatsApp, email, social posts) needs the owner's OK first.

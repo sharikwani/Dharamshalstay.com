@@ -370,7 +370,7 @@ Combine Dharamkot with a [Bhagsu stay or day](/blog/bhagsu-travel-guide), the [D
   {
     id: 'blog-naddi-dal-lake-guide',
     slug: 'naddi-dal-lake-guide',
-    title: 'Naddi Sunrise Point, Dharamshala: Dal Lake & Tota Rani (2026)',
+    title: 'Naddi View Point, Dharamshala: Sunrise Point, Dal Lake & Tota Rani (2026)',
     excerpt: 'An honest guide to Naddi and Dal Lake above Dharamshala: the Naddi viewpoint at sunrise and sunset, the real state of Dal Lake, Tota Rani village, the St. John in the Wilderness walk, Kunal Pathri and where to stay.',
     content: `**Short answer:** **If you are looking for the sunrise point in Dharamshala, it is the Naddi viewpoint** (also spelt "Naddi view point") — a ridge above Naddi village, about **3 to 4 km west of McLeod Ganj** and a 10-minute drive up from it. There is no entry fee and no gate; you walk out onto the ridge. Arrive 20 to 30 minutes before sunrise, which means roughly **5:15 to 5:30 am in summer** and **6:30 to 6:45 am in winter**, and dress for cold even in May.
 
@@ -531,7 +531,7 @@ Naddi works well with a [weekend in Dharamshala](/blog/dharamshala-weekend-itine
     image_alt: 'Naddi village and terraced fields with the snow-capped Dhauladhar range behind, near McLeod Ganj',
     read_time: 9,
     featured: false,
-    meta_title: 'Naddi Sunrise Point Dharamshala: Timings, Views & Dal Lake',
+    meta_title: 'Naddi View Point Dharamshala: Sunrise, Timings, Dal Lake',
     meta_description: 'Naddi viewpoint, 3-4 km above McLeod Ganj, is the sunrise point of Dharamshala: when to go, what you see, Dal Lake, Tota Rani and St. John church.',
     related_slugs: ['places-to-visit-in-dharamshala', 'honeymoon-in-dharamshala', 'photography-spots-sunset-points-dharamshala'],
     faqs: [
